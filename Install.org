@@ -1,49 +1,48 @@
-#+TITLE: Install EAF
-** Install EAF Core
-   1. Clone this repository, add to =load-path=, and add the following to =.emacs=
-      #+BEGIN_SRC emacs-lisp
-        (require 'eaf)
-      #+END_SRC
-      If you use [[https://github.com/jwiegley/use-package][use-package]], a sample configuration has been provided.
-      #+BEGIN_SRC emacs-lisp
-        (use-package eaf
-          :load-path "~/.emacs.d/site-lisp/emacs-application-framework"
-          :custom
-          (eaf-find-alternate-file-in-dired t)
-          :config
-          (eaf-bind-key scroll_up "RET" eaf-pdf-viewer-keybinding)
-          (eaf-bind-key scroll_down_page "DEL" eaf-pdf-viewer-keybinding)
-          (eaf-bind-key scroll_up "C-n" eaf-pdf-viewer-keybinding)
-          (eaf-bind-key scroll_down "C-p" eaf-pdf-viewer-keybinding)
-          (eaf-bind-key take_photo "p" eaf-camera-keybinding))
-      #+END_SRC
-   3. Make sure to have =python3= installed, and use =pip3= to install *core* dependencies
-      | Package     | Package Repo | Package Description                       |
-      |-------------+--------------+-------------------------------------------|
-      | dbus-python | pip3         | DBus IPC to communicate python with elisp |
-      | python-xlib | pip3         | Stick app window into Emacs frame         |
-      | pyqt5       | pip3         | GUI library required for applications     |
-      #+BEGIN_SRC bash
-      sudo pip3 install dbus-python python-xlib pyqt5 pyqtwebengine pymupdf grip qrcode
-      #+END_SRC
-** Install EAF Applications
-   EAF comes with many applications, some applications need extra dependencies
-   | Package         | Package Repo        | Package Description                                    |
-   |-----------------+---------------------+--------------------------------------------------------|
-   | pyqtwebengine   | pip3                | Browser: QtWebEngine for browser application           |
-   | pymupdf         | pip3                | PDF Viewer: Rendering engine                           |
-   | grip            | pip3                | Markdown Previewer: Markdown render server             |
-   | qrcode          | pip3                | EAF File Transfer: Render QR code pointing local files |
-   | qtermwidget-git | compile from source | Terminal: QTermWidget, PyQt5 terminal emulator         |
-   For above dependencies, you can choose to install whatever you want to use, or install all with the following
-   #+BEGIN_SRC bash
-     sudo pip3 install pyqtwebengine pymupdf grip qrcode
-   #+END_SRC
-   To compile =qtermwidget-git=, use the following
-   #+BEGIN_SRC bash
-     git clone https://github.com/lxqt/qtermwidget.git --depth=1
-     mkdir build && cd build
-     cmake .. -DQTERMWIDGET_BUILD_PYTHON_BINDING=ON -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=/usr
-     make
-     sudo make install
-   #+END_SRC
+* Install EAF Core
+  1. Clone this repository, add to =load-path=, and add the following to =.emacs=
+     #+BEGIN_SRC emacs-lisp
+       (require 'eaf)
+     #+END_SRC
+     If you use [[https://github.com/jwiegley/use-package][use-package]], a sample configuration has been provided.
+     #+BEGIN_SRC emacs-lisp
+       (use-package eaf
+         :load-path "~/.emacs.d/site-lisp/emacs-application-framework"
+         :custom
+         (eaf-find-alternate-file-in-dired t)
+         :config
+         (eaf-bind-key scroll_up "RET" eaf-pdf-viewer-keybinding)
+         (eaf-bind-key scroll_down_page "DEL" eaf-pdf-viewer-keybinding)
+         (eaf-bind-key scroll_up "C-n" eaf-pdf-viewer-keybinding)
+         (eaf-bind-key scroll_down "C-p" eaf-pdf-viewer-keybinding)
+         (eaf-bind-key take_photo "p" eaf-camera-keybinding))
+     #+END_SRC
+  3. Make sure to have =python3= installed, and use =pip3= to install *core* dependencies
+     | Package     | Package Repo | Package Description                       |
+     |-------------+--------------+-------------------------------------------|
+     | dbus-python | pip3         | DBus IPC to communicate python with elisp |
+     | python-xlib | pip3         | Stick app window into Emacs frame         |
+     | pyqt5       | pip3         | GUI library required for applications     |
+     #+BEGIN_SRC bash
+     sudo pip3 install dbus-python python-xlib pyqt5 pyqtwebengine pymupdf grip qrcode
+     #+END_SRC
+* Install EAF Applications
+  EAF comes with many applications, some applications need extra dependencies
+  | Package         | Package Repo        | Package Description                                |
+  |-----------------+---------------------+----------------------------------------------------|
+  | pyqtwebengine   | pip3                | Browser: QtWebEngine for browser application       |
+  | pymupdf         | pip3                | PDF Viewer: Rendering engine                       |
+  | grip            | pip3                | Markdown Previewer: Markdown render server         |
+  | qrcode          | pip3                | File Transfer: Render QR code pointing local files |
+  | qtermwidget-git | compile from source | Terminal: QTermWidget, PyQt5 terminal emulator     |
+  For above dependencies, you can choose to install whatever you want to use, or install all with the following
+  #+BEGIN_SRC bash
+    sudo pip3 install pyqtwebengine pymupdf grip qrcode
+  #+END_SRC
+  To compile =qtermwidget-git=, use the following
+  #+BEGIN_SRC bash
+    git clone https://github.com/lxqt/qtermwidget.git --depth=1
+    mkdir build && cd build
+    cmake .. -DQTERMWIDGET_BUILD_PYTHON_BINDING=ON -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_INSTALL_LIBDIR=/usr
+    make
+    sudo make install
+  #+END_SRC

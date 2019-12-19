@@ -1,4 +1,4 @@
-#+TITLE: Emacs Application Framework Wiki
-* [[Install]]
-* EAF + Docker
-  If you prefer to run linux in a docker, you can read [Run EAF with docker](./docker/README.md)
+* [[Install.org][Install EAF]]
+  Instructions to install Emacs Application Framework
+* [[Docker.org][EAF + Docker]]
+  Instructions to run Emacs Application Framework with Docker
