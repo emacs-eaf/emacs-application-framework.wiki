@@ -1,4 +1,4 @@
-* [[Install.org][Install EAF]]
+* [[Install][Install EAF]]
   Instructions to install Emacs Application Framework
-* [[Docker.org][EAF + Docker]]
+* [[Docker][EAF + Docker]]
   Instructions to run Emacs Application Framework with Docker
