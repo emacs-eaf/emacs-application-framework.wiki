@@ -1,6 +1,6 @@
 ## The Framework of EAF
 
-![img](../screenshot/framework.png)
+![img](./screenshot/framework.png)
 
 * QGraphicsScene similar Emacs' buffer, control content and state.
 * QGraphicsView similar Emacs' window, control size and position.
@@ -31,7 +31,7 @@ M-x eaf-open-demo
 
 | Demo                                                  |
 | :--------:                                            |
-| <img src="../screenshot/hello_world.png" width="600"> |
+| <img src="./screenshot/hello_world.png" width="600"> |
 
     It's a big hello button, try to click it, haha.
 
