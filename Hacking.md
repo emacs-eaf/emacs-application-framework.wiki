@@ -277,4 +277,4 @@ def update_settings(self):
 
 
 ## Todolist
-[Some works you can start hacking ;)](TODOLIST)
+[Some things you can start hacking now ;)](TODOLIST)
