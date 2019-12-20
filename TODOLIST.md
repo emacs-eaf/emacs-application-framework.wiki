@@ -10,5 +10,4 @@
 * Markdown Previewer, add margin around preview page.
 * Maybe xterm.js running in browser is cool. ;)
 * RSS Reader: use python feedparser or JavaScript library implement reader like Google Reader.
-* Better error prompt if something goes wrong, maybe in the `*eaf*` buffer
 * Make PDF-Viewer works with Org-Mode, like https://github.com/luhuaei/interleave/tree/add-eaf does.
