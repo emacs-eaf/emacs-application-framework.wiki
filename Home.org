@@ -1,5 +1,3 @@
-* [[Install][Install EAF]]
-  Instructions to install Emacs Application Framework.
 * [[Keybindings]]
   Each EAF App has its own set of keybindings. View and see customization options here.
 * [[Customization]]
