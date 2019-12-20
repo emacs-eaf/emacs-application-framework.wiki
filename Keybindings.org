@@ -48,9 +48,8 @@
   | ]              | Remember jump                       |
   | i              | Toggle inverted mode                |
   | m              | Toggle mark link                    |
-  | s              | Search text                         |
-  | n              | Jump next match of search           |
-  | N              | Jump last match of search           |
+  | C-s            | Search forward                      |
+  | C-r            | Search backward                     |
   | Double Click   | Use sdcv translate word under point |
 * Video Player
   *Keybinding Variable*: =eaf-video-player-keybinding=
