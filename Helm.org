@@ -1,5 +1,4 @@
 * Snippets to integrate with Helm
-
 ** Categorize eaf bookmarks
 
 The following adds sources for browser and pdf app to

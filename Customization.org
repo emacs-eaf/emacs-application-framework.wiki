@@ -1,0 +1,22 @@
+There are certain variables will be shared across Emacs Lisp and Python. You can easily configure then with the function =eaf-setq=.
+
+Check the full list of configurable variables with =C-h v eaf-var-list=
+* EAF Browser
+** Set Default Browser
+   Set EAF Browser as your default browser within Emacs.
+   #+BEGIN_SRC emacs-lisp
+     (setq browse-url-browser-function 'eaf-open-browser)
+     (defalias 'browse-web #'eaf-open-browser)
+   #+END_SRC
+** Disable JavaScript
+   For security reasons, some people may want to disable JavaScript within EAF Browser. The option has been probided.
+   #+BEGIN_SRC emacs-lisp
+     (eaf-setq eaf-browser-enable-plugin "false")
+     (eaf-setq eaf-browser-enable-javascript "false")
+   #+END_SRC
+   We don't recommend it, you will lose a lot of features that EAF Browser provided.
+* EAF Camera
+  The default directory to store images taken by EAF Camera is =~/Downloads=. You can change it like this.
+  #+BEGIN_SRC emacs-lisp
+    (eaf-setq eaf-camera-save-path "new/path/")
+  #+END_SRC

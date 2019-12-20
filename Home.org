@@ -1,4 +1,12 @@
 * [[Install][Install EAF]]
-  Instructions to install Emacs Application Framework
+  Instructions to install Emacs Application Framework.
+* [[Keybindings]]
+  Each EAF App has its own set of keybindings. View and see customization options here.
+* [[Customization]]
+  There are certain variables will be shared across Emacs Lisp and Python. View and see customization options here.
 * [[Docker][EAF + Docker]]
-  Instructions to run Emacs Application Framework with Docker
+  Instructions to run Emacs Application Framework with Docker.
+* [[Helm][EAF + Helm]]
+  Snippets to integrate with Helm.
+* [[Hacking]]
+* [[TODOLIST]]

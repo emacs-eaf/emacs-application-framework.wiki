@@ -23,7 +23,7 @@
      | python-xlib | pip3         | Stick app window into Emacs frame         |
      | pyqt5       | pip3         | GUI library required for applications     |
      #+BEGIN_SRC bash
-     sudo pip3 install dbus-python python-xlib pyqt5 pyqtwebengine pymupdf grip qrcode
+     sudo pip3 install dbus-python python-xlib pyqt5
      #+END_SRC
 * Install EAF Applications
   EAF comes with many applications, some applications need extra dependencies
