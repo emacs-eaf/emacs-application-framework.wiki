@@ -48,6 +48,10 @@
   | ]              | Remember jump                       |
   | i              | Toggle inverted mode                |
   | m              | Toggle mark link                    |
+  | C-n            | Scroll up                           |
+  | C-p            | Scroll down                         |
+  | C-v            | Scroll up page                      |
+  | M-v            | Scroll down page                    |
   | C-s            | Search forward                      |
   | C-r            | Search backward                     |
   | Double Click   | Use sdcv translate word under point |
