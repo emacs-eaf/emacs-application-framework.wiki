@@ -38,7 +38,7 @@
   | b              | Scroll down page                    |
   | ,              | Scroll to end                       |
   | .              | Scroll to home                      |
-  | t              | Switch scale mode                   |
+  | t              | Toggle read mode                    |
   | -              | Zoom out                            |
   | \=             | Zoom in                             |
   | 0              | Zoom reset                          |
