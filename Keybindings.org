@@ -44,8 +44,8 @@
   | 0              | Zoom reset                          |
   | g              | Goto page                           |
   | p              | Goto to percent                     |
-  | [              | Remember position                   |
-  | ]              | Remember jump                       |
+  | [              | Save current position               |
+  | ]              | Jump to saved position              |
   | i              | Toggle inverted mode                |
   | m              | Toggle mark link                    |
   | C-n            | Scroll up                           |
