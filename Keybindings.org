@@ -22,6 +22,8 @@
   | C-0                 | Zoom reset                       |
   | C-n                 | Scroll up                        |
   | C-p                 | Scroll down                      |
+  | C-f                 | Scroll right                     |
+  | C-b                 | Scroll left                      |
   | C-v                 | Scroll up page                   |
   | C-s                 | Search forward                   |
   | C-r                 | Search backward                  |
