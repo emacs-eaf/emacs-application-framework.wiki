@@ -1,7 +1,6 @@
 ## Todo list
 * Make EAF application support Chinese input method.
 * Browser: use javascript popup youdao translate instead sdcv solution.
-* Browser: study more code from https://github.com/LavaPower/Browthon-Old/blob/c25d5721b40e95131a3c521566a18467f13ecbf0/files/Browthon_elements.py
 * ImageViewer: add zoom support
 * PdfViewer: use self.document.getToC() fetch and render bookmark.
 * Support HiDPI? I haven't HiDPI screen.
