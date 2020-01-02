@@ -86,3 +86,16 @@
   | Camera Key | Event      |
   |------------+------------|
   | j          | Take photo |
+* RSS Reader
+  *Keybinding Variable*: =eaf-rss-reader-keybinding=
+  | RSS Reader Key | Event                        |
+  |----------------+------------------------------|
+  | a              | Add subscription             |
+  | n              | Select next subscription     |
+  | p              | Select previous subscription |
+  | N              | Select last subscription     |
+  | P              | Select first subscription    |
+  | j              | Select next article          |
+  | k              | Select previous article      |
+  | J              | Select last article          |
+  | K              | Select first article         |
