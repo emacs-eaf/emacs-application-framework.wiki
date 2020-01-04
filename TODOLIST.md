@@ -7,5 +7,10 @@
 * Aria2 client is awesome, welcome to PR.
 * Markdown Previewer, add margin around preview page.
 * Maybe xterm.js running in browser is cool. ;)
-* RSS Reader: use python feedparser or JavaScript library implement reader like Google Reader.
+* Support remove subscription operation in RSS Reader.
+* Support unread/read status in RSS Reader.
+* Add keybinding command to scroll browser in RSS Reader.
+* Open link in RSS Reader.
+* Move all browser feature to core/browser_buffer.py, then RSS Reader can use advanced feature like EAF browser.
+* Fix scroll render bug of RSS Reader that cause by QGraphicsScene.
 * Make PDF-Viewer works with Org-Mode, like https://github.com/luhuaei/interleave/tree/add-eaf does.
