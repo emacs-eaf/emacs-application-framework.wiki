@@ -100,6 +100,12 @@
   | k              | Select previous article      |
   | J              | Select last article          |
   | K              | Select first article         |
+  | ,              | Scroll up                    |
+  | .              | Scroll down                  |
+  | SPC            | Scroll up page               |
+  | b              | Scroll down page             |
+  | <              | Scroll to top                |
+  | >              | Scroll to bottom             |
   | C-n            | Scroll up                    |
   | C-p            | Scroll down                  |
   | C-v            | Scroll up page               |
