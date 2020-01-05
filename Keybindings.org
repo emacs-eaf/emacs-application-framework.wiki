@@ -106,3 +106,7 @@
   | M-v            | Scroll down page             |
   | M-<            | Scroll to top                |
   | M->            | Scroll to bottom             |
+  | C-s            | Search forward               |
+  | C-r            | Search backward              |
+  | M-s            | Open link                    |
+  | M-S            | Open link in new tab         |
