@@ -91,6 +91,7 @@
   | RSS Reader Key | Event                        |
   |----------------+------------------------------|
   | a              | Add subscription             |
+  | d              | Delete subscription          |
   | n              | Select next subscription     |
   | p              | Select previous subscription |
   | N              | Select last subscription     |
