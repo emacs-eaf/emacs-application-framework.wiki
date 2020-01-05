@@ -7,7 +7,6 @@
 * Aria2 client is awesome, welcome to PR.
 * Markdown Previewer, add margin around preview page.
 * Maybe xterm.js running in browser is cool. ;)
-* Support remove subscription operation in RSS Reader.
 * Support unread/read status in RSS Reader.
 * Add keybinding command to scroll browser in RSS Reader.
 * Open link in RSS Reader.
