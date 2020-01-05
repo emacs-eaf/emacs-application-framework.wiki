@@ -7,6 +7,5 @@
 * Aria2 client is awesome, welcome to PR.
 * Markdown Previewer, add margin around preview page.
 * Maybe xterm.js running in browser is cool. ;)
-* Support unread/read status in RSS Reader.
 * Fix scroll render bug of RSS Reader that cause by QGraphicsScene.
 * Make PDF-Viewer works with Org-Mode, like https://github.com/luhuaei/interleave/tree/add-eaf does.
