@@ -1,5 +1,5 @@
 ## Todo list
-* Make EAF application support Chinese input method.
+* Implement Atomic Chrome plugin for EAF Browser.
 * Browser: use javascript popup youdao translate instead sdcv solution.
 * ImageViewer: add zoom support
 * PdfViewer: use self.document.getToC() fetch and render bookmark.
