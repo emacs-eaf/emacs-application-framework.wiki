@@ -8,6 +8,11 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
      (setq browse-url-browser-function 'eaf-open-browser)
      (defalias 'browse-web #'eaf-open-browser)
    #+END_SRC
+** Blank page url
+   Default url of blank page is https://www.google.com
+   #+BEGIN_SRC emacs-lisp
+     (eaf-setq eaf-browse-blank-page-url "https://duckduckgo.com")
+   #+END_SRC
 ** Disable JavaScript
    For security reasons, some people may want to disable JavaScript within EAF Browser. The option has been probided.
    #+BEGIN_SRC emacs-lisp
