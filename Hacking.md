@@ -259,22 +259,5 @@ At Elisp side, we can use below code call Python method and store function resul
 
 Once you understand principle, you can define your own interface function in core/buffer.py , then use ```call_function``` method on Elisp side to fetch Python function result, don't need define temp elisp variable everywhere.
 
-### Update settings at Python side along with customize option change at Elisp side.
-Once you change customize option by ```eaf-setq```, everytime EAF buffer is created, AppBuffer's interface ```update_settings``` will execute.
-
-You can implement your own ```update_settings``` interface, such as, we can write below ```update_settings``` in browser plugin:
-
-```Python
-def update_settings(self):
-    settings = QWebEngineSettings.globalSettings()
-    try:
-        settings.setAttribute(QWebEngineSettings.PluginsEnabled, self.emacs_var_dict["eaf-browser-enable-plugin"] == "true")
-        settings.setAttribute(QWebEngineSettings.JavascriptEnabled, self.emacs_var_dict["eaf-browser-enable-javascript"] == "true")
-    except Exception:
-        pass
-
-```
-
-
 ## Todolist
 [Some things you can start hacking now ;)](TODOLIST)
