@@ -15,6 +15,11 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
      (eaf-setq eaf-browser-enable-javascript "false")
    #+END_SRC
    We don't recommend it, you will lose a lot of features that EAF Browser provided.
+** Set Default Zoom of Browser
+   Default zoom of EAF Browser is 1.0, you can set default zoom with below code:
+   #+BEGIN_SRC emacs-lisp
+     (eaf-setq eaf-browse-default-zoom "1.25")
+   #+END_SRC
 * EAF Camera
   The default directory to store images taken by EAF Camera is =~/Downloads=. You can change it like this.
   #+BEGIN_SRC emacs-lisp
