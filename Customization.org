@@ -2,29 +2,41 @@ There are certain variables will be shared across Emacs Lisp and Python. You can
 
 Check the full list of configurable variables with =C-h v eaf-var-list=
 * EAF Browser
-** Set Default Browser
-   Set EAF Browser as your default browser within Emacs.
+** Make EAF the Default Browser in Emacs
+   You are welcomed to make EAF Browser your default browser within Emacs.
    #+BEGIN_SRC emacs-lisp
      (setq browse-url-browser-function 'eaf-open-browser)
      (defalias 'browse-web #'eaf-open-browser)
    #+END_SRC
-** Blank page url
-   Default url of blank page is https://www.google.com
+** Disable Saving Browsing History
+   The browsing history is automatically saved, by default. It is helpful for users to find a previous opened page using =M-x eaf-open-browser-with-history=. You can turn that off by
+   #+begin_src emacs-lisp
+     (eaf-setq eaf-browser-remember-history "false")
+   #+end_src
+** Default Search Engine
+   You can search for any string using =M-x eaf-open-browser=, =M-x eaf-open-browser-with-history= or =M-x eaf-search-it=. The default search engine used by EAF Browser is Google, as specified in the =eaf-browser-default-search-engine= variable. You can change it by
+   #+begin_src emacs-lisp
+     (setq eaf-browser-default-search-engine 'duckduckgo)
+   #+end_src
+** Default "Blank" Page
+   The default blank page is https://www.google.com, it is opened by =(eaf-proxy-new_blank_page)= by default.
+
+   You can configure it by
    #+BEGIN_SRC emacs-lisp
      (eaf-setq eaf-browse-blank-page-url "https://duckduckgo.com")
    #+END_SRC
+** Default Zoom
+   Default zoom of EAF Browser is =1.0=, you can set the default zoom by
+   #+BEGIN_SRC emacs-lisp
+     (eaf-setq eaf-browse-default-zoom "1.25")
+   #+END_SRC
 ** Disable JavaScript
-   For security reasons, some people may want to disable JavaScript within EAF Browser. The option has been probided.
+   For reasons, some people may prefer to disable JavaScript for the EAF Browser. The option has been provided.
    #+BEGIN_SRC emacs-lisp
      (eaf-setq eaf-browser-enable-plugin "false")
      (eaf-setq eaf-browser-enable-javascript "false")
    #+END_SRC
    We don't recommend it, you will lose a lot of features that EAF Browser provided.
-** Set Default Zoom of Browser
-   Default zoom of EAF Browser is 1.0, you can set default zoom with below code:
-   #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browse-default-zoom "1.25")
-   #+END_SRC
 * EAF Camera
   The default directory to store images taken by EAF Camera is =~/Downloads=. You can change it like this.
   #+BEGIN_SRC emacs-lisp
