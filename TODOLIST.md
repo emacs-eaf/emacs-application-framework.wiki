@@ -7,3 +7,4 @@
 * Maybe xterm.js running in browser is cool. ;)
 * Fix scroll render bug of RSS Reader that cause by QGraphicsScene.
 * Make PDF-Viewer works with Org-Mode, like https://github.com/luhuaei/interleave/tree/add-eaf does.
+* MPD Client with beautiful background render: https://www.youtube.com/watch?v=67qyNCfEypk
