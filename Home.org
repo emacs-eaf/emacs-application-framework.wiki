@@ -2,6 +2,8 @@
   Each EAF App has its own set of keybindings. View and see customization options here.
 * [[Customization]]
   There are certain variables will be shared across Emacs Lisp and Python. View and see customization options here.
+* [[Org Mode][EAF + Org Mode]]
+  Snippets to open PDF file links using EAF in Org Mode.
 * [[Docker][EAF + Docker]]
   Instructions to run Emacs Application Framework with Docker.
 * [[Helm][EAF + Helm]]
