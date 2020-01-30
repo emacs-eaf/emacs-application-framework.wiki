@@ -1,5 +1,4 @@
 ## Todo list
-* Implement Atomic Chrome plugin for EAF Browser.
 * Browser: use javascript popup youdao translate instead sdcv solution.
 * ImageViewer: add zoom support
 * Support HiDPI? I haven't HiDPI screen.
