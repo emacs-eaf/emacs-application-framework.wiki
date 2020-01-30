@@ -28,6 +28,7 @@
   | C-s                 | Search forward                   |
   | C-r                 | Search backward                  |
   | C-/                 | Undo action                      |
+  | M-e                 | Edit text focus                  |
   | M-_                 | Redo action                      |
   | M-s                 | Open link                        |
   | M-S                 | Open link in new tab             |
