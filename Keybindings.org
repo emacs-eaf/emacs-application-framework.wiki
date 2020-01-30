@@ -37,6 +37,13 @@
   | M->                 | Scroll to bottom                 |
   | M-t                 | New blank page                   |
   | <f5>                | Refresh page                     |
+  
+* Browser Edit Mode
+  | Browser Key | Event              |
+  |-------------+--------------------|
+  | C-c C-c     | Confirm focus text |
+  | C-c C-K     | Cancel focus text  |
+
 * PDF Viewer
   *Keybinding Variable*: =eaf-pdf-viewer-keybinding=
   | PDF Viewer Key | Event                               |
