@@ -1,6 +1,5 @@
 ## Todo list
 * Browser Vimium: add single key spport.
-* Browser: Add qrcode display tool.
 * Browser: use javascript popup youdao translate instead sdcv solution.
 * ImageViewer: add zoom support
 * Support HiDPI? I haven't HiDPI screen.
