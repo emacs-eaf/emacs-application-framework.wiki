@@ -5,6 +5,14 @@
   #+BEGIN_SRC emacs-lisp
     (eaf-bind-key scroll_up "C-n" eaf-pdf-viewer-keybinding)
   #+END_SRC
+* Global keybindings
+  | Global Key | Event                                          |
+  |------------+------------------------------------------------|
+  | C-h m      | Keybindings list                               |
+  | C-c b      | Open bookmark                                  |
+  | M-/        | Copy current file path or web URL to clipboard |
+  | M-[        | Share current file path or web URI as QRCode   |
+
 * Browser & Markdown Previewer & Org Previewer
   *Keybinding Variable*: =eaf-browser-keybinding=
   | Browser Key         | Event                            |
