@@ -55,7 +55,9 @@
   | G                   | insert_or_scroll_to_bottom            |
   | f                   | insert_or_open_link                   |
   | F                   | insert_or_open_link_new_buffer        |
-  | d                   | insert_or_open_link_background_buffer |
+  | D                   | insert_or_open_link_background_buffer |
+  | d                   | insert_or_scroll_up_page              |
+  | u                   | insert_or_scroll_down_page            |
   | H                   | insert_or_history_backward            |
   | L                   | insert_or_history_forward             |
   | t                   | insert_or_new_blank_page              |
