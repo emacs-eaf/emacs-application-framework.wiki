@@ -15,50 +15,52 @@
 
 * Browser & Markdown Previewer & Org Previewer
   *Keybinding Variable*: =eaf-browser-keybinding=
-  | Browser Key         | Event                            |
-  |---------------------+----------------------------------|
-  | Left Button         | Open link in current tab         |
-  | Ctrl + Left Button  | Open link in new tab             |
-  | Ctrl + Double Click | Use sdcv translate selected text |
-  | M-f                 | Forward page in history          |
-  | M-b                 | Backward page in history         |
-  | M-q                 | Delete all cookies               |
-  | C-a                 | Move cursor to beginning of text |
-  | C-e                 | Move cursor to end of text       |
-  | C-=                 | Zoom in                          |
-  | C--                 | Zoom out                         |
-  | C-0                 | Zoom reset                       |
-  | C-n                 | Scroll up                        |
-  | C-p                 | Scroll down                      |
-  | C-f                 | Scroll right                     |
-  | C-b                 | Scroll left                      |
-  | C-v                 | Scroll up page                   |
-  | C-s                 | Search forward                   |
-  | C-r                 | Search backward                  |
-  | C-/                 | Undo action                      |
-  | M-e                 | Edit text focus                  |
-  | M-_                 | Redo action                      |
-  | M-s                 | Open link                        |
-  | M-S                 | Open link in new tab             |
-  | M-v                 | Scroll down page                 |
-  | M-<                 | Scroll to top                    |
-  | M->                 | Scroll to bottom                 |
-  | M-t                 | New blank page                   |
-  | <f5>                | Refresh page                     |
-  | SPC                 | insert_or_scroll_up_page         |
-  | j                   | insert_or_scroll_up              |
-  | k                   | insert_or_scroll_down            |
-  | h                   | insert_or_scroll_left            |
-  | l                   | insert_or_scroll_right           |
-  | g                   | insert_or_scroll_to_begin        |
-  | G                   | insert_or_scroll_to_bottom       |
-  | f                   | insert_or_open_link              |
-  | F                   | insert_or_open_link_new_buffer   |
-  | H                   | insert_or_history_backward       |
-  | L                   | insert_or_history_forward        |
-  | t                   | insert_or_new_blank_page         |
-  | r                   | insert_or_refresh_page           |
-  | M-u                 | clear_focus                      |
+  | Browser Key         | Event                                 |
+  |---------------------+---------------------------------------|
+  | Left Button         | Open link in current tab              |
+  | Ctrl + Left Button  | Open link in new tab                  |
+  | Ctrl + Double Click | Use sdcv translate selected text      |
+  | M-f                 | Forward page in history               |
+  | M-b                 | Backward page in history              |
+  | M-q                 | Delete all cookies                    |
+  | C-a                 | Move cursor to beginning of text      |
+  | C-e                 | Move cursor to end of text            |
+  | C-=                 | Zoom in                               |
+  | C--                 | Zoom out                              |
+  | C-0                 | Zoom reset                            |
+  | C-n                 | Scroll up                             |
+  | C-p                 | Scroll down                           |
+  | C-f                 | Scroll right                          |
+  | C-b                 | Scroll left                           |
+  | C-v                 | Scroll up page                        |
+  | C-s                 | Search forward                        |
+  | C-r                 | Search backward                       |
+  | C-/                 | Undo action                           |
+  | M-e                 | Edit text focus                       |
+  | M-_                 | Redo action                           |
+  | M-s                 | Open link                             |
+  | M-S                 | Open link in new tab                  |
+  | M-d                 | Open link in background tab           |
+  | M-v                 | Scroll down page                      |
+  | M-<                 | Scroll to top                         |
+  | M->                 | Scroll to bottom                      |
+  | M-t                 | New blank page                        |
+  | <f5>                | Refresh page                          |
+  | SPC                 | insert_or_scroll_up_page              |
+  | j                   | insert_or_scroll_up                   |
+  | k                   | insert_or_scroll_down                 |
+  | h                   | insert_or_scroll_left                 |
+  | l                   | insert_or_scroll_right                |
+  | g                   | insert_or_scroll_to_begin             |
+  | G                   | insert_or_scroll_to_bottom            |
+  | f                   | insert_or_open_link                   |
+  | F                   | insert_or_open_link_new_buffer        |
+  | d                   | insert_or_open_link_background_buffer |
+  | H                   | insert_or_history_backward            |
+  | L                   | insert_or_history_forward             |
+  | t                   | insert_or_new_blank_page              |
+  | r                   | insert_or_refresh_page                |
+  | M-u                 | clear_focus                           |
 
 * Browser Edit Mode
   | Browser Key | Event              |
