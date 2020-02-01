@@ -45,6 +45,7 @@
   | M->                 | Scroll to bottom                 |
   | M-t                 | New blank page                   |
   | <f5>                | Refresh page                     |
+  | SPC                 | insert_or_scroll_up_page         |
   | j                   | insert_or_scroll_up              |
   | k                   | insert_or_scroll_down            |
   | h                   | insert_or_scroll_left            |
