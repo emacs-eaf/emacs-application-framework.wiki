@@ -1,5 +1,4 @@
 ## Todo list
-* Browser: new tab in background
 * Browser: use javascript popup youdao translate instead sdcv solution.
 * ImageViewer: add zoom support
 * Support HiDPI? I haven't HiDPI screen.
