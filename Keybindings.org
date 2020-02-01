@@ -45,6 +45,7 @@
   | M-<                 | Scroll to top                         |
   | M->                 | Scroll to bottom                      |
   | M-t                 | New blank page                        |
+  | C-a                 | Select all text or input text         |
   | <f5>                | Refresh page                          |
   | SPC                 | insert_or_scroll_up_page              |
   | J                   | insert_or_goto_left_tab               |
