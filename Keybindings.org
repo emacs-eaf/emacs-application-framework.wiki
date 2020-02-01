@@ -50,6 +50,8 @@
   | k                   | insert_or_scroll_down            |
   | h                   | insert_or_scroll_left            |
   | l                   | insert_or_scroll_right           |
+  | g                   | insert_or_scroll_to_begin        |
+  | G                   | insert_or_scroll_to_bottom       |
   | f                   | insert_or_open_link              |
   | F                   | insert_or_open_link_new_buffer   |
   | H                   | insert_or_history_backward       |
