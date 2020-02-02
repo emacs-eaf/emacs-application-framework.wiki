@@ -1,5 +1,4 @@
 ## Todo list
-* Browser: click input element after jump input element link.
 * Browser: use javascript popup youdao translate instead sdcv solution.
 * ImageViewer: add zoom support
 * Support HiDPI? I haven't HiDPI screen.
