@@ -66,6 +66,7 @@
   | t                   | insert_or_new_blank_page              |
   | r                   | insert_or_refresh_page                |
   | x                   | insert_or_close_buffer                |
+  | M-i                 | eval_js_file                          |
   | M-u                 | clear_focus                           |
 
 * Browser Edit Mode
