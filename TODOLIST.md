@@ -1,7 +1,6 @@
 ## Todo list
 * Terminal: finish feature with xterm.js JavaScript API.
 * Browser: use javascript popup youdao translate instead sdcv solution.
-* ImageViewer: add zoom support
 * Support HiDPI? I haven't HiDPI screen.
 * Aria2 client is awesome
 * Fix scroll render bug of RSS Reader that cause by QGraphicsScene.
