@@ -42,8 +42,8 @@
   | M-S                 | Open link in new tab                  |
   | M-d                 | Open link in background tab           |
   | M-v                 | Scroll down page                      |
-  | M-<                 | Scroll to top                         |
-  | M->                 | Scroll to bottom                      |
+  | M-<                 | Scroll to bottom                      |
+  | M->                 | Scroll to top                         |
   | M-t                 | New blank page                        |
   | C-a                 | Select all text or input text         |
   | <f5>                | Refresh page                          |
@@ -113,8 +113,20 @@
   *Keybinding Variable*: =eaf-image-viewer-keybinding=
   | Image Viewer Key | Event                                    |
   |------------------+------------------------------------------|
-  | j                | Load next image in current directory     |
-  | k                | Load previous image in current directory |
+  | n                | Load next image in current directory     |
+  | p                | Load previous image in current directory |
+  | SPC              | Load previous image in current directory |
+  | -                | Zoom out image                           |
+  | +                | Zoom in image                            |
+  | 0                | Zoom reset image                         |
+  | j                | Scroll up                                |
+  | k                | Scroll down                              |
+  | h                | Scroll left                              |
+  | l                | Scroll right                             |
+  | ,                | Scroll up page                           |
+  | .                | Scroll down page                         |
+  | <                | Scroll to bottom                         |
+  | >                | Scroll to begin                          |
 * Terminal
   *Keybinding Variable*: =eaf-terminal-keybinding=
   | Terminal Key | Event    |
@@ -150,8 +162,8 @@
   | C-p            | Scroll down                  |
   | C-v            | Scroll up page               |
   | M-v            | Scroll down page             |
-  | M-<            | Scroll to top                |
-  | M->            | Scroll to bottom             |
+  | M-<            | Scroll to bottom             |
+  | M->            | Scroll to top                |
   | C-s            | Search forward               |
   | C-r            | Search backward              |
   | M-s            | Open link                    |
