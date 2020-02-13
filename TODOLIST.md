@@ -1,4 +1,3 @@
-## Todo list
 * Terminal: finish feature with xterm.js JavaScript API.
 * Browser: download file with aria2, then add javascript/aria2 library for download page.
 * Use MPD and JavaScript build music player. ;)
