@@ -8,6 +8,19 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
      (setq browse-url-browser-function 'eaf-open-browser)
      (defalias 'browse-web #'eaf-open-browser)
    #+END_SRC
+** Customize Aria2 Options
+   Browser will download file under ```~/Downloads```, you can customize download path with below code:
+   #+BEGIN_SRC emacs-lisp
+     (eaf-setq eaf-browser-aria2-download-path "other_path")
+   #+END_SRC
+   
+   Aria2 only support HTTP proxy, you can use below code set HTTP proxy for aria2c:
+   #+BEGIN_SRC emacs-lisp
+     (eaf-setq eaf-browser-aria2-proxy-host "127.0.0.1")
+     (eaf-setq eaf-browser-aria2-proxy-port "port")
+   #+END_SRC
+   
+   If local only have socks5 proxy, you perhaps need privoxy convert socks5 proxy to http proxy.
 ** Disable Saving Browsing History
    The browsing history is automatically saved, by default. It is helpful for users to find a previous opened page using =M-x eaf-open-browser-with-history=. You can turn that off by
    #+begin_src emacs-lisp
