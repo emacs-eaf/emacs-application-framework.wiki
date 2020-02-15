@@ -11,7 +11,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 ** Customize Aria2 Options
    Browser will download file under ~/Downloads, you can customize download path with below code:
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-aria2-download-path "other_path")
+     (eaf-setq eaf-browser-download-path "other_path")
    #+END_SRC
    
    Aria2 only support HTTP proxy, you can use below code set HTTP proxy for aria2c:
