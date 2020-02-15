@@ -9,7 +9,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
      (defalias 'browse-web #'eaf-open-browser)
    #+END_SRC
 ** Customize Aria2 Options
-   Browser will download file under ```~/Downloads```, you can customize download path with below code:
+   Browser will download file under ~/Downloads, you can customize download path with below code:
    #+BEGIN_SRC emacs-lisp
      (eaf-setq eaf-browser-aria2-download-path "other_path")
    #+END_SRC
