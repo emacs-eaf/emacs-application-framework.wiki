@@ -18,7 +18,6 @@
   | Browser Key         | Event                                 |
   |---------------------+---------------------------------------|
   | Left Button         | Open link in current tab              |
-  | Ctrl + Left Button  | Open link in new tab                  |
   | Ctrl + Double Click | Use sdcv translate selected text      |
   | M-f                 | Forward page in history               |
   | M-b                 | Backward page in history              |
