@@ -67,9 +67,10 @@
   | r                   | insert_or_refresh_page                |
   | x                   | insert_or_close_buffer                |
   | i                   | insert_or_open_download_manage_page   |
-  | -                   | Zoom out                            |
-  | \=                  | Zoom in                             |
-  | 0                   | Zoom reset                          |
+  | m                   | insert_or_save_as_bookmark            |
+  | -                   | insert_or_zoom_out                    |
+  | \=                  | insert_or_zoom_in                     |
+  | 0                   | insert_or_zoom_reset                  |
   | M-i                 | open_download_manage_page             |
   | M-p                 | eval_js_file                          |
   | M-u                 | clear_focus                           |
