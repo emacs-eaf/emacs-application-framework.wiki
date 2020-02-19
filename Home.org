@@ -10,5 +10,5 @@
   Snippets to integrate with Helm.
 * [[Hacking]]
   Document explaining the structure of EAF.
-* [[TODOLIST]]
+* [[Todo List]]
   Some things you can start hacking now ;)
