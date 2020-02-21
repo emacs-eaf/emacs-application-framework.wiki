@@ -6,12 +6,12 @@
     (eaf-bind-key scroll_up "C-n" eaf-pdf-viewer-keybinding)
   #+END_SRC
 * Global keybindings
-  | Global Key | Event                                          |
-  |------------+------------------------------------------------|
-  | C-h m      | Keybindings list                               |
-  | C-c b      | Open bookmark                                  |
-  | M-/        | Copy current file path or web URL to clipboard |
-  | M-[        | Share current file path or web URI as QRCode   |
+  | Global Key | Event                 |
+  |------------+-----------------------|
+  | C-h m      | eaf-describe-bindings |
+  | C-c b      | eaf-open-bookmark     |
+  | M-/        | eaf-get-path-or-url   |
+  | M-[        | eaf-share-path-or-url |
 
 * Browser & Markdown Previewer & Org Previewer
   *Keybinding Variable*: =eaf-browser-keybinding=
@@ -19,33 +19,31 @@
   |---------------------+---------------------------------------|
   | Left Button         | Open link in current tab              |
   | Ctrl + Double Click | Use sdcv translate selected text      |
-  | M-f                 | Forward page in history               |
-  | M-b                 | Backward page in history              |
-  | M-q                 | Delete all cookies                    |
-  | C-a                 | Move cursor to beginning of text      |
-  | C-e                 | Move cursor to end of text            |
-  | C-=                 | Zoom in                               |
-  | C--                 | Zoom out                              |
-  | C-0                 | Zoom reset                            |
-  | C-n                 | Scroll up                             |
-  | C-p                 | Scroll down                           |
-  | C-f                 | Scroll right                          |
-  | C-b                 | Scroll left                           |
-  | C-v                 | Scroll up page                        |
-  | C-s                 | Search forward                        |
-  | C-r                 | Search backward                       |
-  | C-/                 | Undo action                           |
-  | M-e                 | Edit text focus                       |
-  | M-_                 | Redo action                           |
-  | M-s                 | Open link                             |
-  | M-S                 | Open link in new tab                  |
-  | M-d                 | Open link in background tab           |
-  | M-v                 | Scroll down page                      |
-  | M-<                 | Scroll to bottom                      |
-  | M->                 | Scroll to top                         |
-  | M-t                 | New blank page                        |
-  | C-a                 | Select all text or input text         |
-  | <f5>                | Refresh page                          |
+  | M-f                 | history_forward                       |
+  | M-b                 | history_backward                      |
+  | M-q                 | clear_all_cookies                     |
+  | C-a                 | select_all_or_input_text              |
+  | C-=                 | zoom_in                               |
+  | C--                 | zoom_out                              |
+  | C-0                 | zoom_reset                            |
+  | C-n                 | scroll_up                             |
+  | C-p                 | scroll_down                           |
+  | C-f                 | scroll_right                          |
+  | C-b                 | scroll_left                           |
+  | C-v                 | scroll_up_page                        |
+  | M-v                 | scroll_down_page                      |
+  | M-<                 | scroll_to_bottom                      |
+  | M->                 | scroll_to_begin                       |
+  | C-s                 | search_text_forward                   |
+  | C-r                 | search_text_backward                  |
+  | C-/                 | undo_action                           |
+  | M-_                 | redo_action                           |
+  | M-e                 | edit_focus_text                       |
+  | M-s                 | open_link                             |
+  | M-S                 | open_link_in_new_buffer               |
+  | M-d                 | open_link_in_background_buffer        |
+  | M-t                 | new_blank_page                        |
+  | <f5>                | refresh_page                          |
   | SPC                 | insert_or_scroll_up_page              |
   | J                   | insert_or_goto_left_tab               |
   | K                   | insert_or_goto_right_tab              |
@@ -80,99 +78,105 @@
   | Browser Key | Event                              |
   |-------------+------------------------------------|
   | C-c C-c     | eaf-edit-buffer-confirm            |
-  | C-c C-k     | eaf-edit-buffer-cancel             |
-  | C-c C-t     | eaf-edit-buffer-switch-to-org-mode |
+  | C-c C-K     | eaf-edit-buffer-cancel             |
+  | C-c C-K     | eaf-edit-buffer-switch-to-org-mode |
 
 * PDF Viewer
   *Keybinding Variable*: =eaf-pdf-viewer-keybinding=
   | PDF Viewer Key | Event                               |
   |----------------+-------------------------------------|
-  | j              | Scroll up                           |
-  | k              | Scroll down                         |
-  | SPC            | Scroll up page                      |
-  | b              | Scroll down page                    |
-  | ,              | Scroll to end                       |
-  | .              | Scroll to home                      |
-  | t              | Toggle read mode                    |
-  | -              | Zoom out                            |
-  | \=             | Zoom in                             |
-  | 0              | Zoom reset                          |
-  | g              | Goto page                           |
-  | p              | Goto to percent                     |
-  | [              | Save current position               |
-  | ]              | Jump to saved position              |
-  | i              | Toggle inverted mode                |
-  | m              | Toggle mark link                    |
-  | C-n            | Scroll up                           |
-  | C-p            | Scroll down                         |
-  | C-v            | Scroll up page                      |
-  | M-v            | Scroll down page                    |
-  | C-s            | Search forward                      |
-  | C-r            | Search backward                     |
+  | j              | scroll_up                           |
+  | k              | scroll_down                         |
+  | SPC            | scroll_up_page                      |
+  | b              | scroll_down_page                    |
+  | ,              | scroll_to_end                       |
+  | .              | scroll_to_home                      |
+  | t              | toggle_read_mode                    |
+  | -              | zoom_out                            |
+  | \=             | zoom_in                             |
+  | 0              | zoom_reset                          |
+  | g              | jump_to_page                        |
+  | p              | jump_to_percent                     |
+  | [              | save_current_pos                    |
+  | ]              | jump_to_saved_pos                   |
+  | i              | toggle_inverted_mode                |
+  | m              | toggle_mark_link                    |
+  | C-n            | scroll_up                           |
+  | C-p            | scroll_down                         |
+  | C-v            | scroll_up_page                      |
+  | M-v            | scroll_down_page                    |
+  | C-s            | search_text_forward                 |
+  | C-r            | search_text_backward                |
   | Double Click   | Use sdcv translate word under point |
+
 * Video Player
   *Keybinding Variable*: =eaf-video-player-keybinding=
   | Video Player Key | Event         |
   |------------------+---------------|
-  | SPC              | Play or Pause |
-  | h                | Seek backward |
-  | l                | Seek forward  |
+  | SPC              | toggle_play   |
+  | h                | play_backward |
+  | l                | play_forward  |
 * Image Viewer
   *Keybinding Variable*: =eaf-image-viewer-keybinding=
-  | Image Viewer Key | Event                                    |
-  |------------------+------------------------------------------|
-  | n                | Load next image in current directory     |
-  | p                | Load previous image in current directory |
-  | SPC              | Load previous image in current directory |
-  | -                | Zoom out image                           |
-  | +                | Zoom in image                            |
-  | 0                | Zoom reset image                         |
-  | j                | Scroll up                                |
-  | k                | Scroll down                              |
-  | h                | Scroll left                              |
-  | l                | Scroll right                             |
-  | ,                | Scroll up page                           |
-  | .                | Scroll down page                         |
-  | <                | Scroll to bottom                         |
-  | >                | Scroll to begin                          |
+  | Image Viewer Key | Event            |
+  |------------------+------------------|
+  | n                | load_next_image  |
+  | p                | load_prev_image  |
+  | SPC              | load_prev_image  |
+  | -                | zoom_out         |
+  | +                | zoom_in          |
+  | 0                | zoom_reset       |
+  | j                | scroll_up        |
+  | k                | scroll_down      |
+  | h                | scroll_left      |
+  | l                | scroll_right     |
+  | ,                | scroll_up_page   |
+  | .                | scroll_down_page |
+  | <                | scroll_to_bottom |
+  | >                | scroll_to_begin  |
 * Terminal
   *Keybinding Variable*: =eaf-terminal-keybinding=
-  | Terminal Key | Event    |
-  |--------------+----------|
-  | C-=          | Zoom in  |
-  | C--          | Zoom out |
+  | Terminal Key | Event                        |
+  |--------------+------------------------------|
+  | C--          | zoom_out                     |
+  | C-=          | zoom_in                      |
+  | C-0          | zoom_reset                   |
+  | C-S-c        | copy_text                    |
+  | C-S-v        | yank_text                    |
+  | C-c C-c      | eaf-send-cancel-key-sequence |
+  | Other key    | eaf-send-key-sequence        |
 * Camera
   *Keybinding Variable*: =eaf-camera-keybinding=
   | Camera Key | Event      |
   |------------+------------|
-  | j          | Take photo |
+  | j          | take_photo |
 * RSS Reader
   *Keybinding Variable*: =eaf-rss-reader-keybinding=
-  | RSS Reader Key | Event                        |
-  |----------------+------------------------------|
-  | a              | Add subscription             |
-  | d              | Delete subscription          |
-  | n              | Select next subscription     |
-  | p              | Select previous subscription |
-  | N              | Select last subscription     |
-  | P              | Select first subscription    |
-  | j              | Select next article          |
-  | k              | Select previous article      |
-  | J              | Select last article          |
-  | K              | Select first article         |
-  | ,              | Scroll up                    |
-  | .              | Scroll down                  |
-  | SPC            | Scroll up page               |
-  | b              | Scroll down page             |
-  | <              | Scroll to top                |
-  | >              | Scroll to bottom             |
-  | C-n            | Scroll up                    |
-  | C-p            | Scroll down                  |
-  | C-v            | Scroll up page               |
-  | M-v            | Scroll down page             |
-  | M-<            | Scroll to bottom             |
-  | M->            | Scroll to top                |
-  | C-s            | Search forward               |
-  | C-r            | Search backward              |
-  | M-s            | Open link                    |
-  | M-S            | Open link in new tab         |
+  | RSS Reader Key | Event                   |
+  |----------------+-------------------------|
+  | a              | add_subscription        |
+  | d              | delete_subscription     |
+  | n              | next_subscription       |
+  | p              | prev_subscription       |
+  | N              | last_subscription       |
+  | P              | first_subscription      |
+  | j              | next_article            |
+  | k              | previous_article        |
+  | J              | last_article            |
+  | K              | first_article           |
+  | ,              | scroll_up               |
+  | .              | scroll_down             |
+  | SPC            | scroll_up_page          |
+  | b              | scroll_down_page        |
+  | <              | scroll_to_begin         |
+  | >              | scroll_to_bottom        |
+  | C-n            | scroll_up               |
+  | C-p            | scroll_down             |
+  | C-v            | scroll_up_page          |
+  | M-v            | scroll_down_page        |
+  | M-<            | scroll_to_bottom        |
+  | M->            | scroll_to_begin         |
+  | C-s            | search_forward          |
+  | C-r            | search_backward         |
+  | M-s            | open_link               |
+  | M-S            | open_link_in_new_buffer |
