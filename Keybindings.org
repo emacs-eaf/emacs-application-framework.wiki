@@ -78,8 +78,8 @@
   | Browser Key | Event                              |
   |-------------+------------------------------------|
   | C-c C-c     | eaf-edit-buffer-confirm            |
-  | C-c C-K     | eaf-edit-buffer-cancel             |
-  | C-c C-K     | eaf-edit-buffer-switch-to-org-mode |
+  | C-c C-k     | eaf-edit-buffer-cancel             |
+  | C-c C-t     | eaf-edit-buffer-switch-to-org-mode |
 
 * PDF Viewer
   *Keybinding Variable*: =eaf-pdf-viewer-keybinding=
