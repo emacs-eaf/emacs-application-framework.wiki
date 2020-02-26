@@ -265,5 +265,6 @@
   | d            | insert_or_remove_node       |
   | f            | insert_or_update_node_topic |
   | t            | insert_or_toggle_node       |
-  | a            | insert_or_save_screenshot   |
+  | 1            | insert_or_save_screenshot   |
+  | 2            | insert_or_save_file         |
   
