@@ -242,29 +242,30 @@
   | M-S            | open_link_in_new_buffer |
 * Mind Map
   *Keybinding Variable*: =eaf-mindmap-keybinding=
-  | Terminal Key | Event                       |
-  |--------------+-----------------------------|
-  | TAB          | add_sub_node                |
-  | DELETE       | remove_node                 |
-  | C--          | zoom_out                    |
-  | C-=          | zoom_in                     |
-  | C-0          | zoom_reset                  |
-  | M-m          | update_node_topic           |
-  | M-r          | refresh_page                |
-  | M-j          | select_down_node            |
-  | M-k          | select_up_node              |
-  | M-h          | select_left_node            |
-  | M-l          | select_right_node           |
-  | j            | insert_or_select_down_node  |
-  | k            | insert_or_select_up_node    |
-  | h            | insert_or_select_left_node  |
-  | l            | insert_or_select_right_node |
-  | -            | insert_or_zoom_out          |
-  | =            | insert_or_zoom_in           |
-  | 0            | insert_or_zoom_reset        |
-  | d            | insert_or_remove_node       |
-  | f            | insert_or_update_node_topic |
-  | t            | insert_or_toggle_node       |
-  | 1            | insert_or_save_screenshot   |
-  | 2            | insert_or_save_file         |
+  | Terminal Key | Event                            |
+  |--------------+----------------------------------|
+  | TAB          | add_sub_node                     |
+  | DELETE       | remove_node                      |
+  | C--          | zoom_out                         |
+  | C-=          | zoom_in                          |
+  | C-0          | zoom_reset                       |
+  | M-m          | update_node_topic                |
+  | M-r          | refresh_page                     |
+  | M-j          | select_down_node                 |
+  | M-k          | select_up_node                   |
+  | M-h          | select_left_node                 |
+  | M-l          | select_right_node                |
+  | j            | insert_or_select_down_node       |
+  | k            | insert_or_select_up_node         |
+  | h            | insert_or_select_left_node       |
+  | l            | insert_or_select_right_node      |
+  | -            | insert_or_zoom_out               |
+  | =            | insert_or_zoom_in                |
+  | 0            | insert_or_zoom_reset             |
+  | d            | insert_or_remove_node            |
+  | f            | insert_or_update_node_topic      |
+  | t            | insert_or_toggle_node            |
+  | i            | insert_or_change_node_background |
+  | 1            | insert_or_save_screenshot        |
+  | 2            | insert_or_save_file              |
   
