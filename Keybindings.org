@@ -245,6 +245,7 @@
   | Terminal Key | Event                            |
   |--------------+----------------------------------|
   | TAB          | add_sub_node                     |
+  | RET          | add_brother_node                 |
   | DELETE       | remove_node                      |
   | C--          | zoom_out                         |
   | C-=          | zoom_in                          |
@@ -268,5 +269,5 @@
   | i            | insert_or_change_node_background |
   | 1            | insert_or_save_screenshot        |
   | 2            | insert_or_save_file              |
-  | 2            | insert_or_save_org_file          |
+  | 3            | insert_or_save_org_file          |
   
