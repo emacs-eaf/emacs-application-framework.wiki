@@ -44,6 +44,7 @@
   | M-d                 | open_link_in_background_buffer        |
   | M-t                 | new_blank_page                        |
   | <f5>                | refresh_page                          |
+  | <f12>               | open_dev_tool_page                    |
   | SPC                 | insert_or_scroll_up_page              |
   | J                   | insert_or_goto_left_tab               |
   | K                   | insert_or_goto_right_tab              |
