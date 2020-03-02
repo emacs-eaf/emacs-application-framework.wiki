@@ -43,6 +43,7 @@
   | M-S                 | open_link_in_new_buffer               |
   | M-d                 | open_link_in_background_buffer        |
   | M-t                 | new_blank_page                        |
+  | M-g                 | exit_fullscreen                       |
   | <f5>                | refresh_page                          |
   | <f12>               | open_dev_tool_page                    |
   | SPC                 | insert_or_scroll_up_page              |
