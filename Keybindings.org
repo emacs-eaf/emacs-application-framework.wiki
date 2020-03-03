@@ -73,6 +73,7 @@
   | \=                  | insert_or_zoom_in                     |
   | 0                   | insert_or_zoom_reset                  |
   | M-i                 | open_download_manage_page             |
+  | M-o                 | eval_js                               |
   | M-p                 | eval_js_file                          |
   | M-u                 | clear_focus                           |
 
