@@ -131,6 +131,7 @@
   | l                | play_forward       |
   | j                | decrease_volume    |
   | k                | increase_volume    |
+  | r                | restart            |
   | C-=              | zoom_in            |
   | C--              | zoom_out           |
   | C-0              | zoom_reset         |
