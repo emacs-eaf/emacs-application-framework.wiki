@@ -119,6 +119,22 @@
   | SPC              | toggle_play   |
   | h                | play_backward |
   | l                | play_forward  |
+* JS Video Player
+  *Keybinding Variable*: =eaf-js-video-player-keybinding=
+  | Video Player Key | Event              |
+  |------------------+--------------------|
+  | SPC              | toggle_play        |
+  | M-g              | exit_fullscreen    |
+  | <f12>            | open_dev_tool_page |
+  | f                | toggle_fullscreen  |
+  | h                | play_backward      |
+  | l                | play_forward       |
+  | j                | decrease_volume    |
+  | k                | increase_volume    |
+  | C-=              | zoom_in            |
+  | C--              | zoom_out           |
+  | C-0              | zoom_reset         |
+
 * Image Viewer
   *Keybinding Variable*: =eaf-image-viewer-keybinding=
   | Image Viewer Key | Event            |
