@@ -69,6 +69,7 @@
   | i                   | insert_or_open_download_manage_page   |
   | m                   | insert_or_save_as_bookmark            |
   | o                   | insert_or_open_url                    |
+  | y                   | insert_or_download_youtube_video      |
   | -                   | insert_or_zoom_out                    |
   | \=                  | insert_or_zoom_in                     |
   | 0                   | insert_or_zoom_reset                  |
