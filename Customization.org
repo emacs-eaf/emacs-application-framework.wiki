@@ -41,7 +41,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 ** Default Zoom
    Default zoom of EAF Browser is =1.0=, you can set the default zoom by
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browse-default-zoom "1.25")
+     (eaf-setq eaf-browser-default-zoom "1.25")
    #+END_SRC
 ** Disable JavaScript
    For reasons, some people may prefer to disable JavaScript for the EAF Browser. The option has been provided.
