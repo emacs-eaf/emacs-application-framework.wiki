@@ -31,6 +31,8 @@
   | C-f                 | scroll_right                          |
   | C-b                 | scroll_left                           |
   | C-v                 | scroll_up_page                        |
+  | M-w                 | copy_text                             |
+  | C-w                 | kill_text                             |
   | M-v                 | scroll_down_page                      |
   | M-<                 | scroll_to_bottom                      |
   | M->                 | scroll_to_begin                       |
