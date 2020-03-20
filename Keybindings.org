@@ -15,6 +15,7 @@
   | C-c b | eaf-open-bookmark     |
   | C-c e | eaf-open-external     |
   | M-/   | eaf-get-path-or-url   |
+  | M-'   | eaf-toggle-fullscreen |
   | M-[   | eaf-share-path-or-url |
 
 * Browser Edit Mode
@@ -152,7 +153,6 @@
 | SPC | toggle_play |
 | M-g | exit_fullscreen |
 | <f12> | open_dev_tool_page |
-| f | toggle_fullscreen |
 | h | backward |
 | l | forward |
 | r | restart |
