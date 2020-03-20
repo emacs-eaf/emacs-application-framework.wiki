@@ -3,3 +3,4 @@
 * Browser: auto fill password.
 * Use MPD and JavaScript build music player. ;)
 * Fix scroll render bug of RSS Reader that cause by QGraphicsScene.
+* Mindmap: support multi-line insert dons nodes.
