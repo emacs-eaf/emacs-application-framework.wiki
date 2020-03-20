@@ -8,12 +8,11 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
      (setq browse-url-browser-function 'eaf-open-browser)
      (defalias 'browse-web #'eaf-open-browser)
    #+END_SRC
-** Dark Mode the browser
+** Dark Mode
+   Default, EAF will switch to dark mode if your Emacs theme is dark.
+   Anyway you can control dark mode with below commands:
    #+BEGIN_SRC emacs-lisp
      (eaf-setq eaf-browser-dark-mode "true")
-   #+END_SRC
-** Dark Mode the mindmap
-   #+BEGIN_SRC emacs-lisp
      (eaf-setq eaf-mindmap-dark-mode "true")
    #+END_SRC
 ** Customize Download Path
