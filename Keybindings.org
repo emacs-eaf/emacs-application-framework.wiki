@@ -29,13 +29,6 @@
   *Keybinding Variable*: =eaf-browser-keybinding=
 | Key | Event |
 |-----+------|
-| M-r | refresh_page |
-| M-H | open_link_new_buffer |
-| M-h | open_link |
-| M-n | scroll_up_page |
-| M-k | scroll_down |
-| M-j | scroll_up |
-| C-? | redo_action |
 | C-- | zoom_out |
 | C-= | zoom_in |
 | C-0 | zoom_reset |
