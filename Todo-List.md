@@ -1,7 +1,6 @@
 * Add QWidget scroll to support mindmap and image viewer.
 * Browser: ad block plugin.
 * Browser: auto fill password.
-* Browser: support view source.
 * Use MPD and JavaScript build music player. ;)
 * Fix scroll render bug of RSS Reader that cause by QGraphicsScene.
 * Mindmap: support multi-line insert dons nodes.
