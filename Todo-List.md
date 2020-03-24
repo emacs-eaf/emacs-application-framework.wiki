@@ -1,3 +1,4 @@
+* Core: support call emacs method at python side.
 * Add QWidget scroll to support mindmap and image viewer.
 * Browser: ad block plugin.
 * Browser: auto fill password.
