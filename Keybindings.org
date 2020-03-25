@@ -91,8 +91,11 @@
 | M-u | clear_focus |
 | M-i | open_download_manage_page |
 | M-o | eval_js |
-| M-p | scroll_down_page |
+| M-O | eval_js_file |
 | M-g | exit_fullscreen |
+| M-, | eaf-send-down-key |
+| M-. | eaf-send-up-key |
+| M-m | eaf-send-return-key |
 | <f5> | emacs-session-save |
 | <f12> | open_dev_tool_page |
 | <C-return> | eaf-send-ctrl-return-sequence |
@@ -252,6 +255,7 @@
 | RET | add_brother_node |
 | <deletechar> | remove_node |
 | M-m | update_node_topic |
+| M-e | update_node_topic_inline |
 | M-r | refresh_page |
 | C-- | zoom_out |
 | C-= | zoom_in |
