@@ -66,6 +66,7 @@
 | f | insert_or_open_link |
 | F | insert_or_open_link_background_buffer |
 | D | insert_or_open_link_new_buffer |
+| c | insert_or_copy_link |
 | d | insert_or_scroll_up_page |
 | u | insert_or_scroll_down_page |
 | H | insert_or_history_backward |
@@ -86,6 +87,7 @@
 | Y | insert_or_download_youtube_audio |
 | p | insert_or_toggle_device |
 | s | insert_or_save_as_pdf |
+| S | insert_or_save_as_single_file |
 | v | insert_or_view_source |
 | C-a | select_all_or_input_text |
 | M-u | clear_focus |
