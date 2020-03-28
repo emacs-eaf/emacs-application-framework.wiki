@@ -9,5 +9,4 @@
 * Mermaid: support dark mode.
 * PDF: fix blurry and color cast, https://emacs-china.org/t/topic/6199/889?u=manateelazycat
 * Fix bug: aria2 always download multiple documents
-* Browser: vimium copy link
 * Browser: smart select text area by cursor.
