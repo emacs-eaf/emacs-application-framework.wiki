@@ -57,8 +57,8 @@
 | M-> | watch-other-window-down-line |
 | M-t | new_blank_page |
 | SPC | insert_or_scroll_up_page |
-| J | insert_or_goto_left_tab |
-| K | insert_or_goto_right_tab |
+| J | insert_or_select_left_tab |
+| K | insert_or_select_right_tab |
 | j | insert_or_scroll_up |
 | k | insert_or_scroll_down |
 | h | insert_or_scroll_left |
@@ -313,8 +313,8 @@
 | M-> | scroll_to_bottom |
 | M-t | new_blank_page |
 | SPC | insert_or_scroll_up_page |
-| J | insert_or_goto_left_tab |
-| K | insert_or_goto_right_tab |
+| J | insert_or_select_left_tab |
+| K | insert_or_select_right_tab |
 | j | insert_or_scroll_up |
 | k | insert_or_scroll_down |
 | h | insert_or_scroll_left |
