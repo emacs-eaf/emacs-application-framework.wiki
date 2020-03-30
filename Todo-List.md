@@ -7,6 +7,5 @@
 * Mindmap: support multi-line insert dons nodes.
 * Mindmap: change node color, pick from color list.
 * Mermaid: support dark mode.
-* Fix bug: aria2 always download multiple documents
 * Browser: smart select text area by cursor.
 * PDF: make it support drag select, use view.py handle click/move/release event, not buffer.widget.
