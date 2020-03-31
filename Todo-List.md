@@ -9,4 +9,3 @@
 * Mermaid: support dark mode.
 * Browser: smart select text area by cursor.
 * PDF: make it support drag select, use view.py handle click/move/release event, not buffer.widget.
-* Mindmap: use mindmap generate doc document.
