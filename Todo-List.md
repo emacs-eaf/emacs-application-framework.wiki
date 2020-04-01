@@ -1,4 +1,5 @@
 * Core: support call emacs method at python side.
+* Buffer: support popup keybinding help layer.
 * Add QWidget scroll to support mindmap and image viewer.
 * Browser: ad block plugin.
 * Browser: auto fill password.
