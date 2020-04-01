@@ -12,3 +12,4 @@
 * PDF: make it support drag select, use view.py handle click/move/release event, not buffer.widget.
 * Mindmap: export org with correct indent level.
 * Browser: copy <code> tag content with vimium style.
+* Terminal: use xterm.js develop terminal app instead wetty.
