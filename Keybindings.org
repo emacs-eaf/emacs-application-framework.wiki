@@ -219,6 +219,10 @@
 | C-c C-c | eaf-send-second-key-sequence |
 | C-c C-x | eaf-send-second-key-sequence |
 | <f12> | open_dev_tool_page |
+| M-w | copy_text |
+| C-y | yank_text |
+| C-S-a | select_all |
+| C-S-l | clear_selection |
 
 * The keybinding of EAF Camera.
   *Keybinding Variable*: =eaf-camera-keybinding=
@@ -348,3 +352,4 @@
 | <f5> | refresh_page |
 | <f12> | open_dev_tool_page |
 
+  
