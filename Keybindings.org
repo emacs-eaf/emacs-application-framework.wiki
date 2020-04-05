@@ -218,6 +218,7 @@
 | M-d | eaf-send-key-sequence |
 | C-c C-c | eaf-send-second-key-sequence |
 | C-c C-x | eaf-send-second-key-sequence |
+| <f12> | open_dev_tool_page |
 
 * The keybinding of EAF Camera.
   *Keybinding Variable*: =eaf-camera-keybinding=
