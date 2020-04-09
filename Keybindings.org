@@ -224,6 +224,7 @@
 | C-y | yank_text |
 | C-S-a | select_all |
 | C-S-l | clear_selection |
+| M-DEL | eaf-send-alt-backspace-sequence |
 
 * The keybinding of EAF Camera.
   *Keybinding Variable*: =eaf-camera-keybinding=
