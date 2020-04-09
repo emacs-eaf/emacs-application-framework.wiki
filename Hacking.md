@@ -1,6 +1,6 @@
 ## The Framework of EAF
 
-![img](./screenshot/framework.png)
+![img](https://github.com/manateelazycat/emacs-application-framework/blob/master/screenshot/framework.png)
 
 * QGraphicsScene similar Emacs' buffer, control content and state.
 * QGraphicsView similar Emacs' window, control size and position.
