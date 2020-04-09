@@ -51,22 +51,26 @@ from PyQt5.QtWidgets import QPushButton
 from core.buffer import Buffer
 
 class AppBuffer(Buffer):
-    def __init__(self, buffer_id, url, arguments):
-        Buffer.__init__(self, buffer_id, url, arguments, True, QColor(0, 0, 0, 255))
+    def __init__(self, buffer_id, url, config_dir, arguments, emacs_var_dict, module_path, call_emacs):
+        Buffer.__init__(self, buffer_id, url, arguments, emacs_var_dict, module_path, call_emacs, True, QColor(0, 0, 0, 255))
 
-        self.add_widget(QPushButton("Hello, EAF hacker, it's work!!!"))
+        self.add_widget(QPushButton("Hello, EAF hacker, it's working!!!"))
         self.buffer_widget.setStyleSheet("font-size: 100px")
 ```
 
     Replace QPushButton with your PyQt5 widget.
 
-* buffer_id and url are need by framework, you just need pass those paramaters to Buffer class
+* ```buffer_id``` and ```url``` are need by framework, you just need pass those paramaters to Buffer class
 
-* third paramater True mean application content will fit size with emacs window size change, such as image viewer.
+* ```config_dir``` tell your Emacs's config dir, usually is ~/.emacs.d
 
-* third paramater False mean applicaton content won't fit size with emacs window size change, such as browser.
+* ```arguments``` use to pass additional parameters from Elisp to Python when you start app
 
-* fourth paramater is background color to fill application background.
+* ```emacs_var_dict``` is Emacs config that you can read at Python side, such as option ```eaf-browser-dark-mode```
+
+* ```module_path``` EAF module path, such as ```app.browser.buffer``` or ```app.terminal.buffer```
+
+* ```call_emacs``` use to call Elisp method at Python side
 
 2. Open file [eaf.el](core/eaf.el):
 ```Elisp
@@ -77,7 +81,6 @@ class AppBuffer(Buffer):
   (unless app-name
     (cond ((string-equal url "eaf-demo")
            (setq app-name "demo"))
-
 ...
 ```
 
@@ -123,6 +126,44 @@ Of course, eval any elisp code can implement by below method:
 ```Python
 self.eval_in_emacs.emit('''(message "hello")''')
 ```
+
+### Call elisp method on python side.
+
+```Python
+print(self.call_emacs("GetThemeMode") == "dark")
+```
+
+you need define Elisp DBus method in Emacs like this:
+
+```elisp
+(defun eaf-get-theme-mode ()
+  (format "%s"(frame-parameter nil 'background-mode)))
+
+(dbus-register-method
+ :session
+ "com.lazycat.emacs"
+ "/com/lazycat/emacs"
+ "com.lazycat.emacs"
+ "GetThemeMode"
+ 'eaf-get-theme-mode)
+```
+
+### Call Python method and store function result to temp Elisp variable
+
+In EAF buffer have interface ```get_url```
+
+```Python
+def get_url(self):
+    return ""
+```
+
+At Elisp side, we can use below code call Python method and store function result to Elisp variable:
+
+```Elisp
+(setq temp-var (eaf-call "call_function" eaf--buffer-id "get_url"))
+```
+
+Once you understand principle, you can define your own interface function in core/buffer.py , then use ```call_function``` method on Elisp side to fetch Python function result, don't need define temp elisp variable everywhere.
 
 ### Read user's input
 Below is code example from pdfviewer:
@@ -241,23 +282,6 @@ self.emacs_var_dict["eaf-camera-save-path"]
 ```
 
 Above is an example of ```eaf-camera-save-path```, you can customize any variable on elisp side actually, don't need modify python code to customize EAF application!
-
-### Call Python method and store function result to temp Elisp variable
-
-In EAF buffer have interface ```get_url```
-
-```Python
-def get_url(self):
-    return ""
-```
-
-At Elisp side, we can use below code call Python method and store function result to Elisp variable:
-
-```Elisp
-(setq temp-var (eaf-call "call_function" eaf--buffer-id "get_url"))
-```
-
-Once you understand principle, you can define your own interface function in core/buffer.py , then use ```call_function``` method on Elisp side to fetch Python function result, don't need define temp elisp variable everywhere.
 
 ## Todolist
 [Some things you can start hacking now ;)](TODOLIST)
