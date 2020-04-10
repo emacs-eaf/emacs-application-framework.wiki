@@ -1,3 +1,5 @@
+The following tasks just listed, welcome to hacking it!
+
 * Core: support popup keybinding help layer.
 * Core: add QWidget scroll to support mindmap and image viewer.
 * Core: fix scroll render bug of RSS Reader that cause by QGraphicsScene.
