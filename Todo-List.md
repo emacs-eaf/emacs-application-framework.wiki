@@ -1,14 +1,14 @@
-* Buffer: support popup keybinding help layer.
-* Add QWidget scroll to support mindmap and image viewer.
+* Core: support popup keybinding help layer.
+* Core: add QWidget scroll to support mindmap and image viewer.
+* Core: fix scroll render bug of RSS Reader that cause by QGraphicsScene.
 * Browser: ad block plugin.
 * Browser: auto fill password.
-* Use MPD and JavaScript build music player. ;)
-* Fix scroll render bug of RSS Reader that cause by QGraphicsScene.
+* Browser: smart select text area by cursor.
 * Mindmap: support multi-line insert dons nodes.
 * Mindmap: change node color, pick from color list.
-* Mermaid: support dark mode.
-* Browser: smart select text area by cursor.
-* PDF: make it support drag select, use view.py handle click/move/release event, not buffer.widget.
 * Mindmap: export org with correct indent level.
-* PDF: inverted background color same as brower's dark mode.
+* Mermaid: support dark mode.
 * Terminal: recive exit signal to close terminal buffer.
+* PDF: make it support drag select, use view.py handle click/move/release event, not buffer.widget.
+* PDF: inverted background color same as brower's dark mode.
+* Use MPD and JavaScript build music player. ;)
