@@ -11,3 +11,4 @@
 * PDF: make it support drag select, use view.py handle click/move/release event, not buffer.widget.
 * Mindmap: export org with correct indent level.
 * PDF: inverted background color same as brower's dark mode.
+* Terminal: recive exit signal to close terminal buffer.
