@@ -9,6 +9,7 @@
 * Mindmap: export org with correct indent level.
 * Mermaid: support dark mode.
 * Terminal: recive exit signal to close terminal buffer.
+* Terminal: add change directory signal in node-pty, and change Emacs default-directory variable real-time.
 * PDF: make it support drag select, use view.py handle click/move/release event, not buffer.widget.
 * PDF: inverted background color same as brower's dark mode.
 * Use MPD and JavaScript build music player. ;)
