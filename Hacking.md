@@ -284,4 +284,4 @@ self.emacs_var_dict["eaf-camera-save-path"]
 Above is an example of ```eaf-camera-save-path```, you can customize any variable on elisp side actually, don't need modify python code to customize EAF application!
 
 ## Todolist
-[Some things you can start hacking now ;)](TODOLIST)
+[Some things you can start hacking now ;)](Todo-List)
