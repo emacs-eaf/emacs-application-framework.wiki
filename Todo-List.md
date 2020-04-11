@@ -2,7 +2,6 @@ The following tasks just listed, welcome to hacking it!
 
 * Core: support popup keybinding help layer.
 * Core: add QWidget scroll to support mindmap and image viewer.
-* Core: fix scroll render bug of RSS Reader that cause by QGraphicsScene.
 * Browser: ad block plugin.
 * Browser: auto fill password.
 * Browser: smart select text area by cursor.
@@ -15,4 +14,5 @@ The following tasks just listed, welcome to hacking it!
 * PDF: make it support drag select, use view.py handle click/move/release event, not buffer.widget.
 * PDF: inverted background color same as brower's dark mode.
 * PDF: support scroll horizontally.
+* RSS Reader: best use JavaScript rewrite one, Qt version is too ugly.
 * Use MPD and JavaScript build music player. ;)
