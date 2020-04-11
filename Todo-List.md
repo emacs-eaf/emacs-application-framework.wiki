@@ -2,6 +2,7 @@ The following tasks just listed, welcome to hacking it!
 
 * Core: support popup keybinding help layer.
 * Core: add QWidget scroll to support mindmap and image viewer.
+* Core: save destroy_buffer interface, delete before_destroy_buffer interface.
 * Browser: ad block plugin.
 * Browser: auto fill password.
 * Browser: smart select text area by cursor.
