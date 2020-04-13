@@ -1,7 +1,7 @@
 The following tasks just listed, welcome to hacking it!
 
 * Core: support popup keybinding help layer.
-* Core: add QWidget scroll to support mindmap and image viewer.
+* Browser: rewrite scroll function to support all browser base apps, need figure out why toupad scroll can work and js function can't work.
 * Browser: ad block plugin.
 * Browser: auto fill password.
 * Browser: smart select text area by cursor.
