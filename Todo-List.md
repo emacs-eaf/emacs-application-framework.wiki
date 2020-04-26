@@ -13,6 +13,7 @@ The following tasks just listed, welcome to hacking it!
 * Mermaid: support dark mode.
 * Terminal: recive exit signal to close terminal buffer.
 * Terminal: add change directory signal in node-pty, and change Emacs default-directory variable real-time.
+* Terminal: sometimes terminal is blank, because server is not ready, we need refresh page after server ready.
 * PDF: inverted background color same as brower's dark mode.
 * PDF: jump to current position when popup outline.
 * RSS Reader: best use JavaScript rewrite one, Qt version is too ugly.
