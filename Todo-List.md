@@ -1,6 +1,7 @@
 The following tasks just listed, welcome to hacking it!
 
 * Core: support popup keybinding help layer.
+* Core: use cross-platform IPC instead DBus, WebSocket's async model is not suitable for replacement.
 * Core&Mac: make Qt's QGraphicsSence technologic support Mac platform.
 * Core&Mac: find Mac native cross-process reparent API to instead QWindow::setParent.
 * Browser: rewrite scroll function to support all browser base apps, need figure out why toupad scroll can work and js function can't work.
