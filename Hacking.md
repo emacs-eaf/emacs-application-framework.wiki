@@ -51,8 +51,8 @@ from PyQt5.QtWidgets import QPushButton
 from core.buffer import Buffer
 
 class AppBuffer(Buffer):
-    def __init__(self, buffer_id, url, config_dir, arguments, emacs_var_dict, module_path, call_emacs):
-        Buffer.__init__(self, buffer_id, url, arguments, emacs_var_dict, module_path, call_emacs, True)
+    def __init__(self, buffer_id, url, config_dir, arguments, emacs_var_dict, module_path):
+        Buffer.__init__(self, buffer_id, url, arguments, emacs_var_dict, module_path, True)
 
         self.add_widget(QPushButton("Hello, EAF hacker, it's working!!!"))
         self.buffer_widget.setStyleSheet("font-size: 100px")
@@ -69,8 +69,6 @@ class AppBuffer(Buffer):
 * ```emacs_var_dict``` is Emacs config that you can read at Python side, such as option ```eaf-browser-dark-mode```
 
 * ```module_path``` EAF module path, such as ```app.browser.buffer``` or ```app.terminal.buffer```
-
-* ```call_emacs``` use to call Elisp method at Python side
 
 2. Open file [eaf.el](core/eaf.el):
 ```Elisp
