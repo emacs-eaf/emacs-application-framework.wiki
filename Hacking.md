@@ -125,27 +125,6 @@ Of course, eval any elisp code can implement by below method:
 self.eval_in_emacs.emit('''(message "hello")''')
 ```
 
-### Call elisp method on python side.
-
-```Python
-print(self.call_emacs("GetThemeMode") == "dark")
-```
-
-you need define Elisp DBus method in Emacs like this:
-
-```elisp
-(defun eaf-get-theme-mode ()
-  (format "%s"(frame-parameter nil 'background-mode)))
-
-(dbus-register-method
- :session
- "com.lazycat.emacs"
- "/com/lazycat/emacs"
- "com.lazycat.emacs"
- "GetThemeMode"
- 'eaf-get-theme-mode)
-```
-
 ### Call Python method and store function result to temp Elisp variable
 
 In EAF buffer have interface ```get_url```
