@@ -1,4 +1,6 @@
-The following tasks just listed, welcome to hacking it!
+[2020 中国开源之夏](2020-中国开源之夏) Mentor: [Matthew Zeng](https://github.com/MatthewZMD) Email: matthewzmd@gmail.com
+
+Feel free to start hacking anything below!
 
 * Core: support popup keybinding help layer.
 * Core: use cross-platform IPC instead DBus, WebSocket's async model is not suitable for replacement.
