@@ -3,15 +3,13 @@
 Feel free to start hacking!
 
 | App          | Details                                                                                                                 | Difficulty/难度 |
-|--------------|-------------------------------------------------------------------------------------------------------------------------|-----------------|
+|--------------+-------------------------------------------------------------------------------------------------------------------------+-----------------|
 | Core         | MS Windows Support:                                                                                                     | Hard/高         |
-|              | - Use cross-platform IPC instead DBus                                                                                   |                 |
-|              | - WebSocket's async is not a suitable replacement                                                                       |                 |
+|              | - Use cross-platform IPC instead DBus (WebSocket's async is not a suitable replacement)                                 |                 |
 | Core         | MacOS Support:                                                                                                          | Hard/高         |
 |              | - Make Qt's QGraphicsSence technology support MacOS                                                                     |                 |
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                               |                 |
 | Core         | Use QTest&QTouchEventSequence simulate touch scroll event and control all browser base apps                             | Medium/中       |
-| Core         | Create translucent Qt layer to describe available keys                                                                  | Medium/中       |
 | Browser      | Create ad-blocker plugin                                                                                                | Medium/中       |
 | Browser      | Autofill password by storing password in a database                                                                     | Medium/中       |
 | Browser      | Smart select text area using cursor                                                                                     | Medium/中       |
@@ -26,4 +24,4 @@ Feel free to start hacking!
 | Mindmap      | Export org with correct indent level                                                                                    | Easy/低         |
 | RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                             | Hard/高         |
 | Mermaid      | Support dark mode                                                                                                       | Medium/中       |
-| Music Player | Create this new EAF App!                                                                                                | Medium/中       |
+| Music Player | Create Music Player Use MPD and JavaScript library                                                                      | Medium/中       |
