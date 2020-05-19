@@ -1,4 +1,4 @@
-[2020 中国开源之夏](2020-中国开源之夏) Mentor: [Matthew Zeng](https://github.com/MatthewZMD) Email: matthewzmd@gmail.com
+[[2020 中国开源之夏][2020-中国开源之夏]] Mentor: [[https://github.com/MatthewZMD][Matthew Zeng]] Email: matthewzmd@gmail.com
 
 Feel free to start hacking!
 
