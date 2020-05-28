@@ -2,26 +2,31 @@
 
 Feel free to start hacking!
 
-| App          | Details                                                                                                                 | Difficulty/难度 |
-|--------------+-------------------------------------------------------------------------------------------------------------------------+-----------------|
-| Core         | MS Windows Support:                                                                                                     | Hard/高         |
-|              | - Use cross-platform IPC instead DBus (WebSocket's async is not a suitable replacement)                                 |                 |
-| Core         | MacOS Support:                                                                                                          | Hard/高         |
-|              | - Make Qt's QGraphicsSence technology support MacOS                                                                     |                 |
-|              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                               |                 |
-| Core         | Use QTest&QTouchEventSequence simulate touch scroll event and control all browser base apps                             | Medium/中       |
-| Browser      | Create ad-blocker plugin                                                                                                | Medium/中       |
-| Browser      | Autofill password by storing password in a database                                                                     | Medium/中       |
-| Browser      | Smart select text area using cursor                                                                                     | Medium/中       |
-| PDF          | Invent a better dark mode color algorithm for PDF pages                                                                 | Medium/中       |
-| PDF          | Invent a better dark mode color algorithm for PDF pages **and** exclude images and graphs                               | Hard/高         |
-| Terminal     | Refresh page after server is ready because sometimes terminal is blank when opened                                      | Medium/中       |
-| Terminal     | Close terminal buffer with EXIT signal                                                                                  | Easy/低         |
-| Terminal     | Catch change directory signal in node-pty, rename terminal buffer and change Emacs default-directory variable real-time | Easy/低         |
-| Terminal     | Fix error in connection establishment: net::ERR_CONNECTION_REFUSED                                                      | Medium/中       |
-| Mindmap      | Change node color, pick from color list                                                                                 | Easy/低         |
-| Mindmap      | Support multi-line insert dons nodes                                                                                    | Easy/低         |
-| Mindmap      | Export org with correct indent level                                                                                    | Easy/低         |
-| RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                             | Hard/高         |
-| Mermaid      | Support dark mode                                                                                                       | Medium/中       |
-| Music Player | Create Music Player Use MPD and JavaScript library                                                                      | Medium/中       |
+| App          | Details                                                                                                                 | Difficulty/难度 | State (Open/Progress/PR/Done/Cancelled) |
+|--------------+-------------------------------------------------------------------------------------------------------------------------+-----------------+-----------------------------------------|
+| Core         | MS Windows Support:                                                                                                     | Hard/高         | Open                                    |
+|              | - Use cross-platform IPC instead DBus (WebSocket's async is not a suitable replacement)                                 |                 | Open                                    |
+| Core         | MacOS Support:                                                                                                          | Hard/高         | Open                                    |
+|              | - Make Qt's QGraphicsSence technology support MacOS                                                                     |                 | Open                                    |
+|              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                               |                 | Open                                    |
+| Core         | Use QTest&QTouchEventSequence simulate touch scroll event and control all browser base apps                             | Medium/中       | Open                                    |
+| Core         | Compatibility with HiDPi. Resolve issues in [[https://github.com/manateelazycat/emacs-application-framework/issues/287][#287]] and [[https://github.com/manateelazycat/emacs-application-framework/issues/288][#288]]                                                               | Medium/中       | Open                                    |
+| Core         | Investigate the possibility to support chemacs. If possible, support it, if not, explain. [[https://github.com/manateelazycat/emacs-application-framework/issues/297][#297]]                          | Easy/低         | Open                                    |
+| Core         | English documentation for all functions                                                                                 | Easy/低         | Open                                    |
+| Browser      | Create ad-blocker plugin                                                                                                | Medium/中       | Open                                    |
+| Browser      | Autofill password by storing password in a database                                                                     | Medium/中       | Open                                    |
+| Browser      | Smart select text area using cursor                                                                                     | Medium/中       | Open                                    |
+| Browser      | Mouseless browsing. [[https://github.com/manateelazycat/emacs-application-framework/issues/270][#270]]                                                                                                | Medium/中       | Open                                    |
+| PDF          | Invent a better dark mode color algorithm for PDF pages                                                                 | Medium/中       | Open                                    |
+| PDF          | Invent a better dark mode color algorithm for PDF pages **and** exclude images and graphs                               | Hard/高         | Open                                    |
+| Terminal     | Refresh page after server is ready because sometimes terminal is blank when opened                                      | Medium/中       | Open                                    |
+| Terminal     | Close terminal buffer with EXIT signal                                                                                  | Easy/低         | Open                                    |
+| Terminal     | Catch change directory signal in node-pty, rename terminal buffer and change Emacs default-directory variable real-time | Easy/低         | Open                                    |
+| Terminal     | Fix error in connection establishment: net::ERR_CONNECTION_REFUSED                                                      | Medium/中       | Open                                    |
+| Mindmap      | Change node color, pick from color list                                                                                 | Easy/低         | Open                                    |
+| Mindmap      | Support multi-line insert dons nodes                                                                                    | Easy/低         | Open                                    |
+| Mindmap      | Export org with correct indent level                                                                                    | Easy/低         | Open                                    |
+| RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                             | Medium/中       | Open                                    |
+| Mermaid      | Support dark mode                                                                                                       | Medium/中       | Open                                    |
+| Music Player | Create Music Player Using MPD and JavaScript library                                                                    | Medium/中       | Open                                    |
+| Painter      | Create this new app using wither Qt or JavaScript!                                                                      | Medium/中       | Open                                    |
