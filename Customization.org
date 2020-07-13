@@ -1,6 +1,18 @@
 There are certain variables will be shared across Emacs Lisp and Python. You can easily configure then with the function =eaf-setq=.
 
 Check the full list of configurable variables with =C-h v eaf-var-list=
+* Dark Mode
+  By default, a number of EAF apps will switch to dark mode if your current Emacs theme is dark.
+  You can override the default by setting it to =true=, =false=, or =follow=, which is unchanged.
+  #+BEGIN_SRC emacs-lisp
+    (eaf-setq eaf-browser-dark-mode "true")
+    (eaf-setq eaf-terminal-dark-mode "false")
+    (eaf-setq eaf-mindmap-dark-mode "follow") ; default option
+    (eaf-setq eaf-pdf-dark-mode "ignore") ; see below
+  #+END_SRC
+  In EAF PDF Viewer, since you can interactively toggle inverted mode using =i= (default keybinding), it has an *additional* option to be more flexible:
+
+  When =eaf-pdf-dark-mode= is =ignore=, opening a PDF file for the first time will =follow= the current Emacs theme. Toggle inverted mode however you want, closing the buffer will record the final state of the dark mode. Next time the PDF file opens, it will restore the previous state. Therefore eaf-pdf-dark-mode will differ per file.
 * EAF Browser
 ** Continue where you left off
    Similar to Chromium's =Setting -> On start-up -> Continue where you left off=. To enable, add following to the config:
@@ -16,19 +28,11 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
      (setq browse-url-browser-function 'eaf-open-browser)
      (defalias 'browse-web #'eaf-open-browser)
    #+END_SRC
-** Dark Mode
-   By default, a number of EAF apps will switch to dark mode if your current Emacs theme is dark.
-   You can override the default by setting it to =true=, =false=, or =follow=, which is unchanged.
+** Enable Adblocker
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-dark-mode "true")
-     (eaf-setq eaf-terminal-dark-mode "false")
-     (eaf-setq eaf-mindmap-dark-mode "follow") ; default option
-     (eaf-setq eaf-pdf-dark-mode "ignore") ; see below
+     (eaf-setq eaf-browser-enable-adblocker "true")
    #+END_SRC
-   In EAF PDF Viewer, since you can interactively toggle inverted mode using =i= (default keybinding), it has an *additional* option to be more flexible:
-
-   When =eaf-pdf-dark-mode= is =ignore=, opening a PDF file for the first time will =follow= the current Emacs theme. Toggle inverted mode however you want, closing the buffer will record the final state of the dark mode. Next time the PDF file opens, it will restore the previous state. Therefore eaf-pdf-dark-mode will differ per file.
-
+   You can always toggle adblocker using =M-a= (default keybinding).
 ** Customize Download Path
    Browser will download file under ~/Downloads, you can customize download path with below code:
    #+BEGIN_SRC emacs-lisp

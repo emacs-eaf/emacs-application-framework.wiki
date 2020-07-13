@@ -6,6 +6,8 @@
   Integration with Evil mode
 * [[Org][EAF + Org]]
   Integration with Org mode
+* [[Chemacs][EAF + Chemacs]]
+  Integration with [[https://github.com/plexus/chemacs][Chemacs]], the Emacs profile switcher.
 * [[Docker][EAF + Docker]]
   Instructions to run Emacs Application Framework with Docker.
 * [[Helm][EAF + Helm]]
