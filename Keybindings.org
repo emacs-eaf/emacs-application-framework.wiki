@@ -50,7 +50,8 @@
 | M-w | copy_text |
 | M-f | history_forward |
 | M-b | history_backward |
-| M-q | clear_all_cookies |
+| M-q | clear_cookies |
+| M-a | toggle_adblocker |
 | C-M-q | clear_history |
 | M-v | scroll_down_page |
 | M-< | watch-other-window-up-line |
@@ -84,7 +85,7 @@
 | = | insert_or_zoom_in |
 | 0 | insert_or_zoom_reset |
 | m | insert_or_save_as_bookmark |
-| o | insert_or_open_url |
+| o | insert_or_open_browser |
 | y | insert_or_download_youtube_video |
 | Y | insert_or_download_youtube_audio |
 | p | insert_or_toggle_device |
@@ -129,7 +130,7 @@
 | 0 | zoom_reset |
 | = | zoom_in |
 | - | zoom_out |
-| g | scroll_to_home |
+| g | scroll_to_begin |
 | G | scroll_to_end |
 | p | jump_to_page |
 | P | jump_to_percent |
@@ -201,6 +202,12 @@
   *Keybinding Variable*: =eaf-terminal-keybinding=
 | Key | Event |
 |-----+------|
+| M-n | scroll_up |
+| M-p | scroll_down |
+| C-v | scroll_up_page |
+| M-v | scroll_down_page |
+| M-< | scroll_to_begin |
+| M-> | scroll_to_bottom |
 | C-- | zoom_out |
 | C-= | zoom_in |
 | C-0 | zoom_reset |
@@ -220,8 +227,6 @@
 | C-u | eaf-send-key-sequence |
 | C-l | eaf-send-key-sequence |
 | C-w | eaf-send-key-sequence |
-| C-v | eaf-send-key-sequence |
-| M-v | eaf-send-key-sequence |
 | M-f | eaf-send-key-sequence |
 | M-b | eaf-send-key-sequence |
 | M-d | eaf-send-key-sequence |
@@ -286,6 +291,9 @@
 | C-- | zoom_out |
 | C-= | zoom_in |
 | C-0 | zoom_reset |
+| M-q | add_multiple_sub_nodes |
+| M-RET | add_multiple_brother_nodes |
+| M-i | add_multiple_middle_nodes |
 | M-j | select_down_node |
 | M-k | select_up_node |
 | M-h | select_left_node |
@@ -310,6 +318,8 @@
 | f | insert_or_update_node_topic |
 | t | insert_or_toggle_node |
 | b | insert_or_change_node_background |
+| c | insert_or_change_background_color |
+| C | insert_or_change_text_color |
 | 1 | insert_or_save_screenshot |
 | 2 | insert_or_save_file |
 | 3 | insert_or_save_org_file |
