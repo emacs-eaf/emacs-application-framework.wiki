@@ -111,6 +111,46 @@
 | <f12> | open_dev_tool_page |
 | <C-return> | eaf-send-ctrl-return-sequence |
 
+* The keybinding of EAF Browser Caret Mode.
+  *Keybinding Variable*: =eaf-browser-caret-mode-keybinding=
+| Key | Event |
+|-----+------|
+| j | caret_next_line |
+| k | caret_previous_line |
+| l | caret_next_character |
+| h | caret_previous_character |
+| w | caret_next_word |
+| b | caret_previous_word |
+| ) | caret_next_sentence |
+| ( | caret_previous_sentence |
+| g | caret_to_bottom |
+| G | caret_to_top |
+| / | caret_search_forward |
+| ? | caret_search_backward |
+| . | caret_clear_search |
+| v | caret_toggle_mark |
+| o | caret_rotate_selection |
+| y | caret_translate_text |
+| q | caret_exit |
+| C-n | caret_next_line |
+| C-p | caret_previous_line |
+| C-f | caret_next_character |
+| C-b | caret_previous_character |
+| M-f | caret_next_word |
+| M-b | caret_previous_word |
+| M-e | caret_next_sentence |
+| M-a | caret_previous_sentence |
+| C-< | caret_to_bottom |
+| C-> | caret_to_top |
+| C-s | caret_search_forward |
+| C-r | caret_search_backward |
+| C-. | caret_clear_search |
+| C-i | caret_toggle_mark |
+| C-o | caret_rotate_selection |
+| C-y | caret_translate_text |
+| C-q | caret_exit |
+| M-c | caret_toggle_browsing |
+
 * The keybinding of EAF PDF Viewer.
   *Keybinding Variable*: =eaf-pdf-viewer-keybinding=
 | Key | Event |
