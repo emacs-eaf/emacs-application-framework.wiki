@@ -58,8 +58,8 @@
 | M-a | toggle_adblocker |
 | C-M-q | clear_history |
 | M-v | scroll_down_page |
-| M-< | watch-other-window-up-line |
-| M-> | watch-other-window-down-line |
+| M-< | scroll_to_begin |
+| M-> | scroll_to_bottom |
 | M-t | new_blank_page |
 | SPC | insert_or_scroll_up_page |
 | J | insert_or_select_left_tab |
@@ -68,12 +68,10 @@
 | k | insert_or_scroll_down |
 | h | insert_or_scroll_left |
 | l | insert_or_scroll_right |
-| b | insert_or_marker_enable_caret |
 | f | insert_or_open_link |
-| F | insert_or_open_link_background_buffer |
+| F | insert_or_open_link_new_buffer |
 | B | insert_or_open_link_background_buffer |
-| c | insert_or_copy_link |
-| C | insert_or_copy_code |
+| c | insert_or_caret_at_line |
 | u | insert_or_scroll_down_page |
 | d | insert_or_scroll_up_page |
 | H | insert_or_history_backward |
@@ -98,6 +96,8 @@
 | 2 | insert_or_save_as_single_file |
 | v | insert_or_view_source |
 | e | insert_or_edit_url |
+| M-C | copy_code |
+| C-M-f | copy_link |
 | C-a | select_all_or_input_text |
 | M-u | clear_focus |
 | M-i | open_download_manage_page |
@@ -107,7 +107,7 @@
 | M-, | eaf-send-down-key |
 | M-. | eaf-send-up-key |
 | M-m | eaf-send-return-key |
-| <f5> | emacs-session-save |
+| <f5> | refresh_page |
 | <f12> | open_dev_tool_page |
 | <C-return> | eaf-send-ctrl-return-sequence |
 
@@ -145,10 +145,11 @@
 | C-s | caret_search_forward |
 | C-r | caret_search_backward |
 | C-. | caret_clear_search |
-| C-i | caret_toggle_mark |
+| C-SPC | caret_toggle_mark |
 | C-o | caret_rotate_selection |
 | C-y | caret_translate_text |
 | C-q | caret_exit |
+| c | insert_or_caret_at_line |
 | M-c | caret_toggle_browsing |
 
 * The keybinding of EAF PDF Viewer.
