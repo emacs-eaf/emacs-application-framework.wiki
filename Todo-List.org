@@ -17,8 +17,8 @@ Feel free to start hacking!
 | Browser      | Autofill password by storing password in a database                                                                     | Medium/中       | Done                              |
 | Browser      | Smart select text area using cursor                                                                                     | Medium/中       | Done                              |
 | Browser      | Mouseless browsing. [[https://github.com/manateelazycat/emacs-application-framework/issues/270][#270]]                                                                                                | Medium/中       | Done                              |
-| PDF          | Invent a better dark mode color algorithm for PDF pages                                                                 | Medium/中       | Progress                          |
-| PDF          | Invent a better dark mode color algorithm for PDF pages **and** exclude images and graphs                               | Hard/高         | Progress                          |
+| PDF          | Invent a better dark mode color algorithm for PDF pages                                                                 | Medium/中       | Done                          |
+| PDF          | Invent a better dark mode color algorithm for PDF pages **and** exclude images and graphs                               | Hard/高         | Done                          |
 | Terminal     | Refresh page after server is ready because sometimes terminal is blank when opened                                      | Medium/中       | Done                              |
 | Terminal     | Close terminal buffer with EXIT signal                                                                                  | Easy/低         | Done                          |
 | Terminal     | Catch change directory signal in node-pty, rename terminal buffer and change Emacs default-directory variable real-time | Easy/低         | Done                              |
