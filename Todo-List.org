@@ -23,9 +23,9 @@ Feel free to start hacking!
 | Terminal     | Close terminal buffer with EXIT signal                                                                                  | Easy/低         | Done                          |
 | Terminal     | Catch change directory signal in node-pty, rename terminal buffer and change Emacs default-directory variable real-time | Easy/低         | Done                              |
 | Terminal     | Fix error in connection establishment: net::ERR_CONNECTION_REFUSED                                                      | Medium/中       | Done                              |
-| Mindmap      | Change node color, pick from color list                                                                                 | Easy/低         | Open                              |
-| Mindmap      | Support multi-line insert dons nodes                                                                                    | Easy/低         | Open                              |
-| Mindmap      | Export org with correct indent level                                                                                    | Easy/低         | Open                              |
+| Mindmap      | Change node color, pick from color list                                                                                 | Easy/低         | Done                              |
+| Mindmap      | Support multi-line insert dons nodes                                                                                    | Easy/低         | Done                             |
+| Mindmap      | Export org with correct indent level                                                                                    | Easy/低         | Done                            |
 | RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                             | Medium/中       | Open                              |
 | Mermaid      | Support dark mode                                                                                                       | Medium/中       | Open                              |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                    | Medium/中       | Open                              |
