@@ -1,5 +1,5 @@
 [[2020 中国开源之夏][2020-中国开源之夏]] Mentor: [[https://github.com/MatthewZMD][Matthew Zeng]] Email: matthewzmd@gmail.com
-
+￼
 Feel free to start hacking!
 
 | App          | Details                                                                                                                 | Difficulty/难度 | State (Open/Progress/Review/Done) |
