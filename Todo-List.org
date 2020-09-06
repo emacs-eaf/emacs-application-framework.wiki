@@ -5,7 +5,7 @@ Feel free to start hacking!
 | App          | Details                                                                                                                 | Difficulty/难度 | State (Open/Progress/Review/Done) |
 |--------------+-------------------------------------------------------------------------------------------------------------------------+-----------------+-----------------------------------|
 | Core         | MS Windows Support:                                                                                                     | Hard/高         | Open                              |
-|              | - Use cross-platform IPC instead DBus (WebSocket's async is not a suitable replacement)                                 |                 | Open                              |
+|              | - Use cross-platform IPC instead DBus (WebSocket's async is not a suitable replacement, maybe JSON-RPC is good one since eglot can works on Windows platform)                                 |                 | Open                              |
 | Core         | MacOS Support:                                                                                                          | Hard/高         | Open                              |
 |              | - Make Qt's QGraphicsSence technology support MacOS                                                                     |                 | Open                              |
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                               |                 | Open                              |
