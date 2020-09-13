@@ -14,6 +14,7 @@ Feel free to start hacking!
 | Mermaid      | Support dark mode                                                                                                       | Medium/中       | Open                              |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                    | Medium/中       | Open                              |
 | Painter      | Create this new app using wither Qt or JavaScript!                                                                      | Medium/中       | Open                              |
+| Browser      | Duplicate current page                                                                      | Easy/低       | Open                              |
 | Mindmap      | Support 4k screen                                                                                 | Easy/低         | Done                              |
 | Core         | Compatibility with HiDPi. Resolve issues in [[https://github.com/manateelazycat/emacs-application-framework/issues/287][#287]] and [[https://github.com/manateelazycat/emacs-application-framework/issues/288][#288]]                                                               | Medium/中       | Done                              |
 | Core         | Investigate the possibility to support chemacs. If possible, support it, if not, explain. [[https://github.com/manateelazycat/emacs-application-framework/issues/297][#297]]                          | Easy/低         | Done                              |
