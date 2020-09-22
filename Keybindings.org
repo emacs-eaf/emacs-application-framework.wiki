@@ -53,13 +53,14 @@
 | M-f | history_forward |
 | M-b | history_backward |
 | M-q | clear_cookies |
-| C-t | toggle_autofill |
-| C-d | record_form_data |
+| C-t | toggle_password_autofill |
+| C-d | save_page_password |
 | M-a | toggle_adblocker |
 | C-M-q | clear_history |
 | M-v | scroll_down_page |
-| M-< | scroll_to_begin |
-| M-> | scroll_to_bottom |
+| M-< | watch-other-window-up-line |
+| M-> | watch-other-window-down-line |
+| M-p | scroll_down_page |
 | M-t | new_blank_page |
 | SPC | insert_or_scroll_up_page |
 | J | insert_or_select_left_tab |
@@ -69,7 +70,7 @@
 | h | insert_or_scroll_left |
 | l | insert_or_scroll_right |
 | f | insert_or_open_link |
-| F | insert_or_open_link_new_buffer |
+| F | insert_or_open_link_background_buffer |
 | B | insert_or_open_link_background_buffer |
 | c | insert_or_caret_at_line |
 | u | insert_or_scroll_down_page |
@@ -92,6 +93,7 @@
 | y | insert_or_download_youtube_video |
 | Y | insert_or_download_youtube_audio |
 | p | insert_or_toggle_device |
+| P | insert_or_duplicate_page |
 | 1 | insert_or_save_as_pdf |
 | 2 | insert_or_save_as_single_file |
 | v | insert_or_view_source |
@@ -107,7 +109,7 @@
 | M-, | eaf-send-down-key |
 | M-. | eaf-send-up-key |
 | M-m | eaf-send-return-key |
-| <f5> | refresh_page |
+| <f5> | emacs-session-save |
 | <f12> | open_dev_tool_page |
 | <C-return> | eaf-send-ctrl-return-sequence |
 
@@ -151,6 +153,7 @@
 | C-q | caret_exit |
 | c | insert_or_caret_at_line |
 | M-c | caret_toggle_browsing |
+| <escape> | caret_exit |
 
 * The keybinding of EAF PDF Viewer.
   *Keybinding Variable*: =eaf-pdf-viewer-keybinding=
@@ -189,6 +192,8 @@
 | C-s | search_text_forward |
 | C-r | search_text_backward |
 | x | close_buffer |
+| C-<right> | rotate_clockwise |
+| C-<left> | rotate_counterclockwise |
 | M-h | add_annot_highlight |
 | M-u | add_annot_underline |
 | M-s | add_annot_squiggly |
