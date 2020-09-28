@@ -13,6 +13,6 @@
 * [[Helm][EAF + Helm]]
   Snippets to integrate with Helm.
 * [[Hacking]]
-  Document explaining the structure of EAF.
+  The Architecture Overview of EAF.
 * [[Todo List]]
   Some things you can start hacking now ;)

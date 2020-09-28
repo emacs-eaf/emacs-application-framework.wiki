@@ -1,28 +1,39 @@
-## The Framework of EAF
+## EAF Architecture
 
 ![img](https://github.com/manateelazycat/emacs-application-framework/blob/master/screenshot/framework.png)
 
-* QGraphicsScene similar Emacs' buffer, control content and state.
-* QGraphicsView similar Emacs' window, control size and position.
-* Every change in QGraphicsScene will synchronization to QGraphicsView in realtime by GPU composite.
-* We use QWindow Reparent technology stick QGraphicsView to Emacs frame.
-* Destroy QGraphicsView if emacs eaf-mode's window hide, create new QGraphicsView if eaf-mode window show, but QGraphicsScene still live in background until user kill eaf-mode buffer.
-* When user use mouse click on QGraphicsView, QGraphicsView will translate mouse event coordinate and pass mouse event to QGraphicsScene to handle.
-* When user use keyboard input in Emacs buffer, Emacs will key event to QGraphicsScene throught DBus IPC.
-* Elisp call Python function through DBus method.
-* Python call Elisp function through DBus signal.
+The easiest way to think about the design of the EAF: start a GUI application in the background, then attach the frame to the appropriate location in the Emacs window.
+
+Some of the important architecture design ideas:
+
+* QGraphicsView/QGraphicsScene (Python) is used to simulate Emacs window/buffer design.
+  * QGraphicsScene is similar to buffers in Emacs, it controls the state and the content detatils of an application.
+  * QGraphicsView is similar to windows in Emacs, it populates the QGraphicsScene (buffer) to the foreground at the appropriate position.
+  * The QGraphicsView instance is destroyed when the eaf-mode's window is hidden, a new QGraphicsView instance is created when the eaf-mode is shown on the foreground; while the QGraphicsScene instance stays alive in the backgrround until the user kills the eaf-mode buffer.
+  * Every change in QGraphicsScene is synchronized to QGraphicsView in real-time by GPU compositing.
+  * One application GraphicsScene can be used by multiple windows and hence populate at different positions on the Emacs frame.
+  * By using QWindow::setParent technology, the QGraphicsView is sticked to the appropriate location on the Emacs frame, so that different instances of GUI applications looks like they're part of Emacs.
+* Keyboard and Mouse Event Listeners
+  * When the user types using a keyboard, it is received by the Emacs eaf-mode buffer (Elisp), Emacs then sends the key event to QGraphicsScene through DBus.
+  * When the user clicks using a mouse on the window, it is received by QGraphicsView, QGraphicsView then translates and sends the mouse event coordinate to QGraphicsScene to process.
+* Elisp, Python, JavaScript
+  * Elisp can call Python functions through DBus method.
+  * Python can call Elisp functions through DBus signal.
+  * Python can call JavaScript functions through QtWebEngine.
+
+This design ensures that the Emacs keyboard-oriented design and its ecosystem are respected. It enables the ability to extend EAF using all of Elisp, Python, and JavaScript languages, so that the utmost extensibility which any Emacs hacker loves, is preserved.
 
 ## Why choose Qt?
-Qt's QGraphicsView and QGraphicsScene is awesome, it's easier to implement window composite than other GUI library (such as GTK+).
+Mostly for convenience's sake. Qt's QGraphicsView and QGraphicsScene is awesome, it's easier to implement window compositing than other GUI libraries (such as GTK+).
 
-If use Gtk+ or other GUI library, I need write many Widget/XComposite code to implement widget like QGraphicsView/QGraphicsScene.
+If Gtk+ or any other popular GUI library is used instead, I need write many Widget/XComposite code to implement widget like QGraphicsView/QGraphicsScene.
 
 ## Why choose Python?
-C/C++ need compile long time for every change, this will interrupt my attention and enthusiasm of development.
+Also for convenience's sake. C/C++ has a very long compile time for every change, this will interrupt my attention and enthusiasm of development.
 
-Python is a perfect language to develop Qt program and it can call pretty much in every library you need.
+Python is the perfect language to develop Qt program, with its rich ecosystem, it has pretty much any library you need.
 
-## Let me run hello word
+## Hello World
 ```
 M-x eaf-open-demo
 ```
@@ -38,9 +49,9 @@ M-x eaf-open-demo
 ## Develop new plugin
 It's very easy if you know how to write PyQt5 code.
 
-Here have awesome tutorial help you study PyQt5: http://zetcode.com/gui/pyqt5/
+Here have awesome tutorial help you learn PyQt5: http://zetcode.com/gui/pyqt5/
 
-Trust me, PyQt5 is pretty easy to study.
+Trust me, PyQt5 is pretty easy to learn.
 
 After you know how to write PyQt5 code, developing new plugin just needs 3 steps:
 
@@ -82,7 +93,7 @@ class AppBuffer(Buffer):
 ...
 ```
 
-    Replace "eaf-demo" to "eaf rocks!"
+    Replace "eaf-demo" to something like "eaf rocks!"
 
 3. Test
 ```
@@ -97,7 +108,7 @@ Execute command `eaf-open' and type "eaf rocks!".
 
 See? It's so easy!
 
-Above are all you need, happy hacking!
+Happy hacking!
 
 ## Other APIs
 

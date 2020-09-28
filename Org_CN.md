@@ -1,6 +1,6 @@
 [English](Org) | 简体中文
 
-### 支持 org-store-link
+# 支持 org-store-link
 加载 `eaf-org` 来启用：
 ```elisp
 (require 'eaf-org)

@@ -1,6 +1,6 @@
 English | [简体中文](Org_CN)
 
-## Compatibility with org-store-link
+# Compatibility with org-store-link
 Enable with
 ```elisp
 (require 'eaf-org)
