@@ -14,3 +14,4 @@ Feel free to start hacking!
 | Mermaid      | Support dark mode                                                                                                       | Medium/中       | Open                              |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                    | Medium/中       | Open                              |
 | Painter      | Create this new app using wither Qt or JavaScript!                                                                      | Medium/中       | Open                              |
+| Git App      | Use PyGit2 implement multi-media git client instead magit                                                                      | Hard/难       | Open                              |
