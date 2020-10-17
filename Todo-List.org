@@ -25,4 +25,5 @@ Feel free to start hacking!
 | Git App      | Git submodule list                                                                       | Hard/难       | Open                              |
 | Git App      | Git submodule add                                                                       | Hard/难       | Open                              |
 | Git App      | Git submodule remove                                                                       | Hard/难       | Open                              |
+| Git App      | Git cancel local lastest commit                                                                       | Hard/难       | Open                              |
 | File Manager      | Use Python and GIO implement better file manager instead dired                                                                      | Hard/难       | Open                              |
