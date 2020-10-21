@@ -12,6 +12,7 @@ Feel free to start hacking!
 | Core         | Use QTest&QTouchEventSequence simulate touch scroll event and control all browser base apps                                                                   | Medium/中       | Open                              |
 | Browser      | Use SQLCipher to encrypt password.db files                                                                                                   | Medium/中       | Open                              |
 | Browser      | Scroll to screenshot plugin                                                                                                   | Medium/中       | Open                              |
+| Browser      | Image view mode, only show images                                                                                                   | Medium/中       | Open                              |
 | RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                                                                   | Medium/中       | Open                              |
 | Mermaid      | Support dark mode                                                                                                                                             | Medium/中       | Open                              |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          | Medium/中       | Open                              |
