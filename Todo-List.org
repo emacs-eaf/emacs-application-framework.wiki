@@ -30,3 +30,4 @@ Feel free to start hacking!
 | Git App      | Git submodule remove                                                                                                                                          | Hard/难         | Open                              |
 | Git App      | Git cancel local lastest commit                                                                                                                               | Hard/难         | Open                              |
 | File Manager | Use Python and GIO implement better file manager instead dired                                                                                                | Hard/难         | Open                              |
+| Slider | Use markdown and JS library implement Slider with web style                                                                                                | Hard/难         | Open                              |
