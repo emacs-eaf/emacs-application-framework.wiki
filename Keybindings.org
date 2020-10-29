@@ -107,7 +107,7 @@
 | M-i | open_download_manage_page |
 | M-o | eval_js |
 | M-O | eval_js_file |
-| M-g | exit_fullscreen |
+| <escape> | eaf-browser-send-esc-or-exit-fullscreen |
 | M-, | eaf-send-down-key |
 | M-. | eaf-send-up-key |
 | M-m | eaf-send-return-key |
@@ -267,6 +267,8 @@
 | C-0 | zoom_reset |
 | C-S-c | copy_text |
 | C-S-v | yank_text |
+| C-s | search_text_forward |
+| M-s | search_text_backward |
 | C-a | eaf-send-key-sequence |
 | C-e | eaf-send-key-sequence |
 | C-f | eaf-send-key-sequence |
