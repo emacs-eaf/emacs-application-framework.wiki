@@ -202,6 +202,7 @@
 | M-s | add_annot_squiggly |
 | M-d | add_annot_strikeout_or_delete_annot |
 | M-e | add_annot_text_or_edit_annot |
+| M-p | toggle_presentation_mode |
 | J | select_left_tab |
 | K | select_right_tab |
 | o | eaf-pdf-outline |
@@ -428,4 +429,39 @@
 | M-p | eval_js_file |
 | <f5> | refresh_page |
 | <f12> | open_dev_tool_page |
+
+* The keybinding of EAF Jupyter.
+  *Keybinding Variable*: =eaf-jupyter-keybinding=
+| Key | Event |
+|-----+------|
+| C-+ | zoom_in |
+| C-- | zoom_out |
+| C-0 | zoom_reset |
+| C-l | eaf-send-key-sequence |
+| C-a | eaf-send-key-sequence |
+| C-e | eaf-send-key-sequence |
+| C-u | eaf-send-key-sequence |
+| C-k | eaf-send-key-sequence |
+| C-y | eaf-send-key-sequence |
+| C-p | eaf-send-key-sequence |
+| C-n | eaf-send-key-sequence |
+| C-f | eaf-send-key-sequence |
+| C-b | eaf-send-key-sequence |
+| C-d | eaf-send-key-sequence |
+| M-b | eaf-send-key-sequence |
+| M-f | eaf-send-key-sequence |
+| M-d | eaf-send-key-sequence |
+| M-< | eaf-send-key-sequence |
+| M-> | eaf-send-key-sequence |
+| <C-return> | eaf-send-ctrl-return-sequence |
+| <S-return> | eaf-send-shift-return-sequence |
+
+* The keybinding of EAF Git Client
+  *Keybinding Variable*: =eaf-git-keybinding=
+| Key | Event |
+|-----+------|
+| 1 | show_status_info |
+| 2 | show_commit_info |
+| 3 | show_branch_info |
+| 4 | show_submodule_info |
 
