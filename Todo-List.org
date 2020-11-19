@@ -1,32 +1,32 @@
 
 Feel free to start hacking!
 
-| App          | Details                                                                                                                                                       | Difficulty/难度 | State (Open/Progress/Review/Done) |
-|--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------+-----------------+-----------------------------------|
-| Core         | MS Windows Support:                                                                                                                                           | Hard/高         | Open                              |
-|              | - Use cross-platform IPC instead DBus (WebSocket's async is not a suitable replacement, maybe JSON-RPC is good one since eglot can works on Windows platform) |                 | Open                              |
-| Core         | MacOS Support:                                                                                                                                                | Hard/高         | Open                              |
-|              | - Make Qt's QGraphicsSence technology support MacOS                                                                                                           |                 | Open                              |
-|              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |                 | Open                              |
-| Core         | Use QTest&QTouchEventSequence simulate touch scroll event and control all browser base apps                                                                   | Medium/中       | Open                              |
-| Browser      | Use SQLCipher to encrypt password.db files                                                                                                   | Medium/中       | Open                              |
-| Browser      | Scroll to screenshot plugin                                                                                                   | Medium/中       | Open                              |
-| Browser      | Image view mode, only show images                                                                                                   | Medium/中       | Open                              |
-| RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                                                                   | Medium/中       | Open                              |
-| Mermaid      | Support dark mode                                                                                                                                             | Medium/中       | Open                              |
-| Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          | Medium/中       | Open                              |
-| Painter      | Create this new app using wither Qt or JavaScript!                                                                                                            | Medium/中       | Open                              |
-| Git App      | Show Branch List                                                                                                                                              | Hard/难         | Open                              |
-| Git App      | Switch Branch                                                                                                                                                 | Hard/难         | Open                              |
-| Git App      | Enter commit popup patch diff with Emacs                                                                                                                      | Hard/难         | Open                              |
-| Git App      | Show git status                                                                                                                                               | Hard/难         | Open                              |
-| Git App      | Apply or cancel commit by file                                                                                                                                | Hard/难         | Open                              |
-| Git App      | Preview commit diff with Emacs                                                                                                                                | Hard/难         | Open                              |
-| Git App      | Git pull                                                                                                                                                      | Hard/难         | Open                              |
-| Git App      | Git push                                                                                                                                                      | Hard/难         | Open                              |
-| Git App      | Git submodule list                                                                                                                                            | Hard/难         | Open                              |
-| Git App      | Git submodule add                                                                                                                                             | Hard/难         | Open                              |
-| Git App      | Git submodule remove                                                                                                                                          | Hard/难         | Open                              |
-| Git App      | Git cancel local lastest commit                                                                                                                               | Hard/难         | Open                              |
-| File Manager | Use Python and GIO implement better file manager instead dired                                                                                                | Hard/难         | Open                              |
-| Slider | Use markdown and JS library implement Slider with web style                                                                                                | Hard/难         | Open                              |
+| App          | Details                                                                                                                                                       |
+|--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Core         | MS Windows Support:                                                                                                                                           |
+|              | - Use cross-platform IPC instead DBus (WebSocket's async is not a suitable replacement, maybe JSON-RPC is good one since eglot can works on Windows platform) |
+| Core         | MacOS Support:                                                                                                                                                |
+|              | - Make Qt's QGraphicsSence technology support MacOS                                                                                                           |
+|              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |
+| Core         | Use QTest&QTouchEventSequence simulate touch scroll event and control all browser base apps                                                                   |
+| Browser      | Use SQLCipher to encrypt password.db files                                                                                                                    |
+| Browser      | Scroll to screenshot plugin                                                                                                                                   |
+| Browser      | Image view mode, only show images                                                                                                                             |
+| RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                                                                   |
+| Mermaid      | Support dark mode                                                                                                                                             |
+| Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
+| Painter      | Create this new app using wither Qt or JavaScript!                                                                                                            |
+| Git App      | Show Branch List                                                                                                                                              |
+| Git App      | Switch Branch                                                                                                                                                 |
+| Git App      | Enter commit popup patch diff with Emacs                                                                                                                      |
+| Git App      | Show git status                                                                                                                                               |
+| Git App      | Apply or cancel commit by file                                                                                                                                |
+| Git App      | Preview commit diff with Emacs                                                                                                                                |
+| Git App      | Git pull                                                                                                                                                      |
+| Git App      | Git push                                                                                                                                                      |
+| Git App      | Git submodule list                                                                                                                                            |
+| Git App      | Git submodule add                                                                                                                                             |
+| Git App      | Git submodule remove                                                                                                                                          |
+| Git App      | Git cancel local lastest commit                                                                                                                               |
+| File Manager | Use Python and GIO implement better file manager instead dired                                                                                                |
+| Slider       | Use markdown and JS library implement Slider with web style                                                                                                   |
