@@ -55,7 +55,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 ** Default Search Engine
    You can search for any string using =M-x eaf-open-browser=, =M-x eaf-open-browser-with-history= or =M-x eaf-search-it=. The default search engine used by EAF Browser is Google, as specified in the =eaf-browser-default-search-engine= variable. You can change it by
    #+begin_src emacs-lisp
-     (setq eaf-browser-default-search-engine 'duckduckgo)
+     (setq eaf-browser-default-search-engine "duckduckgo")
    #+end_src
 ** Default "Blank" Page
    The default blank page is https://www.google.com, it is opened by =(eaf-proxy-new_blank_page)= by default.
