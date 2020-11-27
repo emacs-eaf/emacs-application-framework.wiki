@@ -12,6 +12,7 @@ Feel free to start hacking!
 | Browser      | Use SQLCipher to encrypt password.db files                                                                                                                    |
 | Browser      | Scroll to screenshot plugin                                                                                                                                   |
 | Browser      | Image view mode, only show images                                                                                                                             |
+| Browser      | Suspend background pages, save memory and improve performance                                                     |
 | RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                                                                   |
 | Mermaid      | Support dark mode                                                                                                                                             |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
