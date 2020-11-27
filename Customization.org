@@ -42,7 +42,8 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
    Aria2 only support HTTP proxy, you can use below code set HTTP proxy for aria2c:
    #+BEGIN_SRC emacs-lisp
      (eaf-setq eaf-browser-aria2-proxy-host "127.0.0.1")
-     (eaf-setq eaf-browser-aria2-proxy-port "port")
+     (eaf-setq eaf-browser-aria2-proxy-port "9888")
+     sudo systemctl start privoxy
    #+END_SRC
 
    If local only have socks5 proxy, you perhaps need privoxy convert socks5 proxy to http proxy.
