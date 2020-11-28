@@ -8,6 +8,7 @@ Feel free to start hacking!
 | Core         | MacOS Support:                                                                                                                                                |
 |              | - Make Qt's QGraphicsSence technology support MacOS                                                                                                           |
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |
+|              | - Replace QWindow::setParent with native way in Wayland                                                                      |
 | Core         | Use QTest&QTouchEventSequence simulate touch scroll event and control all browser base apps                                                                   |
 | Browser      | Use SQLCipher to encrypt password.db files                                                                                                                    |
 | Browser      | Scroll to screenshot plugin                                                                                                                                   |
