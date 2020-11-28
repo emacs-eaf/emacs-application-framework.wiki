@@ -20,15 +20,12 @@ Feel free to start hacking!
 | Mermaid      | Support dark mode                                                                                                                                             |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
 | Painter      | Create this new app using wither Qt or JavaScript!                                                                                                            |
-| Git App      | Show Branch List                                                                                                                                              |
 | Git App      | Switch Branch                                                                                                                                                 |
 | Git App      | Enter commit popup patch diff with Emacs                                                                                                                      |
-| Git App      | Show git status                                                                                                                                               |
 | Git App      | Apply or cancel commit by file                                                                                                                                |
 | Git App      | Preview commit diff with Emacs                                                                                                                                |
 | Git App      | Git pull                                                                                                                                                      |
 | Git App      | Git push                                                                                                                                                      |
-| Git App      | Git submodule list                                                                                                                                            |
 | Git App      | Git submodule add                                                                                                                                             |
 | Git App      | Git submodule remove                                                                                                                                          |
 | Git App      | Git cancel local lastest commit                                                                                                                               |
