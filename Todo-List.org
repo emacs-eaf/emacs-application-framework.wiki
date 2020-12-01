@@ -16,6 +16,7 @@ Feel free to start hacking!
 | Browser      | Suspend background pages, save memory and improve performance                                                     |
 | Browser      | Hide cursor when in fullscreen video status
 | Browser      | Space not scroll when in fullscreen video status
+| Browser      | Use Python instead Node server.js is good idea? I found EAF user always need node rebuild for use terminal.
 | RSS Reader   | Rewrite RSS Reader using JavaScript, Qt version is too ugly                                                                                                   |
 | Mermaid      | Support dark mode                                                                                                                                             |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
