@@ -1,6 +1,21 @@
 There are certain variables will be shared across Emacs Lisp and Python. You can easily configure then with the function =eaf-setq=.
 
 Check the full list of configurable variables with =C-h v eaf-var-list=
+
+* Find file
+
+  You can modify the Emacs file association way by the following code.
+
+  #+BEGIN_SRC emacs-lisp
+    (defun adviser-find-file (orig-fn file &rest args)
+      (let ((fn (if (commandp 'eaf-open) 'eaf-open orig-fn)))
+        (pcase (file-name-extension file)
+          ("pdf"  (apply fn file nil))
+          ("epub" (apply fn file nil))
+          (_      (apply orig-fn file args)))))
+    (advice-add #'find-file :around #'adviser-find-file)
+  #+END_SRC
+
 * Dark Mode
   By default, a number of EAF apps will switch to dark mode if your current Emacs theme is dark.
   You can override the default by setting it to =true=, =false=, or =follow=, which is unchanged.
