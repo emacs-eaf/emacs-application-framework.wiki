@@ -10,6 +10,7 @@ Feel free to start hacking!
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |
 |              | - Replace QWindow::setParent with native way in Wayland                                                                                                       |
 | Core         | Use QTest&QTouchEventSequence simulate touch scroll event and control all browser base apps                                                                   |
+| Core         | Provide find-file hook solution for PDF.                     |
 | Browser      | Use SQLCipher to encrypt password.db files                                                                                                                    |
 | Browser      | Scroll to screenshot plugin                                                                                                                                   |
 | Browser      | Image view mode, only show images                                                                                                                             |
