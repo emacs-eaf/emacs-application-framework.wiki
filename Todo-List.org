@@ -32,3 +32,4 @@ Feel free to start hacking!
 | Git App      | Git cancel local lastest commit                                                                                                                               |
 | File Manager | Use Python and GIO implement better file manager instead dired                                                                                                |
 | Slider       | Use markdown and JS library implement Slider with web style                                                                                                   |
+| Network       | Use network library write network switch app, include input password                                                                                                   |
