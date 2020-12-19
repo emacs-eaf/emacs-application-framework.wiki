@@ -13,6 +13,7 @@ Feel free to start hacking!
 | Browser      | Use SQLCipher to encrypt password.db files                                                                                                                    |
 | Browser      | Scroll to screenshot plugin                                                                                                                                   |
 | Browser      | Image view mode, only show images                                                                                                                             |
+| Browser      | Use minibuffer instead popup buffer if edit area just one line.                                                         |
 | Browser      | Proxy support customize rule, not just global proxy                                                                        |
 | Browser      | Suspend background pages, save memory and improve performance                                                                                                 |
 | Browser      | Tarnslate whole page with Google translate.                                                      |
