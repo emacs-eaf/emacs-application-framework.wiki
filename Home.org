@@ -14,5 +14,7 @@
   Snippets to integrate with Helm.
 * [[Hacking]]
   The Architecture Overview of EAF.
+* [[Hacks]]
+  Simple Hacks like using VirtualEnv with python (and more)
 * [[Todo List]]
   Some things you can start hacking now ;)
