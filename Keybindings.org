@@ -297,6 +297,7 @@
 | C-y | yank_text |
 | C-S-a | select_all |
 | C-S-l | clear_selection |
+| C-M-l | clear |
 | M-DEL | eaf-send-alt-backspace-sequence |
 | M-<backspace> | eaf-send-alt-backspace-sequence |
 
