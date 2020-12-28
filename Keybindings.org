@@ -64,9 +64,9 @@
 | C-M-q | clear_history |
 | C-M-i | import_chrome_history |
 | M-v | scroll_down_page |
-| M-< | watch-other-window-up-line |
-| M-> | watch-other-window-down-line |
-| M-p | scroll_down_page |
+| M-< | scroll_to_begin |
+| M-> | scroll_to_bottom |
+| M-p | duplicate_page |
 | M-t | new_blank_page |
 | SPC | insert_or_scroll_up_page |
 | J | insert_or_select_left_tab |
@@ -76,7 +76,7 @@
 | h | insert_or_scroll_left |
 | l | insert_or_scroll_right |
 | f | insert_or_open_link |
-| F | insert_or_open_link_background_buffer |
+| F | insert_or_open_link_new_buffer |
 | B | insert_or_open_link_background_buffer |
 | c | insert_or_caret_at_line |
 | u | insert_or_scroll_down_page |
@@ -115,7 +115,7 @@
 | M-, | eaf-send-down-key |
 | M-. | eaf-send-up-key |
 | M-m | eaf-send-return-key |
-| <f5> | emacs-session-save |
+| <f5> | refresh_page |
 | <f12> | open_dev_tool_page |
 | <C-return> | eaf-send-ctrl-return-sequence |
 
@@ -306,38 +306,6 @@
 | Key | Event |
 |-----+------|
 | p | take_photo |
-
-* The keybinding of EAF RSS Reader.
-  *Keybinding Variable*: =eaf-rss-reader-keybinding=
-| Key | Event |
-|-----+------|
-| a | add_subscription |
-| d | delete_subscription |
-| n | next_subscription |
-| p | prev_subscription |
-| N | last_subscription |
-| P | first_subscription |
-| j | next_article |
-| k | prev_article |
-| J | last_article |
-| K | first_article |
-| x | close_buffer |
-| , | scroll_up |
-| . | scroll_down |
-| SPC | scroll_up_page |
-| b | scroll_down_page |
-| < | scroll_to_begin |
-| > | scroll_to_bottom |
-| M-s | open_link |
-| M-S | open_link_new_buffer |
-| C-s | search_text_forward |
-| C-r | search_text_backward |
-| C-n | scroll_up |
-| C-p | scroll_down |
-| C-v | scroll_up_page |
-| M-v | scroll_down_page |
-| M-< | scroll_to_begin |
-| M-> | scroll_to_bottom |
 
 * The keybinding of EAF Mindmap.
   *Keybinding Variable*: =eaf-mindmap-keybinding=
