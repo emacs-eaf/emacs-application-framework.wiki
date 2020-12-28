@@ -20,7 +20,6 @@ Feel free to start hacking!
 | Browser      | Tarnslate whole page with Google translate.                                                      |
 | Terminal      | Use Python instead Node server.js is good idea? I found EAF user always need node rebuild for use terminal.                                                   |
 | Terminal      | Last row not in visible area when execute command git diff or git commit                                                   |
-| RSS Reader   | Add render code for elfeed, then remove default rss reader                                                                                                   |
 | Mermaid      | Support dark mode                                                                                                                                             |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
 | Painter      | Create this new app using wither Qt or JavaScript!                                                                                                            |
