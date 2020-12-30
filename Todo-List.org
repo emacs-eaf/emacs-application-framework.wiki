@@ -23,15 +23,5 @@ Feel free to start hacking!
 | Mermaid      | Support dark mode                                                                                                                                             |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
 | Painter      | Create this new app using wither Qt or JavaScript!                                                                                                            |
-| Git App      | Switch Branch                                                                                                                                                 |
-| Git App      | Enter commit popup patch diff with Emacs                                                                                                                      |
-| Git App      | Apply or cancel commit by file                                                                                                                                |
-| Git App      | Preview commit diff with Emacs                                                                                                                                |
-| Git App      | Git pull                                                                                                                                                      |
-| Git App      | Git push                                                                                                                                                      |
-| Git App      | Git submodule add                                                                                                                                             |
-| Git App      | Git submodule remove                                                                                                                                          |
-| Git App      | Git cancel local lastest commit                                                                                                                               |
-| File Manager | Use Python and GIO implement better file manager instead dired                                                                                                |
 | Slider       | Use markdown and JS library implement Slider with web style                                                                                                   |
 | Network       | Use network library write network switch app, include input password                                                                                                   |
