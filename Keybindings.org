@@ -64,9 +64,9 @@
 | C-M-q | clear_history |
 | C-M-i | import_chrome_history |
 | M-v | scroll_down_page |
-| M-< | scroll_to_begin |
-| M-> | scroll_to_bottom |
-| M-p | duplicate_page |
+| M-< | watch-other-window-up-line |
+| M-> | watch-other-window-down-line |
+| M-p | scroll_down_page |
 | M-t | new_blank_page |
 | SPC | insert_or_scroll_up_page |
 | J | insert_or_select_left_tab |
@@ -76,7 +76,7 @@
 | h | insert_or_scroll_left |
 | l | insert_or_scroll_right |
 | f | insert_or_open_link |
-| F | insert_or_open_link_new_buffer |
+| F | insert_or_open_link_background_buffer |
 | B | insert_or_open_link_background_buffer |
 | c | insert_or_caret_at_line |
 | u | insert_or_scroll_down_page |
@@ -115,7 +115,7 @@
 | M-, | eaf-send-down-key |
 | M-. | eaf-send-up-key |
 | M-m | eaf-send-return-key |
-| <f5> | refresh_page |
+| <f5> | emacs-session-save |
 | <f12> | open_dev_tool_page |
 | <C-return> | eaf-send-ctrl-return-sequence |
 
@@ -427,13 +427,4 @@
 | M-> | eaf-send-key-sequence |
 | <C-return> | eaf-send-ctrl-return-sequence |
 | <S-return> | eaf-send-shift-return-sequence |
-
-* The keybinding of EAF Git Client
-  *Keybinding Variable*: =eaf-git-keybinding=
-| Key | Event |
-|-----+------|
-| 1 | show_status_info |
-| 2 | show_commit_info |
-| 3 | show_branch_info |
-| 4 | show_submodule_info |
 
