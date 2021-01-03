@@ -1,3 +1,4 @@
+#+TITLE: Home of Emacs Application Framework Wiki
 * [[Keybindings]]
   Each EAF App has its own set of keybindings. View and see customization options here.
 * [[Customization]]
