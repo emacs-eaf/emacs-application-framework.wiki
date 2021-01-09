@@ -26,8 +26,6 @@ Doom-emacs users
 ```elisp
 (require 'eaf-evil)
 
-(setq eaf-evil-leader-keymap  spacemacs-cmds) 
-
 (define-key key-translation-map (kbd "SPC")
     (lambda (prompt)
       (if (derived-mode-p 'eaf-mode)
