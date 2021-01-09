@@ -1,6 +1,6 @@
 # 使用 Docker 来快速简单地尝试 EAF
 主要为了方便身在中国内地且想快速简单地体验 EAF 的小伙伴，以下使用 [Dockerfile.CN](https://github.com/manateelazycat/emacs-application-framework/blob/master/docker/Dockerfile.CN) 来构建镜像。
-  >使用 [Dockerfile.CN](https://github.com/manateelazycat/emacs-application-framework/blob/master/docker/Dockerfile.CN) 构建的镜像只作为简单尝试，如需完整体验，请于自己的平台（更推荐 Archlinux）下，使用 [install-eaf.sh](https://github.com/manateelazycat/emacs-application-framework/blob/master/install-eaf.sh) 来安装依赖。
+>注意，使用 [Dockerfile.CN](https://github.com/manateelazycat/emacs-application-framework/blob/master/docker/Dockerfile.CN) 构建的镜像只能尝试 EAF 的部分功能，如需完整体验，请于自己的平台（更推荐 Archlinux）下，使用 [install-eaf.sh](https://github.com/manateelazycat/emacs-application-framework/blob/master/install-eaf.sh) 来安装依赖。
 ## Build
 ```shell
 cd emacs-application-framework/docker
