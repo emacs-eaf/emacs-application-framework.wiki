@@ -4,7 +4,6 @@
 ## Build
 ```shell
 cd emacs-application-framework/docker
-
 docker build -t eaf -f Dockerfile.CN .
 ```
 
@@ -12,6 +11,11 @@ docker build -t eaf -f Dockerfile.CN .
 ```shell
 xhost +
 docker run --rm -it --network host -e DISPLAY -v /tmp/.X11-unix/:/tmp/.X11-unix -v ~/.Xauthority:/home/eaf/.Xauthority eaf
-# Or you can mount the Emacs configuration into the container
+```
+
+或者，你也可以挂载自己的 emacs 配置到容器中
+```shell
+xhost +
+# mount the Emacs configuration into the container
 docker run --rm -it --network host -e DISPLAY -v /tmp/.X11-unix/:/tmp/.X11-unix -v ~/.Xauthority:/home/eaf/.Xauthority -v ~/.emacs.d:/home/eaf/.emacs.d eaf
 ```
