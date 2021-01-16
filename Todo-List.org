@@ -16,7 +16,7 @@ Feel free to start hacking!
 | Browser      | Use minibuffer instead popup buffer if edit area just one line.                                                         |
 | Browser      | Proxy support customize rule, not just global proxy                                                                        |
 | Browser      | Suspend background pages, save memory and improve performance                                                                                                 |
-| Browser      | Tarnslate whole page with Google translate.                                                      |
+| Browser      | Translate whole page with Google translate.                                             |
 | Image Viewer | Image gallery                                                                                                               |
 | Image Viewer | Include some canvas JavaScript library with basic features, such as, rotating etc   |
 | Terminal      | Use Python instead Node server.js is good idea? I found EAF user always need node rebuild for use terminal.                                                   |
