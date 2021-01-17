@@ -4,7 +4,7 @@ Feel free to start hacking!
 | App          | Details                                                                                                                                                       |
 |--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Core         | MS Windows Support:                                                                                                                                           |
-|              | - Use cross-platform IPC instead DBus (WebSocket's async is not a suitable replacement, maybe JSON-RPC is good one since eglot can works on Windows platform) |
+|              | - Use JSON-RPC instead DBus for Elisp<-> Python communication |
 | Core         | MacOS Support:                                                                                                                                                |
 |              | - Make Qt's QGraphicsSence technology support MacOS                                                                                                           |
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |
