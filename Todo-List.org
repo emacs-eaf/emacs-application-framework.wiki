@@ -4,7 +4,7 @@ Feel free to start hacking!
 | App          | Details                                                                                                                                                       |
 |--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Core         | MS Windows Support:                                                                                                                                           |
-|              | - Use JSON-RPC instead DBus for Elisp<-> Python communication |
+|              | - Use JSON-RPC instead DBus for Elisp<-> Python communication: Elisp JSON-RPC Client, Python JSON-RPC Server, Python signal use emacsclient send back to Emacs |
 | Core         | MacOS Support:                                                                                                                                                |
 |              | - Make Qt's QGraphicsSence technology support MacOS                                                                                                           |
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |
