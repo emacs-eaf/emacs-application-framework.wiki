@@ -1,10 +1,11 @@
 English | [简体中文](Org_CN)
 
-# Compatibility with org-store-link
 Enable with
 ```elisp
 (require 'eaf-org)
 ```
+
+## Compatibility with org-store-link
 
 Support `org-store-link` and `org-link-open` mechanism.
 
@@ -14,6 +15,10 @@ Currently support following applications:
 - pdf-viewer support jump to page number
 - js-video-player support jump to video timestamp
 - in theory supports all EAF applications without extra argument which has `eaf--buffer-url`
+
+## Export Org file to LaTeX and use EAF to view the PDF
+
+Use `M-x eaf-org-export-to-pdf-and-open`.
 
 ## Open PDF file links in org-mode using EAF PDF Viewer
 ```elisp
