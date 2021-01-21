@@ -3,8 +3,6 @@ Feel free to start hacking!
 
 | App          | Details                                                                                                                                                       |
 |--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Core         | MS Windows Support:                                                                                                                                           |
-|              | - Use EPC instead dbus. |
 | Core         | MacOS Support:                                                                                                                                                |
 |              | - Make Qt's QGraphicsSence technology support MacOS                                                                                                           |
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |
