@@ -14,11 +14,11 @@ Some of the important architecture design ideas:
   * One application GraphicsScene can be used by multiple windows and hence populate at different positions on the Emacs frame.
   * By using QWindow::setParent technology, the QGraphicsView is sticked to the appropriate location on the Emacs frame, so that different instances of GUI applications looks like they're part of Emacs.
 * Keyboard and Mouse Event Listeners
-  * When the user types using a keyboard, it is received by the Emacs eaf-mode buffer (Elisp), Emacs then sends the key event to QGraphicsScene through DBus.
+  * When the user types using a keyboard, it is received by the Emacs eaf-mode buffer (Elisp), Emacs then sends the key event to QGraphicsScene through EPC.
   * When the user clicks using a mouse on the window, it is received by QGraphicsView, QGraphicsView then translates and sends the mouse event coordinate to QGraphicsScene to process.
 * Elisp, Python, JavaScript
-  * Elisp can call Python functions through DBus method.
-  * Python can call Elisp functions through DBus signal.
+  * Elisp can call Python functions through EPC method.
+  * Python can call Elisp functions through Socket.
   * Python can call JavaScript functions through QtWebEngine.
 
 This design ensures that the Emacs keyboard-oriented design and its ecosystem are respected. It enables the ability to extend EAF using all of Elisp, Python, and JavaScript languages, so that the utmost extensibility which any Emacs hacker loves, is preserved.
