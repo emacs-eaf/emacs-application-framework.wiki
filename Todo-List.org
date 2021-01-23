@@ -6,17 +6,17 @@ Feel free to start hacking!
 | Core         | MacOS Support:                                                                                                                                                |
 |              | - Make Qt's QGraphicsSence technology support MacOS                                                                                                           |
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |
-| Core         | Wayland Support:                                                                                                                                         |
+|          | Wayland Support:                                                                                                                                         |
 |              | - Replace QWindow::setParent with native way in Wayland                                                                                                       |
 | Browser  | Write some functions to scroll Canvas app, such as, image viewer, mindmap, etc. |
-| Browser  | Add new interface that just clean current website's cookie. |
-| Browser      | Use SQLCipher to encrypt password.db files                                                                                                                    |
-| Browser      | Scroll to screenshot plugin                                                                                                                                   |
-| Browser      | Proxy support customize rule, not just global proxy                                                                        |
-| Browser      | Suspend background pages, save memory and improve performance                                                                                                 |
-| Browser      | Translate whole page with Google translate.                                             |
+|   | Add new interface that just clean current website's cookie. |
+|       | Use SQLCipher to encrypt password.db files                                                                                                                    |
+|       | Scroll to screenshot plugin                                                                                                                                   |
+|       | Proxy support customize rule, not just global proxy                                                                        |
+|       | Suspend background pages, save memory and improve performance                                                                                                 |
+|       | Translate whole page with Google translate.                                             |
 | Image Viewer | Image gallery                                                                                                               |
-| Image Viewer | Include some canvas JavaScript library with basic features, such as, rotating etc   |
+|  | Include some canvas JavaScript library with basic features, such as, rotating etc   |
 | Terminal      | Last row not in visible area when execute command git diff or git commit                                                   |
 | Mermaid      | Support dark mode                                                                                                                                             |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
