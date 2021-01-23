@@ -9,6 +9,7 @@ Feel free to start hacking!
 | Core         | Wayland Support:                                                                                                                                         |
 |              | - Replace QWindow::setParent with native way in Wayland                                                                                                       |
 | Browser  | Write some functions to scroll Canvas app, such as, image viewer, mindmap, etc. |
+| Browser  | Add new interface that just clean current website's cookie. |
 | Browser      | Use SQLCipher to encrypt password.db files                                                                                                                    |
 | Browser      | Scroll to screenshot plugin                                                                                                                                   |
 | Browser      | Proxy support customize rule, not just global proxy                                                                        |
