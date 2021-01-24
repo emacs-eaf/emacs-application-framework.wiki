@@ -21,7 +21,7 @@ Feel free to start hacking!
 |  | Use https://bestofjs.org/projects/viewerjs rewrite image viewer |
 | Terminal      | Last row not in visible area when execute command git diff or git commit                                                   |
 | Mermaid      | Support dark mode                                                                                                                                             |
-| Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
+| Music Player | Use https://bestofjs.org/projects/howlerjs write music player                                                                                                          |
 | Painter      | Create this new app with Knova Canvas library                                                                                                            |
 | Slider       | Use markdown and JS library implement Slider with web style                                                                                                   |
 | Network       | Use network library (https://wifi.readthedocs.io/en/latest/) write network switch app, include input password                                                                                                   |
