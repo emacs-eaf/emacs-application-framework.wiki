@@ -18,7 +18,7 @@ Feel free to start hacking!
 |       | Add line-begining and line-end in caret mode. |
 | Image Viewer | Image gallery                                                                                                               |
 |  | Include some canvas JavaScript library with basic features, such as, rotating etc   |
-|  | Use viewer.js rewrite image viewer |
+|  | Use https://bestofjs.org/projects/viewerjs rewrite image viewer |
 | Terminal      | Last row not in visible area when execute command git diff or git commit                                                   |
 | Mermaid      | Support dark mode                                                                                                                                             |
 | Music Player | Create Music Player Using MPD and JavaScript library                                                                                                          |
