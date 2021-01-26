@@ -8,8 +8,7 @@ Feel free to start hacking!
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                                                                     |
 |          | Wayland Support:                                                                                                                                         |
 |              | - Replace QWindow::setParent with native way in Wayland                                                                                                       |
-| Browser  | Write some functions to scroll Canvas app, such as, image viewer, mindmap, etc. |
-|   | Add new interface that just clean current website's cookie. |
+| Browser  | Add new interface that just clean current website's cookie. |
 |       | Use SQLCipher to encrypt password.db files                                                                                                                    |
 |       | Scroll to screenshot plugin                                                                                                                                   |
 |       | Proxy support customize rule, not just global proxy                                                                        |
