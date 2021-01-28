@@ -20,5 +20,5 @@ Feel free to start hacking!
 | Music Player | Use https://bestofjs.org/projects/howlerjs write music player                                                                                                          |
 | Image Editor      | https://bestofjs.org/projects/toastui-image-editor                                                                                                            |
 | Painter      | Create this new app with Knova Canvas library                                                                                                            |
-| Slider       | Use markdown and JS library implement Slider with web style                                                                                                   |
+| Slider       | Use reveal.js implement slider with markdown                                                                                                   |
 | Network       | Use network library (https://wifi.readthedocs.io/en/latest/) write network switch app, include input password                                                                                                   |
