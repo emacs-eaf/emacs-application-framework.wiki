@@ -15,6 +15,8 @@ Feel free to start hacking!
 |       | Suspend background pages, save memory and improve performance                                                                                                 |
 |       | Translate whole page with Google translate.                                             |
 |       | Add line-begining and line-end in caret mode. |
+| Image Viewer      | Delete current image and switch next one.                                                   |
+|       | Save image to disk.                                                   |
 | Terminal      | Last row not in visible area when execute command git diff or git commit                                                   |
 | Music Player | Use https://bestofjs.org/projects/howlerjs write music player                                                                                                          |
 | Image Editor      | https://bestofjs.org/projects/toastui-image-editor                                                                                                            |
