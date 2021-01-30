@@ -18,7 +18,7 @@ Feel free to start hacking!
 | Image Viewer      | Delete current image and switch next one.                                                   |
 |       | Save image to disk.                                                   |
 | Terminal      | Last row not in visible area when execute command git diff or git commit                                                   |
-| Music Player | Use https://bestofjs.org/projects/howlerjs write music player                                                                                                          |
+| Music Player | Vue + MPD + circular-audio-wave                                                                                                          |
 | Image Editor      | https://bestofjs.org/projects/toastui-image-editor                                                                                                            |
 | Painter      | Create this new app with Knova Canvas library                                                                                                            |
 | Slider       | Use reveal.js implement slider with markdown                                                                                                   |
