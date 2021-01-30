@@ -255,6 +255,12 @@
 | o | flip_vertical |
 | <f12> | open_devtools |
 
+* The keybinding of EAF Music.
+  *Keybinding Variable*: =eaf-music-keybinding=
+| Key | Event |
+|-----+------|
+| <f12> | open_devtools |
+
 * The keybinding of EAF Terminal.
   *Keybinding Variable*: =eaf-terminal-keybinding=
 | Key | Event |
@@ -358,52 +364,6 @@
 | 3 | insert_or_save_org_file |
 | M-o | eval_js |
 | M-p | eval_js_file |
-| <f12> | open_devtools |
-
-* The keybinding of EAF Mermaid.
-  *Keybinding Variable*: =eaf-mermaid-keybinding=
-| Key | Event |
-|-----+------|
-| C-- | zoom_out |
-| C-= | zoom_in |
-| C-0 | zoom_reset |
-| C-s | search_text_forward |
-| C-r | search_text_backward |
-| C-n | scroll_up |
-| C-p | scroll_down |
-| C-f | scroll_right |
-| C-b | scroll_left |
-| C-v | scroll_up_page |
-| C-w | kill_text |
-| M-w | copy_text |
-| M-v | scroll_down_page |
-| M-< | scroll_to_begin |
-| M-> | scroll_to_bottom |
-| M-t | new_blank_page |
-| SPC | insert_or_scroll_up_page |
-| x | insert_or_close_buffer |
-| J | insert_or_select_left_tab |
-| K | insert_or_select_right_tab |
-| j | insert_or_scroll_up |
-| k | insert_or_scroll_down |
-| h | insert_or_scroll_left |
-| l | insert_or_scroll_right |
-| d | insert_or_scroll_up_page |
-| u | insert_or_scroll_down_page |
-| t | insert_or_new_blank_page |
-| T | insert_or_recover_prev_close_page |
-| r | insert_or_refresh_page |
-| g | insert_or_scroll_to_begin |
-| x | insert_or_close_buffer |
-| G | insert_or_scroll_to_bottom |
-| - | insert_or_zoom_out |
-| = | insert_or_zoom_in |
-| 0 | insert_or_zoom_reset |
-| m | insert_or_save_as_bookmark |
-| C-a | select_all_or_input_text |
-| M-o | eval_js |
-| M-p | eval_js_file |
-| <f5> | refresh_page |
 | <f12> | open_devtools |
 
 * The keybinding of EAF Jupyter.
