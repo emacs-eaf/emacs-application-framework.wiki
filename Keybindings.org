@@ -253,6 +253,7 @@
 | i | rotate_right |
 | y | flip_horizontal |
 | o | flip_vertical |
+| d | delete_current_image |
 | <f12> | open_devtools |
 
 * The keybinding of EAF Music.
@@ -332,11 +333,11 @@
 | M-k | select_up_node |
 | M-h | select_left_node |
 | M-l | select_right_node |
-| SPC | toggle_node_selection |
 | C-n | eaf-send-down-key |
 | C-p | eaf-send-up-key |
 | C-f | eaf-send-right-key |
 | C-b | eaf-send-left-key |
+| SPC | insert_or_toggle_node_selection |
 | x | insert_or_close_buffer |
 | j | insert_or_select_down_node |
 | k | insert_or_select_up_node |
@@ -362,6 +363,7 @@
 | 1 | insert_or_save_screenshot |
 | 2 | insert_or_save_file |
 | 3 | insert_or_save_org_file |
+| 4 | insert_or_save_freemind_file |
 | M-o | eval_js |
 | M-p | eval_js_file |
 | <f12> | open_devtools |
