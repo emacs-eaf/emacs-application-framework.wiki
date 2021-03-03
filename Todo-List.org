@@ -17,7 +17,6 @@ Feel free to start hacking!
 |              | Add line-begining and line-end in caret mode.                                                                 |
 | Core         | Support DnD event, make browser can support DnD to upload image, such as github                               |
 | Image Viewer | Save to disk after rotating pictures.                                                                         |
-| Terminal     | Last row not in visible area when execute command git diff or git commit                                      |
 | Music Player | Support play list                                                                                             |
 | Image Editor | https://bestofjs.org/projects/toastui-image-editor                                                            |
 | Painter      | Create this new app with Knova Canvas library                                                                 |
