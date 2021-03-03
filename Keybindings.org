@@ -244,6 +244,9 @@
 | n | load_next_image |
 | p | load_prev_image |
 | SPC | load_prev_image |
+| , | zoom_out |
+| . | zoom_in |
+| / | zoom_reset |
 | - | zoom_out |
 | = | zoom_in |
 | 0 | zoom_reset |
