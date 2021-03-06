@@ -16,6 +16,7 @@ Feel free to start hacking!
 |              | Translate whole page with Google translate.                                                                   |
 |              | Add line-begining and line-end in caret mode.                                                                 |
 | Core         | Support DnD event, make browser can support DnD to upload image, such as github                               |
+| Core         | Create vue demo                               |
 | Image Viewer | Save to disk after rotating pictures.                                                                         |
 | Music Player | Support play list                                                                                             |
 | Image Editor | https://bestofjs.org/projects/toastui-image-editor                                                            |
