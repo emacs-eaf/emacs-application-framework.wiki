@@ -1,6 +1,6 @@
 Here is a sample config which links EAF with the LaTeX compiler in emacs. When a .tex file is open, the Command>Compile and view (C-c C-a) option will compile the .tex file into a .pdf file and display it using EAF.
 
-```
+```elisp
 (add-to-list 'load-path "~/emacs/emacs-application-framework/")
 (require 'eaf)
 (eaf-setq eaf-browser-dark-mode "true")
