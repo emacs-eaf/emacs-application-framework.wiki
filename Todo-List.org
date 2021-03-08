@@ -8,6 +8,7 @@ Feel free to start hacking!
 |              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                     |
 |              | Wayland Support:                                                                                              |
 |              | - Replace QWindow::setParent with native way in Wayland                                                       |
+| Core         | Support DnD event, make browser can support DnD to upload image, such as github                               |
 | Browser      | Add new interface that just clean current website's cookie.                                                   |
 |              | Use SQLCipher to encrypt password.db files                                                                    |
 |              | Scroll to screenshot plugin                                                                                   |
@@ -15,9 +16,8 @@ Feel free to start hacking!
 |              | Suspend background pages, save memory and improve performance                                                 |
 |              | Translate whole page with Google translate.                                                                   |
 |              | Add line-begining and line-end in caret mode.                                                                 |
-| Core         | Support DnD event, make browser can support DnD to upload image, such as github                               |
 | Image Viewer | Save to disk after rotating pictures.                                                                         |
-| Music Player | Support play list                                                                                             |
+| Music Player | Support play list, use nodejs as backend                                                                                             |
 | Image Editor | https://bestofjs.org/projects/toastui-image-editor                                                            |
 | Painter      | Create this new app with Knova Canvas library                                                                 |
 | Slider       | Use reveal.js implement slider with markdown                                                                  |
