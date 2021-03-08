@@ -21,4 +21,4 @@ Feel free to start hacking!
 | Image Editor | https://bestofjs.org/projects/toastui-image-editor                                                            |
 | Painter      | Create this new app with Knova Canvas library                                                                 |
 | Slider       | Use reveal.js implement slider with markdown                                                                  |
-| Network      | Use network library (https://wifi.readthedocs.io/en/latest/) write network switch app, include input password |
+| Network      | Nodejs as backend, vue.js render network manager list |
