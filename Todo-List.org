@@ -3,11 +3,6 @@ Feel free to start hacking!
 
 | App          | Details                                                                                                       |
 |--------------+---------------------------------------------------------------------------------------------------------------|
-| Core         | MacOS Support:                                                                                                |
-|              | - Make Qt's QGraphicsSence technology support MacOS                                                           |
-|              | - Replace QWindow::setParent with MacOS native cross-process reparent API                                     |
-|              | Wayland Support:                                                                                              |
-|              | - Replace QWindow::setParent with native way in Wayland                                                       |
 | Core         | Support DnD event, make browser can support DnD to upload image, such as github                               |
 | Browser      | Add new interface that just clean current website's cookie.                                                   |
 |              | Use SQLCipher to encrypt password.db files                                                                    |
