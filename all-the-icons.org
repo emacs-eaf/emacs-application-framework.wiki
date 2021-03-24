@@ -1,0 +1,9 @@
+* Supported packages
+- all-the-icons-ivy-rich
+- all-the-icons-ibuffer
+- doom-mode-line
+
+* Usage
+#+begin_src emacs-lisp
+  (require 'eaf-all-the-icons)
+#+end_src
