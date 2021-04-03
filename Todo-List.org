@@ -4,8 +4,8 @@ Feel free to start hacking!
 | App          | Details                                                                                 |
 |--------------+-----------------------------------------------------------------------------------------|
 | Core         | Support DnD event, make browser can support DnD to upload image, such as github         |
-|          | Make macOS support QWindow::setParent, not toppest window implementation now            |
-|          | Make Chinese input method UI follow cursor in EAF app                                   |
+|              | Make macOS support QWindow::setParent, not toppest window implementation now            |
+|              | Make Chinese input method UI follow cursor in EAF app                                   |
 | Browser      | Add new interface that just clean current website's cookie, not all cookie.             |
 |              | Use SQLCipher to encrypt password.db files                                              |
 |              | Scroll to screenshot plugin                                                             |
@@ -20,3 +20,5 @@ Feel free to start hacking!
 | Slider       | Use reveal.js implement slider with markdown                                            |
 | Network      | Nodejs as backend, vue.js render network manager list                                   |
 | Qt           | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web |
+| Issue        | Fix issue 506, 545 and 580                                                              |
+
