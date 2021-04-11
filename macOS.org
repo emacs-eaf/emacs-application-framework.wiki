@@ -14,6 +14,7 @@ Please manually install dependencies from Homebrew and pip3. We will add an inst
 + There may be problem using macOS native fullscreen.
 + Mac with ARM chip has not been tested.
 + Showing Emacs Mac Port's Tab-bar(not Tab bar inside Emacs's frame) results in wrong window position. Showing tool bar and tab-bar together or just closing tab-bar would fix the problem.
++ Child-frame might be covered by EAF window.
 
 * Fix the Privacy
 EAF requires the accessibility to Camera and Bluetooth in some scenes, otherwise it will crash. Open the System Preferences application in macOS, in Security & Privacy panel, allow Emacs.app to use bluetooth. If you want to use the camera, open the Emacs.app package, and then add "Privacy - Camera Usage Description" key to Info.plist file.
