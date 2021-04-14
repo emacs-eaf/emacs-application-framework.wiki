@@ -9,7 +9,6 @@ Please manually install dependencies from Homebrew and pip3. We will add an inst
 +  When Emacs is out of focus, EAF buffers can't be displayed.
 + Opening only one Emacs frame works well. Multiple frames support has been added, but changing focus is related to Emacs version and personal config, so use this feature carefully and report bugs.
 + When dragging and resizing Emacs frame with mouse, EAF window won't change simultaneously.
-+ Fullscreen display in website may cause the mouse moving to the corner.
 + PyQtWebEngine installed by pip isn't compiled with private codec support, so some video on the website can't be played.
 + There may be problem using macOS native fullscreen.
 + Mac with ARM chip has not been tested.
