@@ -19,7 +19,7 @@
   Snippets to integrate with LaTeX.
 * [[Hacking]]
   The Architecture Overview of EAF.
-* [[Python Virtual Enviroment]]
+* [[Python Virtual Environment]]
   Simple Hacks like using VirtualEnv with python (and more)
 * [[Todo List]]
   Some things you can start hacking now ;)

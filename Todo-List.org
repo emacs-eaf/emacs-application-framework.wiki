@@ -14,11 +14,11 @@ Feel free to start hacking!
 |              | Translate whole page with Google translate.                                             |
 |              | Add line-begining and line-end in caret mode.                                           |
 | Image Viewer | Save to disk after rotating pictures.                                                   |
-| Music Player | Support play list, use nodejs as backend                                                |
+| Music Player | Support playlist, use NodeJS as backend                                                 |
 | Image Editor | https://bestofjs.org/projects/toastui-image-editor                                      |
 | Painter      | Create this new app with Knova Canvas library                                           |
-| Slider       | Use reveal.js implement slider with markdown                                            |
+| Spreadsheet  | [[https://github.com/manateelazycat/emacs-application-framework/issues/653][Issue 653]]                                                                               |
+| Slider       | Use reveal.js to implement a slider with markdown                                       |
 | Network      | Nodejs as backend, vue.js render network manager list                                   |
 | Qt           | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web |
 | Issue        | Fix issue 506, 545 and 580                                                              |
-
