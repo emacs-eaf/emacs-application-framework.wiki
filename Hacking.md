@@ -27,7 +27,7 @@ This design ensures that the Emacs keyboard-oriented design and its ecosystem ar
 
 ## Understand the EAF directory structure
 
-| 目录                 | 目录说明                                                                                                                                                                         |
+| Directory            | Explanation                                                                                                                                                                      |
 | :--------            | :----                                                                                                                                                                            |
 | app                  | App directory, every app should locate in `app/app_name/buffer.py`, every app's entering file is `buffer.py`                                                                     |
 | core                 | Core modules directory                                                                                                                                                           |
@@ -224,9 +224,9 @@ Argument `session_data` is string, you can put anything in it. All session data 
 ### Buffer Fullscreen Interface
 Some applications, such as the EAF Browser needs to get into fullscreen state when double clicking a YouTube video, simply calling the following APIs can control the fullscreen state per buffer.
 
-* `toggle_fullscreen`: 切换全屏
-* `enable_fullscreen`: 开启全屏
-* `disable_fullscreen`: 退出全屏
+* `toggle_fullscreen`
+* `enable_fullscreen`
+* `disable_fullscreen`
 
 This fullscreen is buffer-only, it doesn't go into the "actual" fullscreen if there's more than one active buffer on the current window.
 
