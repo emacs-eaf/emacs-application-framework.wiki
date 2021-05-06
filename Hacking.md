@@ -33,7 +33,7 @@ This design ensures that the Emacs keyboard-oriented design and its ecosystem ar
 | core                 | Core modules directory                                                                                                                                                           |
 | core/buffer.py       | App's abstract interface file, includes IPC invocation, event handlers/forwarding to individual app `buffer.py`, dig into this if you want to modify core functionalities of EAF |
 | core/view.py         | App's display interface file, includes application window cross-process displaying/positioning, you can ignore this file most of the times                                       |
-| core/browser.py      | QtWebEngine module, core functionalities of the EAF Browser lies here, and it is the basis to extend EAF to JavaScript based applications including EAF Browser itself           |
+| core/webengine.py      | QtWebEngine module, core functionalities of the EAF Browser lies here, and it is the basis to extend EAF to JavaScript based applications including EAF Browser itself           |
 | core/utils.py        | Some common utilities that's shared by many python files to minimize duplicate code                                                                                              |
 | core/pyaria2.py      | Aria2 module file, main purpose is to send RPC download command to the aria2 daemon to install stuff from the browser                                                            |
 | docker               | Dockerfile, to construct a EAF docker image, ignore this file unless you use Docker to run EAF                                                                                   |
