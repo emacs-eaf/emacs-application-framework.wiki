@@ -231,6 +231,7 @@
 | M-g | exit_fullscreen |
 | <f12> | open_devtools |
 | h | backward |
+| f | toggle_fullscreen |
 | l | forward |
 | r | restart |
 | j | decrease_volume |
@@ -266,11 +267,24 @@
 | d | delete_current_image |
 | <f12> | open_devtools |
 
-* The keybinding of EAF Music.
-  *Keybinding Variable*: =eaf-music-keybinding=
+* The keybinding of EAF Music Player.
+  *Keybinding Variable*: =eaf-music-player-keybinding=
 | Key | Event |
 |-----+------|
 | <f12> | open_devtools |
+| j | play_next |
+| k | play_prev |
+| , | backward |
+| . | forward |
+| SPC | toggle |
+| C-n | scroll_up |
+| C-p | scroll_down |
+| C-f | scroll_right |
+| C-b | scroll_left |
+| C-v | scroll_up_page |
+| M-v | scroll_down_page |
+| M-< | scroll_to_begin |
+| M-> | scroll_to_bottom |
 
 * The keybinding of EAF Terminal.
   *Keybinding Variable*: =eaf-terminal-keybinding=
