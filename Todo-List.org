@@ -13,7 +13,6 @@ Feel free to start hacking!
 |              | Suspend background pages, save memory and improve performance                           |
 |              | Translate whole page with Google translate.                                             |
 |              | Add line-begining and line-end in caret mode.                                           |
-| Music Player | Build bottom float control panel, and use https://github.com/staskobzar/vue-audio-visual build audio visual.                                                   |
 | Image Viewer | Save to disk after rotating pictures.                                                   |
 | Image Editor | https://bestofjs.org/projects/toastui-image-editor                                      |
 | Painter      | Create this new app with Knova Canvas library                                           |
