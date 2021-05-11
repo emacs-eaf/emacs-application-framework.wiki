@@ -14,7 +14,11 @@ Feel free to start hacking!
 |                | Translate whole page with Google translate.                                             |
 |                | Add line-begining and line-end in caret mode.                                           |
 | System Monitor | Use Vue.js and /proc filesystem build system monitor                                    |
-| Music Player   | Make playlist support scroll operation by keyboard                                  |
+| Music Player   | Make playlist support scroll operation by keyboard                                      |
+| Music Player   | Support play order control                                                              |
+| Music Player   | Render progressbar                                                                      |
+| Music Player   | Support playlist sort                                                                   |
+| Music Player   | Render album cover at left of control panel                   |
 | Image Viewer   | Save to disk after rotating pictures.                                                   |
 | Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                      |
 | Painter        | Create this new app with Knova Canvas library                                           |
