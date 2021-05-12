@@ -14,7 +14,6 @@ Feel free to start hacking!
 |                | Translate whole page with Google translate.                                             |
 |                | Add line-begining and line-end in caret mode.                                           |
 | System Monitor | Use Vue.js and /proc filesystem build system monitor                                    |
-| Music Player   | Make playlist support scroll operation by keyboard                                      |
 | Music Player   | Support play order control                                                              |
 | Music Player   | Render progressbar                                                                      |
 | Music Player   | Support playlist sort                                                                   |
