@@ -18,7 +18,6 @@ Feel free to start hacking!
 | Music Player   | Support play order control                                                              |
 | Music Player   | Render progressbar                                                                      |
 | Music Player   | Support playlist sort                                                                   |
-| Music Player   | Render album cover at left of control panel                                             |
 | Music Player   | Jump to dired                            |
 | Image Viewer   | Save to disk after rotating pictures.                                                   |
 | Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                      |
