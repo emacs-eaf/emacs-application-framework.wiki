@@ -13,7 +13,7 @@ Feel free to start hacking!
 |                | Suspend background pages, save memory and improve performance                           |
 |                | Translate whole page with Google translate.                                             |
 |                | Add line-begining and line-end in caret mode.                                           |
-| System Monitor | Use Vue.js and /proc filesystem build system monitor                                    |
+| Mind map | Use https://github.com/hellowuxin/vue3-mindmap rewrite mindmap app           |
 | Music Player   | Support play order control                                                              |
 | Music Player   | Render progressbar                                                                      |
 | Music Player   | Support playlist sort                                                                   |
