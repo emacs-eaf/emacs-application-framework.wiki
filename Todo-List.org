@@ -1,31 +1,34 @@
 
 Feel free to start hacking!
 
-| App            | Details                                                                                 |
-|----------------+-----------------------------------------------------------------------------------------|
-| Core           | Support DnD event, make browser can support DnD to upload image, such as github         |
-|                | Make macOS support QWindow::setParent, not toppest window implementation now            |
-|                | Make Chinese input method UI follow cursor in EAF app                                   |
-| Browser        | Add new interface that just clean current website's cookie, not all cookie.             |
-|                | Use SQLCipher to encrypt password.db files                                              |
-|                | Scroll to screenshot plugin                                                             |
-|                | Proxy support customize rule, not just global proxy                                     |
-|                | Suspend background pages, save memory and improve performance                           |
-|                | Translate whole page with Google translate.                                             |
-|                | Add line-begining and line-end in caret mode.                                           |
-| Mindmap | Use d3.js rewrite mindmap app      |
-| Music Player   | Support play order control                                                              |
-| Music Player   | Render progressbar                                                                      |
-| Music Player   | Support playlist sort                                                                   |
-| Music Player   | Jump to dired                                                                           |
-| Image Viewer   | Save to disk after rotating pictures.                                                   |
-| Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                      |
-| Image Explorer | Browse images with tile view |
-| RSS Reader     | Use Python multithread parse RSS/Atom, use Vue.js render news content                   |
-| Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content              |
-| Painter        | Create this new app with Knova Canvas library                                           |
-| Spreadsheet    | [[https://github.com/manateelazycat/emacs-application-framework/issues/653][Issue 653]]                                                                               |
-| Slider         | Use reveal.js to implement a slider with markdown                                       |
-| Network        | pywifi as backend, keyring store password, vue.js render network manager list                                   |
-| Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web |
-| Issue          | Fix issue 506, 545 and 580                                                              |
+| App            | Details                                                                                            |
+|----------------+----------------------------------------------------------------------------------------------------|
+| Core           | Support DnD event, make browser can support DnD to upload image, such as github                    |
+|                | Make macOS support QWindow::setParent, not toppest window implementation now                       |
+|                | Make Chinese input method UI follow cursor in EAF app                                              |
+| Browser        | Add new interface that just clean current website's cookie, not all cookie.                        |
+|                | Use SQLCipher to encrypt password.db files                                                         |
+|                | Scroll to screenshot plugin                                                                        |
+|                | Proxy support customize rule, not just global proxy                                                |
+|                | Suspend background pages, save memory and improve performance                                      |
+|                | Translate whole page with Google translate.                                                        |
+|                | Add line-begining and line-end in caret mode.                                                      |
+| Mindmap        | Use d3.js rewrite mindmap app                                                                      |
+| Music Player   | Support play order control                                                                         |
+| Music Player   | Render progressbar                                                                                 |
+| Music Player   | Support playlist sort                                                                              |
+| Music Player   | Jump to dired                                                                                      |
+| Image Viewer   | Save to disk after rotating pictures.                                                              |
+| Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                                 |
+| Image Explorer | Browse images like Picasa:                                                                         |
+|                | 1. Search all pictures in disk, and show image with timeline                                       |
+|                | 2. Edit picture and monitor filesystem realtime                                                    |
+|                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing |
+| RSS Reader     | Use Python multithread parse RSS/Atom, use Vue.js render news content                              |
+| Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                         |
+| Painter        | Create this new app with Knova Canvas library                                                      |
+| Spreadsheet    | [[https://github.com/manateelazycat/emacs-application-framework/issues/653][Issue 653]]                                                                                          |
+| Slider         | Use reveal.js to implement a slider with markdown                                                  |
+| Network        | pywifi as backend, keyring store password, vue.js render network manager list                      |
+| Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web            |
+| Issue          | Fix issue 506, 545 and 580                                                                         |
