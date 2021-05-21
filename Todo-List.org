@@ -15,9 +15,9 @@ Feel free to start hacking!
 |                | Add line-begining and line-end in caret mode.                                                      |
 | Mindmap        | Use d3.js rewrite mindmap app                                                                      |
 | Music Player   | Support play order control                                                                         |
-| Music Player   | Render progressbar                                                                                 |
-| Music Player   | Support playlist sort                                                                              |
-| Music Player   | Jump to dired                                                                                      |
+|    | Render progressbar                                                                                 |
+|    | Support playlist sort                                                                              |
+|    | Jump to dired                                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
 | Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                                 |
 | Image Explorer | Browse images like Picasa:                                                                         |
