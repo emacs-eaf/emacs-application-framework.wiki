@@ -14,10 +14,11 @@ Feel free to start hacking!
 |                | Translate whole page with Google translate.                                                        |
 |                | Add line-begining and line-end in caret mode.                                                      |
 | Mindmap        | Use d3.js rewrite mindmap app                                                                      |
+|                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html    |
 | Music Player   | Support play order control                                                                         |
-|    | Render progressbar                                                                                 |
-|    | Support playlist sort                                                                              |
-|    | Jump to dired                                                                                      |
+|                | Render progressbar                                                                                 |
+|                | Support playlist sort                                                                              |
+|                | Jump to dired                                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
 | Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                                 |
 | Image Explorer | Browse images like Picasa:                                                                         |
