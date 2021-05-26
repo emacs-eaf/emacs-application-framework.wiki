@@ -1,10 +1,10 @@
 * Current status
 Because QWindow Reparent technology doesn't work on macOS as the same way on Linux or Windows, we currently use the StayOnTop QWindow to replace it. Every EAF window is placed at the right position above the Emacs window when displayed. 
-A big limitation is that when switching to another application, a StayOnTop window will cover the application window. So we just create a temporary buffer to replace the EAF buffer when Emacs loses focus, and switch back to the previous window configuration when Emacs gets the focus again. Also using multiple Emacs frames is currently not supported.
+A big limitation is that when switching to another application, a StayOnTop window will cover the application window. So we just create a temporary buffer to replace the EAF buffer when Emacs loses focus, and switch back to the previous window configuration when Emacs gets the focus again.
 
 * Known issues
 +  When Emacs is out of focus, EAF buffers can't be displayed.
-+ Opening only one Emacs frame works well. Multiple frames support has been added, but changing focus is related to Emacs version and personal config, so use this feature carefully and report bugs.
++ Opening only one Emacs frame works well. Multiple frames support has been added, but only Emacs Mac Port version handles focus change correctly. On official version, there are bugs when making and deleting a frame.
 + When dragging and resizing Emacs frame with mouse, EAF window won't change simultaneously.
 + PyQtWebEngine installed by pip isn't compiled with private codec support, so some video on the website can't be played.
 + There may be problem using macOS native fullscreen.
