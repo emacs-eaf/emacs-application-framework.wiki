@@ -279,8 +279,19 @@
 | SPC | toggle |
 | C-n | scroll_up |
 | C-p | scroll_down |
-| C-f | scroll_right |
-| C-b | scroll_left |
+| C-v | scroll_up_page |
+| M-v | scroll_down_page |
+| M-< | scroll_to_begin |
+| M-> | scroll_to_bottom |
+| g | jump_to_file |
+
+* The keybinding of EAF System Monitor.
+  *Keybinding Variable*: =eaf-system-monitor-keybinding=
+| Key | Event |
+|-----+------|
+| <f12> | open_devtools |
+| C-n | scroll_up |
+| C-p | scroll_down |
 | C-v | scroll_up_page |
 | M-v | scroll_down_page |
 | M-< | scroll_to_begin |
