@@ -19,6 +19,7 @@ Feel free to start hacking!
 | Music Player   | Support play order control                                                                         |
 |                | Render progressbar                                                                                 |
 |                | Support playlist sort                                                                              |
+|                | Convert all ID3 value to UTF8                                                                              |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
 | Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                                 |
 | Image Explorer | Browse images like Picasa:                                                                         |
