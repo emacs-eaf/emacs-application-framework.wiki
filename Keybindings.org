@@ -213,6 +213,7 @@
 | J | select_left_tab |
 | K | select_right_tab |
 | o | eaf-pdf-outline |
+| T | toggle_trim_white_margin |
 
 * The keybinding of EAF Video Player.
   *Keybinding Variable*: =eaf-video-player-keybinding=
@@ -284,6 +285,7 @@
 | M-< | scroll_to_begin |
 | M-> | scroll_to_bottom |
 | g | jump_to_file |
+| t | toggle_play_order |
 
 * The keybinding of EAF System Monitor.
   *Keybinding Variable*: =eaf-system-monitor-keybinding=
