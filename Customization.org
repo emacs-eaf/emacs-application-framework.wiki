@@ -35,7 +35,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
      (setq eaf-browser-translate-language "es")
    #+end_src
    
-   Complete language code list, please visit [code list](https://gist.github.com/JT5D/a2fdfefa80124a06f5a9#file-gistfile1-txt-L231)
+   Complete language code list, please visit https://gist.github.com/JT5D/a2fdfefa80124a06f5a9#file-gistfile1-txt-L231
 ** Continue where you left off
    Similar to Chromium's =Setting -> On start-up -> Continue where you left off=. To enable, add following to the config:
    #+begin_src emacs-lisp
