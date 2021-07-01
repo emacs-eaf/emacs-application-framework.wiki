@@ -30,7 +30,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
   When =eaf-pdf-dark-mode= is =ignore=, opening a PDF file for the first time will =follow= the current Emacs theme. Toggle inverted mode however you want, closing the buffer will record the final state of the dark mode. Next time the PDF file opens, it will restore the previous state. Therefore eaf-pdf-dark-mode will differ per file.
 * EAF Browser
 ** Translate language
-   Default translate language is Chinese, you can customize your own language, example change translate language to 'Spanish' with below code:
+   Default translate language is your system locale, you can customize your own language, example change translate language to 'Spanish' with below code:
    #+begin_src emacs-lisp
      (setq eaf-browser-translate-language "es")
    #+end_src
