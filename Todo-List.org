@@ -8,7 +8,6 @@ Feel free to start hacking!
 |                | Make Chinese input method UI follow cursor in EAF app                                              |
 | Browser        | Add new interface that just clean current website's cookie, not all cookie.                        |
 |                | Use SQLCipher to encrypt password.db files                                                         |
-|                | Scroll to screenshot plugin                                                                        |
 |                | Proxy support customize rule, not just global proxy                                                |
 |                | Suspend background pages, save memory and improve performance                                      |
 |                | Translate whole page with Google translate.                                                        |
