@@ -29,6 +29,13 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 
   When =eaf-pdf-dark-mode= is =ignore=, opening a PDF file for the first time will =follow= the current Emacs theme. Toggle inverted mode however you want, closing the buffer will record the final state of the dark mode. Next time the PDF file opens, it will restore the previous state. Therefore eaf-pdf-dark-mode will differ per file.
 * EAF Browser
+** Translate language
+   Default translate language is Chinese, you can customize your own language, example change translate language to 'Spanish' with below code:
+   #+begin_src emacs-lisp
+     (setq eaf-browser-translate-language "es")
+   #+end_src
+   
+   Complete language code list, please visit [code list](https://gist.github.com/JT5D/a2fdfefa80124a06f5a9#file-gistfile1-txt-L231)
 ** Continue where you left off
    Similar to Chromium's =Setting -> On start-up -> Continue where you left off=. To enable, add following to the config:
    #+begin_src emacs-lisp
@@ -101,4 +108,3 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
   #+BEGIN_SRC emacs-lisp
     (eaf-setq eaf-music-play-order "random")
   #+END_SRC
-
