@@ -12,8 +12,9 @@ Feel free to start hacking!
 | Mindmap        | Use d3.js rewrite mindmap app                                                                      |
 |                | Example: https://jsfiddle.net/dede89/nxmLbwu2/                                                     |
 |                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html                   |
+| File Manager   | Design like ranger, with file preview.                                                       |
 | Music Player   | Support playlist sort                                                                              |
-|                | Convert all ID3 value to UTF8                                                                              |
+|                | Convert all ID3 value to UTF8                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
 | Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                                 |
 | Image Explorer | Browse images like Picasa:                                                                         |
