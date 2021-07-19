@@ -13,6 +13,7 @@ Feel free to start hacking!
 |                | Example: https://jsfiddle.net/dede89/nxmLbwu2/                                                     |
 |                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html                   |
 | File Manager   | Design like ranger, with file preview.                                                       |
+| Git Client | Libgit and Vue.js write git cline.                 |
 | Music Player   | Support playlist sort                                                                              |
 |                | Convert all ID3 value to UTF8                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
