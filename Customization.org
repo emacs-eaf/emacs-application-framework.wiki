@@ -18,23 +18,23 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 
 * Dark Mode
   By default, a number of EAF apps will switch to dark mode if your current Emacs theme is dark.
-  You can override the default by setting it to =true=, =false=, or =follow=, which is unchanged.
+  You can override the default by setting it to =t=, =nil=, or =follow=, which is unchanged.
   #+BEGIN_SRC emacs-lisp
-    (eaf-setq eaf-browser-dark-mode "true")
-    (eaf-setq eaf-terminal-dark-mode "false")
+    (eaf-setq eaf-browser-dark-mode t)
+    (eaf-setq eaf-terminal-dark-mode nil)
     (eaf-setq eaf-mindmap-dark-mode "follow") ; default option
     (eaf-setq eaf-pdf-dark-mode "ignore") ; see below
   #+END_SRC
   In EAF PDF Viewer, since you can interactively toggle inverted mode using =i= (default keybinding), it has an *additional* option to be more flexible:
 
-  When =eaf-pdf-dark-mode= is =ignore=, opening a PDF file for the first time will =follow= the current Emacs theme. Toggle inverted mode however you want, closing the buffer will record the final state of the dark mode. Next time the PDF file opens, it will restore the previous state. Therefore eaf-pdf-dark-mode will differ per file.
+  When =eaf-pdf-dark-mode= is set to =ignore=, opening a PDF file for the first time will =follow= the current Emacs theme. Toggle inverted mode however you want, closing the buffer will record the final state of the dark mode. Next time the PDF file opens, it will restore the previous state. Therefore eaf-pdf-dark-mode will differ per file.
 * EAF Browser
 ** Translate language
    Default translate language is your system locale, you can customize your own language, example change translate language to 'Spanish' with below code:
    #+begin_src emacs-lisp
      (setq eaf-browser-translate-language "es")
    #+end_src
-   
+
    Complete language code list, please visit https://gist.github.com/JT5D/a2fdfefa80124a06f5a9#file-gistfile1-txt-L231
 ** Continue where you left off
    Similar to Chromium's =Setting -> On start-up -> Continue where you left off=. To enable, add following to the config:
@@ -52,7 +52,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
    #+END_SRC
 ** Enable Adblocker
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-enable-adblocker "true")
+     (eaf-setq eaf-browser-enable-adblocker t)
    #+END_SRC
    You can always toggle adblocker using =M-a= (default keybinding).
 ** Customize Download Path
@@ -72,7 +72,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 ** Disable Saving Browsing History
    The browsing history is automatically saved, by default. It is helpful for users to find a previous opened page using =M-x eaf-open-browser-with-history=. You can turn that off by
    #+begin_src emacs-lisp
-     (eaf-setq eaf-browser-remember-history "false")
+     (eaf-setq eaf-browser-remember-history nil)
    #+end_src
 ** Default Search Engine
    You can search for any string using =M-x eaf-open-browser=, =M-x eaf-open-browser-with-history= or =M-x eaf-search-it=. The default search engine used by EAF Browser is Google, as specified in the =eaf-browser-default-search-engine= variable. You can change it by
@@ -89,13 +89,13 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 ** Default Zoom
    Default zoom of EAF Browser is =1.0=, you can set the default zoom by
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-default-zoom "1.25")
+     (eaf-setq eaf-browser-default-zoom 1.25)
    #+END_SRC
 ** Disable JavaScript
    For reasons, some people may prefer to disable JavaScript for the EAF Browser. The option has been provided.
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-enable-plugin "false")
-     (eaf-setq eaf-browser-enable-javascript "false")
+     (eaf-setq eaf-browser-enable-plugin nil)
+     (eaf-setq eaf-browser-enable-javascript nil)
    #+END_SRC
    We don't recommend it, you will lose a lot of features that EAF Browser provided.
 * EAF Camera
@@ -104,7 +104,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
     (eaf-setq eaf-camera-save-path "new/path/")
   #+END_SRC
 * EAF Music
-  The default play order is list order, you can change play order with other value ```random``` and ```repeat```
+  The default play order is list order, you can change play order with other value =random= and =repeat=
   #+BEGIN_SRC emacs-lisp
     (eaf-setq eaf-music-play-order "random")
   #+END_SRC
