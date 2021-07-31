@@ -58,8 +58,8 @@ from PyQt5.QtWidgets import QPushButton
 from core.buffer import Buffer
 
 class AppBuffer(Buffer):
-    def __init__(self, buffer_id, url, config_dir, arguments, emacs_var_dict, module_path):
-        Buffer.__init__(self, buffer_id, url, arguments, emacs_var_dict, module_path, True)
+    def __init__(self, buffer_id, url, config_dir, arguments, module_path):
+        Buffer.__init__(self, buffer_id, url, arguments, module_path, True)
 
         self.add_widget(QPushButton("Hello, EAF hacker, it's working!!!"))
         self.buffer_widget.setStyleSheet("font-size: 100px")
@@ -97,8 +97,7 @@ The `AppBuffer` is the entering class for each application, it inherits the `Buf
 * `buffer_id`: the unique ID sent from Emacs, used to differentiate different applications.
 * `url`: the application path, can be the link in the EAF Browser, or the file path of EAF PDF Viewer, the precise use depends on the application.
 * `config_dir`: the Emacs's config dir, usually is `~/.emacs.d`, to identify where to store EAF app data, such as web cookies or PDF positions.
-* `arguments`: in addition to `url`, used to pass additional parameters from Elisp to Python, for example the `temp_html_file` flag in the EAF Browser, to identify whether to delete temporary files after rendering HTML, it differs from `emacs_var_dict` as it is not designed to modify by users.
-* `emacs_var_dict`: Emacs configuration dictionary, corresponds to the Elisp `eaf-var-list` list, it is used to pass user configurations to the Python side in real-time.
+* `arguments`: in addition to `url`, used to pass additional parameters from Elisp to Python, for example the `temp_html_file` flag in the EAF Browser, to identify whether to delete temporary files after rendering HTML
 * `module_path`: EAF module path, such as `app.browser.buffer` or `app.terminal.buffer` to differentiate the currently running application, it is extremely useful when developing apps that all based on the WebEngine.
 
 
@@ -110,11 +109,19 @@ message_to_emacs("hello from eaf")
 ```
 
 ### Set Emacs variable from Python
-Use the following to set Emacs variables from Python, if `eaf-specific` is set to `"true"`, it means to configure variables in the `eaf-var-list`:
+Use the following to set Emacs variables from Python:
 
 ```Python
 from core.utils import set_emacs_var
 set_emacs_var("name", "value", "eaf-specific")
+```
+
+### Get Emacs variable from Python
+Use the following to get Emacs variables from Python:
+
+```Python
+from core.utils import get_emacs_var
+get_emacs_var("var-name")
 ```
 
 ### Evaluate Elisp code from Python
@@ -241,9 +248,6 @@ Sometimes we want to directly send a certain key event to Python from Elisp, thi
 ```
 
 Then bind it using `eaf-bind-key` function or modifying `eaf-*-keybinding` to the corresponding key. Refer to `eaf.el` for more examples.
-
-### Add EAF App Configurable Options from Elisp
-If you need to add some configurable options to an EAF application, add it to `eaf-var-list` defined in `eaf.el`, then the users can configure it themselves using the `eaf-setq` function.
 
 ### Cleanup Background Processes
 If the EAF App has some background process, you can use `destroy_buffer` interface to do some cleanup work before the EAF buffer gets closed. The following is an example comes from EAF Terminal, that kills the NodeJS background process:
