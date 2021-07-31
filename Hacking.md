@@ -33,7 +33,7 @@ This design ensures that the Emacs keyboard-oriented design and its ecosystem ar
 | core                 | Core modules directory                                                                                                                                                           |
 | core/buffer.py       | App's abstract interface file, includes IPC invocation, event handlers/forwarding to individual app `buffer.py`, dig into this if you want to modify core functionalities of EAF |
 | core/view.py         | App's display interface file, includes application window cross-process displaying/positioning, you can ignore this file most of the times                                       |
-| core/webengine.py      | QtWebEngine module, core functionalities of the EAF Browser lies here, and it is the basis to extend EAF to JavaScript based applications including EAF Browser itself           |
+| core/webengine.py    | QtWebEngine module, core functionalities of the EAF Browser lies here, and it is the basis to extend EAF to JavaScript based applications including EAF Browser itself           |
 | core/utils.py        | Some common utilities that's shared by many python files to minimize duplicate code                                                                                              |
 | core/pyaria2.py      | Aria2 module file, main purpose is to send RPC download command to the aria2 daemon to install stuff from the browser                                                            |
 | docker               | Dockerfile, to construct a EAF docker image, ignore this file unless you use Docker to run EAF                                                                                   |
@@ -58,7 +58,7 @@ from PyQt5.QtWidgets import QPushButton
 from core.buffer import Buffer
 
 class AppBuffer(Buffer):
-    def __init__(self, buffer_id, url, config_dir, arguments, module_path):
+    def __init__(self, buffer_id, url, arguments, module_path):
         Buffer.__init__(self, buffer_id, url, arguments, module_path, True)
 
         self.add_widget(QPushButton("Hello, EAF hacker, it's working!!!"))
@@ -85,7 +85,7 @@ from PyQt5.QtWidgets import QPushButton
 from core.buffer import Buffer
 
 class AppBuffer(Buffer):
-    def __init__(self, buffer_id, url, config_dir, arguments, emacs_var_dict, module_path):
+    def __init__(self, buffer_id, url, arguments, emacs_var_dict, module_path):
         Buffer.__init__(self, buffer_id, url, arguments, emacs_var_dict, module_path, True)
 
         self.add_widget(QPushButton("Hello, EAF hacker, it's working!!!"))
@@ -96,7 +96,6 @@ The `AppBuffer` is the entering class for each application, it inherits the `Buf
 
 * `buffer_id`: the unique ID sent from Emacs, used to differentiate different applications.
 * `url`: the application path, can be the link in the EAF Browser, or the file path of EAF PDF Viewer, the precise use depends on the application.
-* `config_dir`: the Emacs's config dir, usually is `~/.emacs.d`, to identify where to store EAF app data, such as web cookies or PDF positions.
 * `arguments`: in addition to `url`, used to pass additional parameters from Elisp to Python, for example the `temp_html_file` flag in the EAF Browser, to identify whether to delete temporary files after rendering HTML
 * `module_path`: EAF module path, such as `app.browser.buffer` or `app.terminal.buffer` to differentiate the currently running application, it is extremely useful when developing apps that all based on the WebEngine.
 
