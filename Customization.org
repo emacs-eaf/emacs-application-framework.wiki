@@ -1,4 +1,4 @@
-There are certain variables will be shared across Emacs Lisp and Python. You can easily configure then with the function =eaf-setq=.
+There are certain variables will be shared across Emacs Lisp and Python. 
 
 Check the full list of configurable variables with =C-h v eaf-var-list=
 
@@ -20,10 +20,10 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
   By default, a number of EAF apps will switch to dark mode if your current Emacs theme is dark.
   You can override the default by setting it to =t=, =nil=, or =follow=, which is unchanged.
   #+BEGIN_SRC emacs-lisp
-    (eaf-setq eaf-browser-dark-mode t)
-    (eaf-setq eaf-terminal-dark-mode nil)
-    (eaf-setq eaf-mindmap-dark-mode "follow") ; default option
-    (eaf-setq eaf-pdf-dark-mode "ignore") ; see below
+    (setq eaf-browser-dark-mode t)
+    (setq eaf-terminal-dark-mode nil)
+    (setq eaf-mindmap-dark-mode "follow") ; default option
+    (setq eaf-pdf-dark-mode "ignore") ; see below
   #+END_SRC
   In EAF PDF Viewer, since you can interactively toggle inverted mode using =i= (default keybinding), it has an *additional* option to be more flexible:
 
@@ -52,19 +52,19 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
    #+END_SRC
 ** Enable Adblocker
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-enable-adblocker t)
+     (setq eaf-browser-enable-adblocker t)
    #+END_SRC
    You can always toggle adblocker using =M-a= (default keybinding).
 ** Customize Download Path
    Browser will download file under ~/Downloads, you can customize download path with below code:
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-download-path "other_path")
+     (setq eaf-browser-download-path "other_path")
    #+END_SRC
 ** Customize Aria2 Proxy
    Aria2 only support HTTP proxy, you can use below code set HTTP proxy for aria2c:
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-aria2-proxy-host "127.0.0.1")
-     (eaf-setq eaf-browser-aria2-proxy-port "9888")
+     (setq eaf-browser-aria2-proxy-host "127.0.0.1")
+     (setq eaf-browser-aria2-proxy-port "9888")
      sudo systemctl start privoxy
    #+END_SRC
 
@@ -72,7 +72,7 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 ** Disable Saving Browsing History
    The browsing history is automatically saved, by default. It is helpful for users to find a previous opened page using =M-x eaf-open-browser-with-history=. You can turn that off by
    #+begin_src emacs-lisp
-     (eaf-setq eaf-browser-remember-history nil)
+     (setq eaf-browser-remember-history nil)
    #+end_src
 ** Default Search Engine
    You can search for any string using =M-x eaf-open-browser=, =M-x eaf-open-browser-with-history= or =M-x eaf-search-it=. The default search engine used by EAF Browser is Google, as specified in the =eaf-browser-default-search-engine= variable. You can change it by
@@ -84,27 +84,27 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 
    You can configure it by
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browse-blank-page-url "https://duckduckgo.com")
+     (setq eaf-browse-blank-page-url "https://duckduckgo.com")
    #+END_SRC
 ** Default Zoom
    Default zoom of EAF Browser is =1.0=, you can set the default zoom by
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-default-zoom 1.25)
+     (setq eaf-browser-default-zoom 1.25)
    #+END_SRC
 ** Disable JavaScript
    For reasons, some people may prefer to disable JavaScript for the EAF Browser. The option has been provided.
    #+BEGIN_SRC emacs-lisp
-     (eaf-setq eaf-browser-enable-plugin nil)
-     (eaf-setq eaf-browser-enable-javascript nil)
+     (setq eaf-browser-enable-plugin nil)
+     (setq eaf-browser-enable-javascript nil)
    #+END_SRC
    We don't recommend it, you will lose a lot of features that EAF Browser provided.
 * EAF Camera
   The default directory to store images taken by EAF Camera is =~/Downloads=. You can change it like this.
   #+BEGIN_SRC emacs-lisp
-    (eaf-setq eaf-camera-save-path "new/path/")
+    (setq eaf-camera-save-path "new/path/")
   #+END_SRC
 * EAF Music
   The default play order is list order, you can change play order with other value =random= and =repeat=
   #+BEGIN_SRC emacs-lisp
-    (eaf-setq eaf-music-play-order "random")
+    (setq eaf-music-play-order "random")
   #+END_SRC
