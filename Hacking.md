@@ -58,8 +58,8 @@ from PyQt5.QtWidgets import QPushButton
 from core.buffer import Buffer
 
 class AppBuffer(Buffer):
-    def __init__(self, buffer_id, url, arguments, module_path):
-        Buffer.__init__(self, buffer_id, url, arguments, module_path, True)
+    def __init__(self, buffer_id, url, arguments):
+        Buffer.__init__(self, buffer_id, url, arguments, True)
 
         self.add_widget(QPushButton("Hello, EAF hacker, it's working!!!"))
         self.buffer_widget.setStyleSheet("font-size: 100px")
@@ -85,8 +85,8 @@ from PyQt5.QtWidgets import QPushButton
 from core.buffer import Buffer
 
 class AppBuffer(Buffer):
-    def __init__(self, buffer_id, url, arguments, module_path):
-        Buffer.__init__(self, buffer_id, url, arguments, module_path, True)
+    def __init__(self, buffer_id, url, arguments):
+        Buffer.__init__(self, buffer_id, url, arguments, True)
 
         self.add_widget(QPushButton("Hello, EAF hacker, it's working!!!"))
         self.buffer_widget.setStyleSheet("font-size: 100px")
@@ -97,8 +97,6 @@ The `AppBuffer` is the entering class for each application, it inherits the `Buf
 * `buffer_id`: the unique ID sent from Emacs, used to differentiate different applications.
 * `url`: the application path, can be the link in the EAF Browser, or the file path of EAF PDF Viewer, the precise use depends on the application.
 * `arguments`: in addition to `url`, used to pass additional parameters from Elisp to Python, for example the `temp_html_file` flag in the EAF Browser, to identify whether to delete temporary files after rendering HTML
-* `module_path`: EAF module path, such as `app.browser.buffer` or `app.terminal.buffer` to differentiate the currently running application, it is extremely useful when developing apps that all based on the WebEngine.
-
 
 ### Prompt message in the Emacs minibuffer from Python
 If you want prompt a message in the Emacs minibuffer, you can emit signal `message_to_emacs` in the `AppBuffer` class:
