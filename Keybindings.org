@@ -35,8 +35,13 @@
 | Key | Event |
 |-----+------|
 | <f12> | open_devtools |
+| h | up_directory |
 | j | select_next_file |
 | k | select_prev_file |
+| l | open_file |
+| f | open_file |
+| ' | up_directory |
+| q | bury-buffer |
 
 * The keybinding of EAF System Monitor.
   *Keybinding Variable*: =eaf-system-monitor-keybinding=
@@ -49,6 +54,26 @@
 | M-v | scroll_down_page |
 | M-< | scroll_to_begin |
 | M-> | scroll_to_bottom |
+
+* The keybinding of EAF Music Player.
+  *Keybinding Variable*: =eaf-music-player-keybinding=
+| Key | Event |
+|-----+------|
+| <f12> | open_devtools |
+| j | play_next |
+| k | play_prev |
+| h | play_random |
+| , | backward |
+| . | forward |
+| SPC | toggle |
+| C-n | scroll_up |
+| C-p | scroll_down |
+| C-v | scroll_up_page |
+| M-v | scroll_down_page |
+| M-< | scroll_to_begin |
+| M-> | scroll_to_bottom |
+| g | jump_to_file |
+| t | toggle_play_order |
 
 * The keybinding of EAF Netease Cloud Music.
   *Keybinding Variable*: =eaf-netease-cloud-music-keybinding=
@@ -179,6 +204,7 @@
 | C-M-l | clear |
 | M-DEL | eaf-send-alt-backspace-sequence |
 | M-<backspace> | eaf-send-alt-backspace-sequence |
+| <escape> | eaf-send-escape-key |
 
 * The keybinding of EAF Mindmap.
   *Keybinding Variable*: =eaf-mindmap-keybinding=
