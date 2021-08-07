@@ -12,8 +12,12 @@ Feel free to start hacking!
 | Mindmap        | Use d3.js rewrite mindmap app                                                                      |
 |                | Example: https://jsfiddle.net/dede89/nxmLbwu2/                                                     |
 |                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html                   |
-| File Manager   | Design like ranger, with file preview.                                                       |
-| Git Client | Libgit and Vue.js write git cline.                 |
+| File Manager   | Support more file preview.                                                                         |
+|                | File operation: move, delete, copy, rename.                                              |
+|                | File operation progressbar, action can cancel.         |
+|                | Wdired feature with popup emacs buffer to rename many files. |
+|                | Press SPACE to change preview status (such as play, pause or next page). |
+| Git Client     | Libgit and Vue.js write git cline.                                                                 |
 | Music Player   | Support playlist sort                                                                              |
 |                | Convert all ID3 value to UTF8                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
