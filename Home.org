@@ -1,6 +1,4 @@
 #+TITLE: Home of Emacs Application Framework Wiki
-* [[Keybindings]]
-  Each EAF App has its own set of keybindings. View and see customization options here.
 * [[Customization]]
   There are certain variables will be shared across Emacs Lisp and Python. View and see customization options here.
 * [[Evil][EAF + Evil]]
