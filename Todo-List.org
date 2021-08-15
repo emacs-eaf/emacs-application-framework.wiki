@@ -22,7 +22,7 @@ Feel free to start hacking!
 | Music Player   | Support playlist sort                                                                              |
 |                | Convert all ID3 value to UTF8                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
-| Image Editor   | https://bestofjs.org/projects/toastui-image-editor                                                 |
+| Image Editor   |      http://fabricjs.com/                                          |
 | Image Explorer | Browse images like Picasa:                                                                         |
 |                | 1. Search all pictures in disk, and show image with timeline                                       |
 |                | 2. Edit picture and monitor filesystem realtime                                                    |
