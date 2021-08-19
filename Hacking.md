@@ -1,6 +1,6 @@
 # EAF Architecture
 
-![img](https://github.com/manateelazycat/emacs-application-framework/blob/master/screenshot/framework.png)
+![img](https://github.com/manateelazycat/emacs-application-framework/blob/master/img/framework.png)
 
 The easiest way to think about the design of the EAF: start a GUI application in the background, then attach the frame to the appropriate location in the Emacs window.
 
