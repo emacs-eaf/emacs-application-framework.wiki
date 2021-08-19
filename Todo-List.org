@@ -19,7 +19,6 @@ Feel free to start hacking!
 |                | Press SPACE to change preview status (such as play, pause or next page).                           |
 |                | Search or filter file                                                                              |
 |                | Copy current name or path                                                                              |
-| Git Client     | Libgit and Vue.js write git cline.                                                                 |
 | Music Player   | Support playlist sort                                                                              |
 |                | Convert all ID3 value to UTF8                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
