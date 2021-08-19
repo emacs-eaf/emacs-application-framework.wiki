@@ -18,7 +18,6 @@ Feel free to start hacking!
 |                | Wdired feature with popup emacs buffer to rename many files.                                       |
 |                | Press SPACE to change preview status (such as play, pause or next page).                           |
 |                | Search or filter file                                                                              |
-|                | Copy current name or path                                                                              |
 | Music Player   | Support playlist sort                                                                              |
 |                | Convert all ID3 value to UTF8                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
