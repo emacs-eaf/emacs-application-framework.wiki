@@ -13,7 +13,7 @@ Feel free to start hacking!
 |                | Example: https://jsfiddle.net/dede89/nxmLbwu2/                                                     |
 |                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html                   |
 | File Manager   | File operation: move, copy.                                                        |
-|                | File operation progressbar, action can cancel.                                                     |
+|                | File operation queue (delete, move, copy), use preview area, press key to switch.                                                     |
 |                | Wdired feature with popup emacs buffer to rename many files.                                       |
 |                | Press SPACE to change preview status (such as play, pause or next page).                           |
 |                | Search or filter file                                                                              |
