@@ -14,6 +14,7 @@ Feel free to start hacking!
 |                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html                   |
 | File Manager   | File operation queue (delete, move, copy), use preview area, press key to switch.                                                     |
 |                | Press SPACE to change preview status (such as play, pause or next page).                           |
+|                | Support hiddent file                                                                              |
 |                | Search or filter file                                                                              |
 |                | Find with file manager                                                                              |
 | Music Player   | Support playlist sort                                                                              |
