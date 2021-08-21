@@ -12,8 +12,6 @@ Feel free to start hacking!
 | Mindmap        | Use d3.js rewrite mindmap app                                                                      |
 |                | Example: https://jsfiddle.net/dede89/nxmLbwu2/                                                     |
 |                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html                   |
-| File Manager   | File operation queue (delete, move, copy), use preview area, press key to switch.                                                     |
-|                | Press SPACE to change preview status (such as play, pause or next page).                           |
 | Music Player   | Support playlist sort                                                                              |
 |                | Convert all ID3 value to UTF8                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
