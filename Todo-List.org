@@ -15,11 +15,12 @@ Feel free to start hacking!
 | Music Player   | Support playlist sort                                                                              |
 |                | Convert all ID3 value to UTF8                                                                      |
 | Image Viewer   | Save to disk after rotating pictures.                                                              |
-| Image Editor   |      http://fabricjs.com/                                          |
+| Image Editor   | http://fabricjs.com/                                                                               |
 | Image Explorer | Browse images like Picasa:                                                                         |
 |                | 1. Search all pictures in disk, and show image with timeline                                       |
 |                | 2. Edit picture and monitor filesystem realtime                                                    |
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing |
+| File Manager | Get all changed files in curent repo, and copy changed files to new repo, and open new repo. |
 | RSS Reader     | Use Python multithread parse RSS/Atom, use Vue.js render news content                              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                         |
 | Painter        | Create this new app with Knova Canvas library                                                      |
