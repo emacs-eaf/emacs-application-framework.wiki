@@ -20,7 +20,8 @@ Feel free to start hacking!
 |                | 1. Search all pictures in disk, and show image with timeline                                       |
 |                | 2. Edit picture and monitor filesystem realtime                                                    |
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing |
-| File Manager | Get all changed files in curent repo, and copy changed files to new repo, and open new repo. |
+| File Manager   | Get all changed files in curent repo, and copy changed files to new repo, and open new repo.       |
+|                | Support file search                                                                         |
 | RSS Reader     | Use Python multithread parse RSS/Atom, use Vue.js render news content                              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                         |
 | Painter        | Create this new app with Knova Canvas library                                                      |
