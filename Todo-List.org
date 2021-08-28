@@ -23,7 +23,6 @@ Feel free to start hacking!
 | RSS Reader     | Use Python multithread parse RSS/Atom, use Vue.js render news content                              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                         |
 | Painter        | Create this new app with Knova Canvas library                                                      |
-| Spreadsheet    | [[https://github.com/manateelazycat/emacs-application-framework/issues/653][Issue 653]]                                                                                          |
 | Slider         | Use reveal.js to implement a slider with markdown                                                  |
 | Network        | pywifi as backend, keyring store password, vue.js render network manager list                      |
 | Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                   |
