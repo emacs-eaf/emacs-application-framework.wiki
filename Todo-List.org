@@ -27,4 +27,5 @@ Feel free to start hacking!
 | Slider         | Use reveal.js to implement a slider with markdown                                                  |
 | Network        | pywifi as backend, keyring store password, vue.js render network manager list                      |
 | Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                   |
+|        | Use vuew.js rewrite. |
 | Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web            |
