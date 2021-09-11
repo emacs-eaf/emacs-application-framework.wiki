@@ -21,6 +21,7 @@ Feel free to start hacking!
 |                | 2. Edit picture and monitor filesystem realtime                                                                                     |
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                  |
 | RSS Reader     | Use Python multithread parse RSS/Atom, use Vue.js render news content                                                               |
+| PDF Viewer     | Support watermark export                                                                                                            |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                          |
 | Painter        | Create this new app with Knova Canvas library                                                                                       |
 | Slider         | Use reveal.js to implement a slider with markdown                                                                                   |
