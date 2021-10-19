@@ -9,8 +9,6 @@
   Integration with Elfeed
 * [[Chemacs][EAF + Chemacs]]
   Integration with [[https://github.com/plexus/chemacs][Chemacs]], the Emacs profile switcher.
-* [[Docker][EAF + Docker]]
-  Instructions to run Emacs Application Framework with Docker.
 * [[Helm][EAF + Helm]]
   Snippets to integrate with Helm.
 * [[LaTeX][EAF + LaTeX]]
