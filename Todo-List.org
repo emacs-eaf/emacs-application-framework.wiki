@@ -5,12 +5,13 @@ Feel free to start hacking!
 |----------------+-------------------------------------------------------------------------------------------------------------------------------------|
 | Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                     |
 |                | Make macOS support QWindow::setParent, not toppest window implementation now                                                        |
+|                | Add progress update interface, make Emacs show progress in modeline or minibuffer                                                   |
 | Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                         |
 |                | Use SQLCipher to encrypt password.db files                                                                                          |
 |                | Proxy support customize rule, not just global proxy                                                                                 |
 |                | Add line-begining and line-end in caret mode.                                                                                       |
 |                | Integrate pdf.js in browser to open pdf link directly.                                                                              |
-|                | Copy main content of web page with one keystroke.                               |
+|                | Copy main content of web page with one keystroke.                                                                                   |
 | Mindmap        | Use d3.js rewrite mindmap app                                                                                                       |
 |                | Example: https://jsfiddle.net/dede89/nxmLbwu2/                                                                                      |
 |                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html                                                    |
