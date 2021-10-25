@@ -4,7 +4,7 @@ Feel free to start hacking!
 | App            | Details                                                                                                                             |
 |----------------+-------------------------------------------------------------------------------------------------------------------------------------|
 | Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                     |
-|                | Move Emacs window on macOS, adjust EAF window location. 
+|                | Move Emacs window on macOS, adjust EAF window location.                                                                             |
 |                | Make macOS support QWindow::setParent, not toppest window implementation now                                                        |
 |                | Add progress update interface, make Emacs show progress in modeline or minibuffer                                                   |
 | Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                         |
@@ -24,6 +24,8 @@ Feel free to start hacking!
 |                | 1. Search all pictures in disk, and show image with timeline                                                                        |
 |                | 2. Edit picture and monitor filesystem realtime                                                                                     |
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                  |
+| File Manager   | Monitor file changed, highlight changed part.                                                                                       |
+|                | Selected previous file when delete current file.                                                                                    |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                          |
 | Painter        | Create this new app with Knova Canvas library                                                                                       |
