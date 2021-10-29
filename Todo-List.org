@@ -26,7 +26,6 @@ Feel free to start hacking!
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                  |
 | File Manager   | Monitor file changed, highlight changed part.                                                                                       |
 |                | Selected previous file when delete current file.                                                                                    |
-|                | Select file after new file or new directory.                                                                                    |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                          |
 | Painter        | Create this new app with Knova Canvas library                                                                                       |
