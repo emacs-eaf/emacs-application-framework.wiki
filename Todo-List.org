@@ -9,6 +9,7 @@ Feel free to start hacking!
 |                | Add progress update interface, make Emacs show progress in modeline or minibuffer                                                   |
 | Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                         |
 |                | Use SQLCipher to encrypt password.db files                                                                                          |
+|                | Proxy support customize rule, not just global proxy: QNetworkProxyFactory and QNetworkAccessManager
 |                | Proxy support customize rule, not just global proxy: https://github.com/yeyanchao/calibre/blob/e4d06dd27cd4d9139f5acaabda6e11804ab4734b/src/calibre/web/jsbrowser/browser.py                                                                                 |
 |                | Proxy support customize rule, not just global proxy: https://github.com/spyder-ide/conda-manager/blob/c5dd8963490defc0241eebc41a66f034a9821e1f/conda_manager/api/download_api.py                                                                                 |
 |                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py                                                                                |
