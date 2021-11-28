@@ -1,4 +1,4 @@
-There are certain variables will be shared across Emacs Lisp and Python. 
+There are certain variables will be shared across Emacs Lisp and Python.
 
 Check the full list of configurable variables with =C-h v eaf-var-list=
 
@@ -18,11 +18,11 @@ Check the full list of configurable variables with =C-h v eaf-var-list=
 
 * Dark Mode
   By default, a number of EAF apps will switch to dark mode if your current Emacs theme is dark.
-  You can override the default by setting it to =t=, =nil=, or =follow=, which is unchanged.
+  You can override the default by setting it to =force=, =follow=, or =nil=, which is unchanged.
   #+BEGIN_SRC emacs-lisp
-    (setq eaf-browser-dark-mode t)
-    (setq eaf-terminal-dark-mode nil)
     (setq eaf-mindmap-dark-mode "follow") ; default option
+    (setq eaf-browser-dark-mode "force")
+    (setq eaf-terminal-dark-mode nil)
     (setq eaf-pdf-dark-mode "ignore") ; see below
   #+END_SRC
   In EAF PDF Viewer, since you can interactively toggle inverted mode using =i= (default keybinding), it has an *additional* option to be more flexible:
