@@ -14,9 +14,7 @@ Feel free to start hacking!
 |                | Add line-begining and line-end in caret mode.                                                                                                                                         |
 |                | Integrate pdf.js in browser to open pdf link directly.                                                                                                                                |
 |                | Copy main content of web page with one keystroke.                                                                                                                                     |
-| Mindmap        | Use d3.js rewrite mindmap app                                                                                                                                                         |
-|                | Example: https://jsfiddle.net/dede89/nxmLbwu2/                                                                                                                                        |
-|                | Example: http://thomasrickard.uk/articles/d3---mindmaps-%28v4%29-13-08-2016.html                                                                                                      |
+| Mindmap        | Use https://github.com/hellowuxin/vue3-mindmap rewirte mindmap                                                                                                   |
 | Music Player   | Support playlist sort                                                                                                                                                                 |
 |                | Convert all ID3 value to UTF8                                                                                                                                                         |
 | Image Viewer   | Save to disk after rotating pictures.                                                                                                                                                 |
