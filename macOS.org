@@ -12,6 +12,14 @@ A big limitation is that when switching to another application, a StayOnTop wind
 + Showing Emacs Mac Port's Tab-bar(not Tab bar inside Emacs's frame) results in wrong window position. Showing tool bar and tab-bar together or just closing tab-bar would fix the problem.
 + Child-frame might be covered by EAF window.
 
+* Install EAF on Mac with ARM chip
+#+BEGIN_QUOTE
+The PyQtEngine did't provide the ARM binary. Here is a simple way that use Rosetta2 to install dependence of the x86 version.
+#+END_QUOTE
+
+1. Use =arch -x86_64 python3 ./install-eaf.py= to install the EAF dependence.
+2. Add =(setq eaf--mac-enable-rosetta t)= in your =init.el=, it will make the EAF Python process run under Rosetta2. 
+
 * Fix the Privacy
 EAF requires the accessibility to Camera and Bluetooth in some scenes, otherwise it will crash. Open the System Preferences application in macOS, in Security & Privacy panel, allow Emacs.app to use bluetooth. If you want to use the camera, open the Emacs.app package, and then add "Privacy - Camera Usage Description" key to Info.plist file.
 Google requires bluetooth access when logging, so make sure your Emacs have access to the bluetooth before logging into Google Account.
