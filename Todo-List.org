@@ -9,7 +9,6 @@ Feel free to start hacking!
 |                | Add progress update interface, make Emacs show progress in modeline or minibuffer                                                                                                     |
 | Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                                                                           |
 |                | Use SQLCipher to encrypt password.db files                                                                                                                                            |
-|                | Proxy support customize rule, toss clash, use clash rule for traffic forwarding                                                                                                       |
 |                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py                                                        |
 |                | Add line-begining and line-end in caret mode.                                                                                                                                         |
 |                | Integrate pdf.js in browser to open pdf link directly.                                                                                                                                |
