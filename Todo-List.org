@@ -6,6 +6,7 @@ Feel free to start hacking!
 | Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                                                                       |
 |                | Move Emacs window on macOS, adjust EAF window location.                                                                                                                               |
 |                | Make macOS support QWindow::setParent, not toppest window implementation now, hint: https://github.com/emacs-mirror/emacs/commit/d089c4fbfc8be432dc3015a99b4044dab0a0de97 with NSView |
+|                | pgtk branch use Toppest window instead QWindow::setParent, just like macOS does.
 |                | Add progress update interface, make Emacs show progress in modeline or minibuffer                                                                                                     |
 | Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                                                                           |
 |                | Use SQLCipher to encrypt password.db files                                                                                                                                            |
