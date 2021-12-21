@@ -39,10 +39,11 @@ now you should be able to see the desktop entry in dash/rofi. If you feel like l
 
 ***
 
-You can set an explicit python path as a simple way to run EAF without conflicts with existing conda/virtual environments.
+You can set an explicit python path as a simple way to run EAF without conflicts with existing conda/virtual environments.\
+EAF will interact with a specified python once you set `eaf-python-command` in your Emacs configuration.\
 
-EAF will interact with OS's python once you add the following code in your Emacs configuration:
+For example
 
 ```
-(setq eaf-python-command "/usr/bin/python3")
+(setq eaf-python-command "/usr/bin/python3")  ; this path needs to be changed based on your OS
 ```
