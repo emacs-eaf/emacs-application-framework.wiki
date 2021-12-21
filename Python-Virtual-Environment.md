@@ -34,3 +34,15 @@ StartupWMClass=Emacs
 ```
 And save it in `~/.local/share/applications/EmacsCustom.desktop`
 now you should be able to see the desktop entry in dash/rofi. If you feel like launching from commandline, even ./launcher.sh will work.
+
+### Setting an Explicit Python Path.
+
+***
+
+You can set an explicit python path as a simple way to run EAF without conflicts with existing conda/virtual environments.
+
+EAF will interact with OS's python once you add the following code in your Emacs configuration:
+
+```
+(setq eaf-python-command "/usr/bin/python3")
+```
