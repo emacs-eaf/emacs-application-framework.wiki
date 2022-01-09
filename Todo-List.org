@@ -9,7 +9,6 @@ Feel free to start hacking!
 |                | Use SQLCipher to encrypt password.db files                                                                                                                                            |
 |                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py                                                        |
 |                | Add line-begining and line-end in caret mode.                                                                                                                                         |
-|                | Integrate pdf.js in browser to open pdf link directly.                                                                                                                                |
 |                | Copy main content of web page with one keystroke.                                                                                                                                     |
 | Mindmap        | Use https://github.com/hellowuxin/vue3-mindmap rewirte mindmap                                                                                                   |
 | Music Player   | Support playlist sort                                                                                                                                                                 |
