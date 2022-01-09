@@ -31,7 +31,7 @@ Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/w
 ** Advanced
 - [[Helm]]: snippets to integrate with Helm
 - [[LaTeX]]: preview LaTeX by EAF pdf viewer
-- [[all-the-icons][Show Icon on mode-line]]: show EAF icon on mode-line, powered by all-the-icons
+- [[all-the-icons][Modeline Icon]]: show EAF icon on mode-line, powered by all-the-icons
 
 ** Hacking
 - [[Hacking]]: EAF framework, principle and plugin tricks
