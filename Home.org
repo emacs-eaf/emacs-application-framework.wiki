@@ -1,19 +1,40 @@
-#+TITLE: Home of Emacs Application Framework Wiki
-* [[Customization]]
-  There are certain variables will be shared across Emacs Lisp and Python. View and see customization options here.
-* [[Evil][EAF + Evil]]
-  Integration with Evil mode
-* [[Org][EAF + Org]]
-  Integration with Org mode
-* [[Chemacs][EAF + Chemacs]]
-  Integration with [[https://github.com/plexus/chemacs][Chemacs]], the Emacs profile switcher.
-* [[Helm][EAF + Helm]]
-  Snippets to integrate with Helm.
-* [[LaTeX][EAF + LaTeX]]
-  Snippets to integrate with LaTeX.
-* [[Hacking]]
-  The Architecture Overview of EAF.
-* [[Python Virtual Environment]]
-  Simple Hacks like using VirtualEnv with python (and more)
-* [[Todo List]]
-  Some things you can start hacking now ;)
+Welcome to Wiki of Emacs Application Framework
+
+EAF wiki is public, and completely driven by the EAF community.
+
+Feel free to create Wiki page, thank you for your contribution!
+
+* Customization
+- [[Customization]]: there are certain variables will be shared across Emacs Lisp and Python. View and see customization options here.
+- [[Customize Rule Proxy]]: use Clash to implement custom rules proxy.
+- [[自定义规则代理]]: 使用Clash来实现基于自定义规则的上网代理。
+
+* Org
+- [[Org]]: integration with Org mode
+- [[Org_CN][Org模式]]: 集成Org模式
+
+* Evil
+- [[Evil]]: integration with Evil mode
+- [[Evil_CN][Evil模式]]: 集成Evil模式
+
+* OS
+- [[macOS]]: macOS branch status and known issues
+- [[NixOS]]: how to make EAF works with Nix 
+- [[Gentoo]]: how to make EAF works with Gentoo
+
+* Operating environment
+- [[Python-Virtual-Environment]]: make EAF works with pyenv
+- [[Chemacs]]: make EAF works with chemacs
+- [[Docker_CN][Docker使用EAF]]: 在Docker中运行EAF
+
+* Advanced usage
+- [[Helm]]: snippets to integrate with Helm.
+- [[LaTeX]]: preview LaTeX by EAF pdf viewer.
+- [[all-the-icons][AllTheIcons]]: show EAF icon on mode-line, powered by all-the-icons.
+
+* Hacking
+- [[Hacking]]: EAF framework, principle and plugin tricks
+- [[开源软件供应链点亮计划-暑期2021][EAF架构设计]]: EAF架构设计、原理和插件编写技巧
+- [[Multithreading]]: multi-threaded programming model of EAF
+- [[多线程编程]]: EAF多线程编程模型
+- [[Todo List]]: some things you can start hacking now ;)
