@@ -49,3 +49,25 @@ If you use Socks5 as a local proxy, one can set proxy type with:
 
 Customize rule proxy please check [Wiki](https://github.com/emacs-eaf/emacs-application-framework/wiki/Customize-Rule-Proxy)
 
+## Keybindings
+
+### Global Keybindings
+
+  | Key   | Event                       |
+  | :--   | :--                         |
+  | `C-h m` | eaf-describe-bindings       |
+  | `C-c b` | eaf-open-bookmark           |
+  | `C-c e` | eaf-open-external           |
+  | `C-c i` | eaf-import-chrome-bookmarks |
+  | `M-/`   | eaf-get-path-or-url         |
+  | `M-'`   | eaf-toggle-fullscreen       |
+  | `M-[`   | eaf-share-path-or-url       |
+
+### Bottom Pop Edit Buffer Keybindings
+
+  | Key     | Event                              |
+  | :--     | :--                                |
+  | `C-c C-c` | eaf-edit-buffer-confirm            |
+  | `C-c C-k` | eaf-edit-buffer-cancel             |
+  | `C-c C-t` | eaf-edit-buffer-switch-to-org-mode |
+
