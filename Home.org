@@ -6,7 +6,7 @@ EAF wiki is public, and completely driven by the EAF community.
 Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/wiki/_new][new page]], thank you for your contribution!
 
 ** Customization
-- [[Customization]]: there are certain variables will be shared across Emacs Lisp and Python. View and see customization options here.
+- [[Customization]]: view and see customization options here.
 - [[Customize Rule Proxy]]: use Clash to implement custom rules proxy.
 - [[自定义规则代理][自定义代理]]: 使用Clash来实现基于自定义规则的上网代理。
 
