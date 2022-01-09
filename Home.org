@@ -29,6 +29,7 @@ Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/w
 - [[Docker_CN][Docker中使用EAF]]: 在Docker中运行EAF
 
 ** Advanced
+- [[https://github.com/manateelazycat/snails][Snails]]: Snails support EAF browser search or PDF table jump 
 - [[Helm]]: snippets to integrate with Helm
 - [[LaTeX]]: preview LaTeX by EAF pdf viewer
 - [[all-the-icons][Modeline Icon]]: show EAF icon on mode-line, powered by all-the-icons
