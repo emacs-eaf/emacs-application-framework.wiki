@@ -3,7 +3,7 @@ Welcome to Wiki of Emacs Application Framework.
 
 EAF wiki is public, and completely driven by the EAF community.
 
-Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/wiki/_new][New Page]], thank you for your contribution!
+Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/wiki/_new][new page]], thank you for your contribution!
 
 ** Customization
 - [[Customization]]: there are certain variables will be shared across Emacs Lisp and Python. View and see customization options here.
