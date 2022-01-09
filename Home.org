@@ -28,6 +28,10 @@ Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/w
 - [[Chemacs]]: make EAF works with chemacs
 - [[Docker_CN][Docker中使用EAF]]: 在Docker中运行EAF
 
+** Tab
+- [[https://github.com/manateelazycat/sort-tab][Sort Tab]]: Tab browsing with EAF browser 
+- [[https://github.com/manateelazycat/awesome-tab][Awesome Tab]]: Tab browsing with EAF browser
+
 ** Advanced
 - [[https://github.com/manateelazycat/snails][Snails]]: Snails support EAF browser search or PDF table jump 
 - [[Helm]]: snippets to integrate with Helm
