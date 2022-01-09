@@ -5,6 +5,10 @@ EAF wiki is public, and completely driven by the EAF community.
 
 Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/wiki/_new][new page]], thank you for your contribution!
 
+** FAQ
+- [[FAQ]]: frequently asked questions 
+- [[常见问题]]: 关于EAF的常见问题
+
 ** Customization
 - [[Customization]]: view and see customization options here
 - [[Customize Rule Proxy]]: use Clash to implement custom rules proxy
