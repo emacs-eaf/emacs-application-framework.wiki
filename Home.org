@@ -1,4 +1,4 @@
-Welcome to Wiki of Emacs Application Framework
+* Welcome to Wiki of Emacs Application Framework
 
 EAF wiki is public, and completely driven by the EAF community.
 
