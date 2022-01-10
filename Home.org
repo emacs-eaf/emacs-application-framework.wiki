@@ -1,12 +1,12 @@
 * Welcome
 Welcome to Wiki of Emacs Application Framework.
 
-EAF wiki is public, and completely driven by the EAF community.
+This wiki is a collection of useful information and helpful tips built by the EAF community.
 
-Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/wiki/_new][new page]], thank you for your contribution!
+Feel free to edit and create [[https://github.com/emacs-eaf/emacs-application-framework/wiki/_new][new page]] whenever necessary, be sure to follow the [[https://github.com/emacs-eaf/emacs-application-framework/blob/master/CODE_OF_CONDUCT.md][code of conduct]]. Thank you for your contribution!
 
 ** FAQ
-- [[FAQ]]: frequently asked questions 
+- [[FAQ]]: frequently asked questions
 - [[常见问题]]: 关于EAF的常见问题
 
 ** Customization
@@ -24,7 +24,7 @@ Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/w
 
 ** OS
 - [[macOS]]: macOS branch status and known issues
-- [[NixOS]]: how to make EAF works with Nix 
+- [[NixOS]]: how to make EAF works with Nix
 - [[Gentoo]]: how to make EAF works with Gentoo
 
 ** Environment
@@ -33,11 +33,11 @@ Feel free to create [[https://github.com/emacs-eaf/emacs-application-framework/w
 - [[Docker_CN][Docker中使用EAF]]: 在Docker中运行EAF
 
 ** Tab
-- [[https://github.com/manateelazycat/sort-tab][Sort Tab]]: Tab browsing with EAF browser 
+- [[https://github.com/manateelazycat/sort-tab][Sort Tab]]: Tab browsing with EAF browser
 - [[https://github.com/manateelazycat/awesome-tab][Awesome Tab]]: Tab browsing with EAF browser
 
 ** Advanced
-- [[https://github.com/manateelazycat/snails][Snails]]: Snails support EAF browser search or PDF table jump 
+- [[https://github.com/manateelazycat/snails][Snails]]: Snails support EAF browser search or PDF table jump
 - [[Helm]]: snippets to integrate with Helm
 - [[LaTeX]]: preview LaTeX by EAF pdf viewer
 - [[all-the-icons][Modeline Icon]]: show EAF icon on mode-line, powered by all-the-icons
