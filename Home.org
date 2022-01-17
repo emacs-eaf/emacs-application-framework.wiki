@@ -36,6 +36,10 @@ Feel free to edit and create [[https://github.com/emacs-eaf/emacs-application-fr
 - [[https://github.com/manateelazycat/sort-tab][Sort Tab]]: Tab browsing with EAF browser
 - [[https://github.com/manateelazycat/awesome-tab][Awesome Tab]]: Tab browsing with EAF browser
 
+** Dependency List
+- [[Dependency List]]: Which library need by EAF
+- [[依赖列表]]: EAF需要哪些依赖库
+
 ** Advanced
 - [[https://github.com/manateelazycat/snails][Snails]]: Snails support EAF browser search or PDF table jump
 - [[Helm]]: snippets to integrate with Helm
