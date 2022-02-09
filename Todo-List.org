@@ -1,28 +1,29 @@
 
 Feel free to start hacking!
 
-| App            | Details                                                                                                                                                                               |
-|----------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                                                                       |
-|                | Move Emacs window on macOS, adjust EAF window location.                                                                                                                           |
-| Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                                                                           |
-|                | Use SQLCipher to encrypt password.db files                                                                                                                                            |
-|                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py                                                        |
-|                | Add line-begining and line-end in caret mode.                                                                                                                                         |
-| Mindmap        | Use https://github.com/hellowuxin/vue3-mindmap rewirte mindmap                                                                                                   |
-| Music Player   | Support playlist sort                                                                                                                                                                 |
-|                | Convert all ID3 value to UTF8                                                                                                                                                                                                                                                                                                        |
-| Image Editor   | http://fabricjs.com/                                                                                                                                                                  |
-| Image Explorer | Browse images like Picasa:                                                                                                                                                            |
-|                | 1. Search all pictures in disk, and show image with timeline                                                                                                                          |
-|                | 2. Edit picture and monitor filesystem realtime                                                                                                                                       |
-|                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                                                                    |
-| File Manager   | Compress/Uncompress file.                                                                                                                                                             |
-| PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                                                                                |
-| Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                                                                            |
-| Painter        | Create this new app with Knova Canvas library                                                                                                                                         |
-| Slider         | Use reveal.js to implement a slider with markdown                                                                                                                                     |
-| Network        | pywifi as backend, keyring store password, vue.js render network manager list, need design sudo daemon, pywifi need root permission                                                   |
-| Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                                                                                                          |
-|                | Use vuew.js rewrite.                                                                                                                                                                  |
-| Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web                                                                                               |
+| App            | Details                                                                                                                             |
+|----------------+-------------------------------------------------------------------------------------------------------------------------------------|
+| Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                     |
+|                | Move Emacs window on macOS, adjust EAF window location.                                                                             |
+| Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                         |
+|                | Use SQLCipher to encrypt password.db files                                                                                          |
+|                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py      |
+|                | Add line-begining and line-end in caret mode.                                                                                       |
+| Mindmap        | Use https://github.com/hellowuxin/vue3-mindmap rewirte mindmap                                                                      |
+| Music Player   | Support playlist sort                                                                                                               |
+|                | Convert all ID3 value to UTF8                                                                                                       |
+| Image Editor   | http://fabricjs.com/                                                                                                                |
+| Image Explorer | Browse images like Picasa:                                                                                                          |
+|                | 1. Search all pictures in disk, and show image with timeline                                                                        |
+|                | 2. Edit picture and monitor filesystem realtime                                                                                     |
+|                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                  |
+| File Manager   | Compress/Uncompress file.                                                                                                           |
+|                | Sort file: sort as created time, modified time, size.                                                                               |
+| PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                              |
+| Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                          |
+| Painter        | Create this new app with Knova Canvas library                                                                                       |
+| Slider         | Use reveal.js to implement a slider with markdown                                                                                   |
+| Network        | pywifi as backend, keyring store password, vue.js render network manager list, need design sudo daemon, pywifi need root permission |
+| Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                                                        |
+|                | Use vuew.js rewrite.                                                                                                                |
+| Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web                                             |
