@@ -19,6 +19,7 @@ Feel free to start hacking!
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                  |
 | File Manager   | Compress/Uncompress file.                                                                                                           |
 |                | Sort file: sort as created time, modified time, size.                                                                               |
+|                | Run command for mark files.                                                     |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                          |
 | Painter        | Create this new app with Knova Canvas library                                                                                       |
