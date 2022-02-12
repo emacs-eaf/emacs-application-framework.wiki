@@ -17,7 +17,7 @@ Feel free to edit and create [[https://github.com/emacs-eaf/emacs-application-fr
 ** Org
 - [[Org]]: integration with Org mode
 - [[Org_CN][Org模式]]: 集成Org模式
-- [[Org Interactive][eaf-interleave]]: presents your pdf side by side to an org-mode buffer with your notes
+- [[eaf-interleave][Org Interactive]]: presents your pdf side by side to an org-mode buffer with your notes
 
 ** Evil
 - [[Evil]]: integration with Evil mode
