@@ -18,6 +18,7 @@ Feel free to start hacking!
 |                | 2. Edit picture and monitor filesystem realtime                                                                                     |
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                  |
 | File Manager   | Compress/Uncompress file.                                                                                                           |
+|                | Display different information at right of file when sort file. |
 |                | Run command for mark files.                                                     |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                          |
