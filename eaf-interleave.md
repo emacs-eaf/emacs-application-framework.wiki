@@ -2,12 +2,12 @@
 ```
 (require 'eaf-interleave)
 (add-hook 'eaf-pdf-viewer-hook 'eaf-interleave-app-mode)
-  (add-hook 'eaf-browser-hook 'eaf-interleave-app-mode)
-  (add-hook 'org-mode-hook 'eaf-interleave-mode)
-  (setq eaf-interleave-org-notes-dir-list '("~/org/interleave/"))
-  (setq eaf-interleave-split-direction 'vertical)
-  (setq eaf-interleave-disable-narrowing t)
-  (setq eaf-interleave-split-lines 20)
+(add-hook 'eaf-browser-hook 'eaf-interleave-app-mode)
+(add-hook 'org-mode-hook 'eaf-interleave-mode)
+(setq eaf-interleave-org-notes-dir-list '("~/org/interleave/"))
+(setq eaf-interleave-split-direction 'vertical)
+(setq eaf-interleave-disable-narrowing t)
+(setq eaf-interleave-split-lines 20)
 ```
 
 or with `use-package`
