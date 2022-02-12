@@ -36,3 +36,10 @@ or with `use-package`
 ```
 
 # Practical notes
+Simply add a property drawer such as
+```
+:PROPERTIES:
+:INTERLEAVE_URL: /path/to/my.pdf
+:END:
+```
+then call `eaf-interleave-sync-current-note` to produce a buffer to the left of the notes buffer with eaf-pdf-viewer open to the PDF located at `/path/to/my.pdf`.
