@@ -42,4 +42,4 @@ Simply add a property drawer such as
 :INTERLEAVE_URL: /path/to/my.pdf
 :END:
 ```
-then call `eaf-interleave-sync-current-note` to produce a buffer to the left of the notes buffer with eaf-pdf-viewer open to the PDF located at `/path/to/my.pdf`.
+then call `eaf-interleave-mode`, followed by `eaf-interleave-sync-current-note` to produce a buffer to the left of the notes buffer with eaf-pdf-viewer open to the PDF located at `/path/to/my.pdf`. After that functions such as `eaf-interleave-add-note` can be called to add notes.
