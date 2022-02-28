@@ -49,7 +49,7 @@ Feel free to edit and create [[https://github.com/emacs-eaf/emacs-application-fr
 
 ** Hacking
 - [[Hacking]]: EAF framework, principle and plugin tricks
-- [[开源软件供应链点亮计划-暑期2021][EAF架构设计]]: EAF架构设计、原理和插件编写技巧
+- [[EAF架构设计][EAF架构设计]]: EAF架构设计、原理和插件编写技巧
 - [[Multithreading]]: multi-threaded programming model of EAF
 - [[多线程编程]]: EAF多线程编程模型
 - [[Todo List]]: some things you can start hacking now ;)
