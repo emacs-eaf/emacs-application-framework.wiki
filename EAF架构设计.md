@@ -1,16 +1,3 @@
-# 欢迎加入EAF
-[开源软件供应链点亮计划-暑期2021](https://summer.iscas.ac.cn/#/?lang=chi)的同学们，欢迎加入Emacs China开源社区并参与EAF项目！
-
-欢迎前往Emacs China社区的[EAF专页](https://emacs-china.org/t/emacs-linux-windows-mac/6199)参与讨论。
-
-EAF项目在去年的[暑期2020](https://isrc.iscas.ac.cn/summer2020/#/organisations/emacs)活动中非常成功，对于今年的暑期2021活动，我们很期待能有更多的小伙伴来参加，来亲身体验Emacs的强大之处并深入参与到EAF项目的建设之中！
-
-EAF在本次暑期2021活动中属于中难度的开源社区项目，你需要快速学会Elisp、Python、Qt甚至是JavaScript才能挑战EAF中的任务。
-
-EAF属于自由软件，以GPL3许可证发布，当你贡献EAF代码时也就必须赞同自由软件精神和受GPL3许可证约束。
-
-为了帮助同学们快速入门EAF开发，我们已经为大家准备了详细的技术文档和导师指导。
-
 # 什么是EAF?
 EAF是Emacs Application Framework的缩写，EAF是新一代的Emacs应用框架，通过EAF框架，你可以使用Qt来任意扩展Emacs的多媒体能力。
 
@@ -462,50 +449,3 @@ EAF是一个多语言的高难度项目，你需要同时具备Elisp、Python、
 * PyQt5材料：http://zetcode.com/gui/pyqt5/ 这是我找到最简单的Qt入门教程
 * JavaScript材料: Google和Github是你学习JavaScript最好的导师
 * EAF: 建议先用熟练EAF后，直接阅读源代码来学习，最好的方法就是看app目录下的现有应用源码依葫芦画瓢 ;)
-
-## 任务描述
-
-为EAF乃至Emacs贡献的有趣之处便是，Emacs作为程序员的工具与工作环境，任何改进都可以被改进者直观的感受到享用到，从而激发自身的满足感与成就感并产生良性循环。EAF作为一个涵盖多个应用的框架，更是有许多大大小小可以改进的地方。开源社区不像学校老师布置作业学生完成作业那般死板，没有所谓的标准答案，只有适不适合，有着很高的自由度。
-
-### 项目1：重构并细分EAF的自定义配置设计
-- 项目难度：低
-- 项目描述：Emacs，距今已经有45年的发展历史的“编辑器”，在这45年内，全世界最顶级的黑客在贡献自己的智慧和想象力，一起构建了Emacs这个伟大的开发者工具生态。Emacs最大的优势之一就是它的自由度，你可以通过Elisp将Emacs配置成任何你想要的样子。EAF是新一代的Emacs应用框架，已经为Emacs提供了完善的现代Web浏览器，PDF阅读器，视频播放器等功能。但是，EAF如今采用的是全局配置模式，所有配置全部存储在eaf-var-list，这显然是不够自由的。因此，本项目期望能够重新思考EAF配置的设计，考虑到Emacs用户的使用习惯，对eaf-var-list和eaf-*-keybinding的设计进行重构，提升用户的配置自由度，提供用户基于URL的自定义配置和快捷键的选择。
-- 项目产出要求：
-  - 重构eaf-var-list的设计，实现基于不同URL的自定义配置
-  - 重构eaf-*-keybinding的设计，实现基于不同URL的自定义快捷键
-- 项目技术要求：
-  - 熟练使用Linux和GNU Emacs
-  - 熟悉ELisp或类似Lisp方言
-  - 熟练使用Python，PyQt5
-  - 合格的书面英语沟通能力
-
-### 项目2: 基于NodeJS生态实现图片编辑和处理功能
-- 项目难度：中
-- 项目描述：Emacs，距今已经有45年的发展历史的“编辑器”，在这45年内，全世界最顶级的黑客在贡献自己的智慧和想象力，一起构建了Emacs这个伟大的开发者工具生态。Emacs的劣势也是因为它太古老了，导致在多线程和图形扩展能力已经无法跟上时代的步伐。EAF是在保留Emacs古老的黑客文化和庞大的开发者插件生态前提下扩展Emacs的多线程和图形渲染能力，实现Live In Emacs的理想。因此，本项目的目标是基于jimp/image-js这类NodeJS库拓展Emacs自身的图片处理能力，通过EAF将JavaScript与Emacs连接起来，需要同时了解Emacs，PyQt5和Web图形开发的黑客来报名参加。
-- 项目产出要求：
-  - 基于jimp/image-js或类似npm库，通过EAF实现图片编辑和处理
-  - 在符合Emacs键盘操作习惯的前提下，用键盘控制图片处理指令
-  - 优先确保在Linux和Gnome/KDE能成功运行，时间允许下可以调试Windows/macOS平台
-- 项目技术要求：
-  - 熟练使用Linux和GNU Emacs
-  - 熟悉ELisp或类似Lisp方言
-  - 熟练使用Python，PyQt5，JavaScript，NodeJS
-  - 合格的书面英语沟通能力
-
-### 项目3: 基于Vue.js实现RSS新闻阅读器
-- 项目难度：中
-- 项目描述：Emacs，距今已经有45年的发展历史的“编辑器”，在这45年内，全世界最顶级的黑客在贡献自己的智慧和想象力，一起构建了Emacs这个伟大的开发者工具生态。Emacs的劣势也是因为它太古老了，导致在多线程和图形扩展能力已经无法跟上时代的步伐。EAF是在保留Emacs古老的黑客文化和庞大的开发者插件生态前提下扩展Emacs的多线程和图形渲染能力，实现Live In Emacs的理想。因此，本项目的目标是基于Vue.js和RSS Parser来实现一个UI表现力更为丰富的新闻阅读器，通过EAF将Elisp和JavaScript连接起来，需要同时了解Emacs，Python和Vue.js图形开发的黑客来报名参加。
-- 项目产出要求：
-  - 基于Vue.js和RSS Parser来实现RSS新闻阅读器
-  - 在符合Emacs键盘操作习惯的前提下，用键盘查看新闻
-  - 新闻阅读的基本功能，包括新闻订阅、新闻删除、已读状态记录和新闻查阅
-  - 优先确保在Linux和Gnome/KDE能成功运行，时间允许下可以调试Windows/macOS平台
-- 项目技术要求：
-  - 熟练使用Linux和GNU Emacs
-  - 熟悉ELisp或类似Lisp方言
-  - 熟练使用Python，PyQt5，JavaScript，Vue.js
-  - 合格的书面英语沟通能力
-
-关于EAF开发任务的详细需求和更多核心技术细节，可以随时请教EAF导师[曾明德/Matthew](https://github.com/MatthewZMD), 也可以把问题发送到[Issue页面](https://github.com/manateelazycat/emacs-application-framework/issues)或[Emacs China EAF专页](https://emacs-china.org/t/emacs-linux-windows-mac/6199),EAF社区会尽快回复你。
-
-祝各位同学暑假快乐，Happy Hacking! ;)
