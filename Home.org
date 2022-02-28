@@ -48,7 +48,7 @@ Feel free to edit and create [[https://github.com/emacs-eaf/emacs-application-fr
 - [[all-the-icons][Modeline Icon]]: show EAF icon on mode-line, powered by all-the-icons
 
 ** Hacking
-- [[Hacking]]: EAF framework, principle and plugin tricks
+- [[EAF Framework]]: EAF framework, principle and plugin tricks
 - [[EAF架构设计][EAF架构设计]]: EAF架构设计、原理和插件编写技巧
 - [[Multithreading]]: multi-threaded programming model of EAF
 - [[多线程编程]]: EAF多线程编程模型
