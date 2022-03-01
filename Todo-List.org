@@ -5,7 +5,7 @@ Feel free to start hacking!
 |----------------+-------------------------------------------------------------------------------------------------------------------------------------|
 | Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                     |
 |                | Move Emacs window on macOS, adjust EAF window location.                                                                             |
-|                | Monitor ```*eaf*``` buffer, print message to minibuffer to notify user  |
+|                | Monitor ```*eaf*``` buffer, print message to minibuffer to notify user                                                              |
 | Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                         |
 |                | Use SQLCipher to encrypt password.db files                                                                                          |
 |                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py      |
@@ -18,6 +18,9 @@ Feel free to start hacking!
 |                | 1. Search all pictures in disk, and show image with timeline                                                                        |
 |                | 2. Edit picture and monitor filesystem realtime                                                                                     |
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                  |
+| File Manager   | Preview zip file by zipinfo                                                                                                         |
+|                | Preview video file by ffmpegthumbnailer                                                                                             |
+|                | Preview epub file by epub-thumbnailer                                                                                               |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                          |
 | Painter        | Create this new app with Knova Canvas library                                                                                       |
