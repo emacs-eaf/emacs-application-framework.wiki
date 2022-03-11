@@ -18,6 +18,7 @@ Feel free to start hacking!
 |                 | 2. Edit picture and monitor filesystem realtime                                                                                     |
 |                 | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                                  |
 | File Manager    | Preview zip file by zipinfo                                                                                                         |
+|                 | Change current path                                                                                                          |
 | PDF Viewer      | Support watermark export, save picture then draw watermask on picture.                                                              |
 | Mail client     | Use Python multithread parse mail protocol, use Vue.js render mail content                                                          |
 | Painter         | Create this new app with Knova Canvas library                                                                                       |
