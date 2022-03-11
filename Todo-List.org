@@ -11,8 +11,7 @@ Feel free to start hacking!
 |                 | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py      |
 |                 | Add line-begining and line-end in caret mode.                                                                                       |
 | Mindmap         | Use https://github.com/hellowuxin/vue3-mindmap rewirte mindmap                                                                      |
-| Music Player    | Support playlist sort                                                                                                               |
-|                 | Convert all ID3 value to UTF8                                                                                                       |
+| Music Player    | Convert all ID3 value to UTF8                                                                                                       |
 | Image Editor    | http://fabricjs.com/                                                                                                                |
 | Image Explorer  | Browse images like Picasa:                                                                                                          |
 |                 | 1. Search all pictures in disk, and show image with timeline                                                                        |
