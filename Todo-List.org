@@ -26,6 +26,5 @@ Feel free to start hacking!
 | Terminal        | Use python instead nodejs to implement backend, improve terminal open speed.                                                        |
 |                 | Use vuew.js rewrite.                                                                                                                |
 | Qt              | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web                                             |
-| Visual Analysis | Develop a graphical plugin for analyzing the startup bottleneck of Emacs                                                            |
-| Code statistics | Develop a graphical plugin intuitive display current project code statistics                                                        |
+
 
