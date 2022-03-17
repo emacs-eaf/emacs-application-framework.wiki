@@ -13,12 +13,9 @@ Feel free to start hacking!
 | Mindmap        | Use https://github.com/hellowuxin/vue3-mindmap rewirte mindmap                                                                 |
 | Music Player   | Convert all ID3 value to UTF8                                                                                                  |
 | Image Editor   | http://fabricjs.com/                                                                                                           |
-| Image Explorer | Browse images like Picasa:                                                                                                     |
-|                | 1. Search all pictures in disk, and show image with timeline                                                                   |
-|                | 2. Edit picture and monitor filesystem realtime                                                                                |
-|                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                             |
+| Image Explorer | Give some directory and show image waterfull by timeline, don't convert image if it's thumbnail has exist.                     |
 | File Manager   | Preview zip file by zipinfo                                                                                                    |
-|                | Preview cr2 image                                                                                        |
+|                | Preview cr2 image                                                                                                              |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                         |
 | Music Player   | Support lyrics                                                                                                                 |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                     |
