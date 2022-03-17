@@ -19,13 +19,14 @@ Feel free to start hacking!
 |                | 3. Realtime generate thumbnail small picture, priority to generate picture that users are browsing                             |
 | File Manager   | Preview zip file by zipinfo                                                                                                    |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                         |
+| Music Player   | Support lyrics                                                                                                                 |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                     |
 | Painter        | Create this new app with Knova Canvas library                                                                                  |
 | Slider         | Use reveal.js to implement a slider with markdown                                                                              |
 | Network        | Use Qt DBus access org.freedesktop.NetworkManager to fetch Network list.                                                       |
 | Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                                                   |
 |                | Use vuew.js rewrite.                                                                                                           |
-| OpenStreetMap  | Develop map app like https://github.com/minad/osm                                                                                                    |
+| OpenStreetMap  | Develop map app like https://github.com/minad/osm                                                                              |
 | Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web                                        |
 
 
