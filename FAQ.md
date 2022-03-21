@@ -8,7 +8,7 @@ EAF implements three major functionalities:
 2. Listen to EAF buffer's keyboard event flow and control the keyboard input of the PyQt program via Python EPC.
 3. Create a window composite to make a PyQt program window adapt Emacs' Window/Buffer design.
 
-Learn more from the [Wiki](https://github.com/emacs-eaf/emacs-application-framework/wiki/Hacking)!
+Learn more from the [Architecture](https://github.com/emacs-eaf/emacs-application-framework/wiki/EAF-Framework) page.
 
 ### EAF vs EXWM?
 1. EAF and EXWM share a common goal: enhance collaboration between the standard GNU Emacs with other GUI tools.
@@ -70,4 +70,3 @@ Customize rule proxy please check [Wiki](https://github.com/emacs-eaf/emacs-appl
   | `C-c C-c` | eaf-edit-buffer-confirm            |
   | `C-c C-k` | eaf-edit-buffer-cancel             |
   | `C-c C-t` | eaf-edit-buffer-switch-to-org-mode |
-
