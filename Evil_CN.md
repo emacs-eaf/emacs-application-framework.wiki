@@ -38,7 +38,7 @@
             ("pdf-viewer" (kbd eaf-evil-leader-key))
             ("image-viewer" (kbd eaf-evil-leader-key))
             (_  (kbd "SPC")))
-        (kbd "SPC"))))
+        (kbd "SPC")))
 ```
 
 `eaf-evil` 会动态查询 eaf 应用的按键绑定, 使得 `evil-mode` 在 `normal` 模式下也能够很好的支持 eaf 应用。
