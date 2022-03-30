@@ -7,8 +7,7 @@ Feel free to start hacking!
 |                | Move Emacs window on macOS, adjust EAF window location.                                                                        |
 |                | Monitor ```*eaf*``` buffer, print message to minibuffer to notify user                                                         |
 |                | Embed QML into QGraphicsSence to make developer can use QML to extend EAF.                                                     |
-| Browser        | Add new interface that just clean current website's cookie, not all cookie.                                                    |
-|                | Use SQLCipher to encrypt password.db files                                                                                     |
+| Browser        | Use SQLCipher to encrypt password.db files                                                                                     |
 |                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py |
 |                | Add line-begining and line-end in caret mode.                                                                                  |
 | Mindmap        | Use https://github.com/hellowuxin/vue3-mindmap rewirte mindmap                                                                 |
