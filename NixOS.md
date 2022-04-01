@@ -14,7 +14,7 @@ environment.systemPackages = with pkgs; [
 You can also use nix-env to install，for example `nix-env -iA nixos.fd`
 > 
 
-## for python dependencies.json
+## for python dependencies
 
 ```nix
 let 
@@ -48,7 +48,7 @@ in
 ```
 pyqtwebengine in 20.09 channel seems broken，upgrading the system or [add unstable channel](https://stackoverflow.com/questions/48831392/how-to-add-nixos-unstable-channel-declaratively-in-configuration-nix) can solve the problem if you use NixOS 20.09
 
-For error： `qt.qpa.plugin: Could not find the Qt platform plugin "xcb" in ""`，don't need install `qt5Full`, just set environment variables in configuration.nix
+For error： `qt.qpa.plugin: Could not find the Qt platform plugin "xcb" in ""`，it's not necessary to install `qt5Full`, just set environment variables in configuration.nix
 ```nix
    environment.variables = {
      QT_QPA_PLATFORM_PLUGIN_PATH = "${pkgs.qt5.qtbase.bin.outPath}/lib/qt-${pkgs.qt5.qtbase.version}/plugins";
