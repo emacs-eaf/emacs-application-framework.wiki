@@ -17,7 +17,7 @@ Feel free to start hacking!
 | Image Explorer | Give some directory and show image waterfull by timeline, don't convert image if it's thumbnail has exist.                     |
 | File Manager   | Preview zip file by zipinfo                                                                                                    |
 |                | Preview cr2 image                                                                                                              |
-|                | Preview xmind                                                                                                              |
+|                | Preview xmind file, can we convert xmind to some image                                                                         |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                         |
 | Music Player   | Support lyrics                                                                                                                 |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                     |
