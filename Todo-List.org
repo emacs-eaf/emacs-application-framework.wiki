@@ -29,5 +29,3 @@ Feel free to start hacking!
 | Diigo          | Write application like Diigo                                                                                                   |
 | Zetero         | Write application like Zetero                                                                                                  |
 | Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web                                        |
-
-
