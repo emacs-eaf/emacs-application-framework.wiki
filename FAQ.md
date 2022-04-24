@@ -14,7 +14,7 @@ Learn more from the [Architecture](https://github.com/emacs-eaf/emacs-applicatio
 1. EAF and EXWM share a common goal: enhance collaboration between the standard GNU Emacs with other GUI tools.
 2. EXWM is an X11 Window Manager, it manages and controls other software using a keyboard, but it cannot modify, customize and extend the behavior of other software.
 3. EAF is *not* a Window Manager, it utilizes the windows managing capabilities of Emacs to display its applications.
-4. EAF intends to provide a framework to write PyQt5 applications that extends the multimedia experience of Emacs. From the perspective of Emacs' buffer/mode design, EAF is not different from any other package, with the former uses Qt for drawing contents while the latter uses Emacs' built-in text libraries instead.
+4. EAF intends to provide a framework to write PyQt applications that extends the multimedia experience of Emacs. From the perspective of Emacs' buffer/mode design, EAF is not different from any other package, with the former uses Qt for drawing contents while the latter uses Emacs' built-in text libraries instead.
 5. Through EAF's design, one can use Elisp to control Python and vice versa, and even able to use Elisp to control JavaScript in EAF Browser. EAF enables Emacs to the world of **multi-language scripting**.
 
 Both projects are similar in terms of interface, but they are two completely different projects with different goals in mind. Sometimes one may find EAF is more suitable than EXWM, sometimes it's the other way around. Please do not meaninglessly compare them.
@@ -23,7 +23,7 @@ Both projects are similar in terms of interface, but they are two completely dif
 Currently, macOS is only partially supported and needs a lot of testing, not all functions can work normally, please check the [Wiki](https://github.com/emacs-eaf/emacs-application-framework/wiki/macOS) for details.
 
 ### Browser crashes
-Please DO NOT install PyQt5 through pip, pip version has a bug, please install PyQt5 from the OS software repository.
+Only version 6.2.0 of PyQt6 is stable currently, EAF will crash when you type Return/Backspace key if you choose other version of PyQt6, crash is cause by wrong version libWebEngineCore.6.so
 
 ### Why doesn't EAF receive input events on Linux Window Manager?
 EAF confirms that the desktop environment or window manager you can work with includes: KDE, Gnome2, Gnome3, Mate, Xfce, LXDE, Sway, i3, QTile, Xpra, EXWM.
