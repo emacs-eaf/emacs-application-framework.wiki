@@ -22,9 +22,6 @@ Both projects are similar in terms of interface, but they are two completely dif
 ### macOS
 Currently, macOS is only partially supported and needs a lot of testing, not all functions can work normally, please check the [Wiki](https://github.com/emacs-eaf/emacs-application-framework/wiki/macOS) for details.
 
-### Browser crashes
-Only version 6.2.0 of PyQt6 is stable currently, EAF will crash when you type Return/Backspace key if you choose other version of PyQt6, crash is cause by wrong version libWebEngineCore.6.so
-
 ### Why doesn't EAF receive input events on Linux Window Manager?
 EAF confirms that the desktop environment or window manager you can work with includes: KDE, Gnome2, Gnome3, Mate, Xfce, LXDE, Sway, i3, QTile, Xpra, EXWM.
 
