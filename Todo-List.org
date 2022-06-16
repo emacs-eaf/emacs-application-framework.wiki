@@ -11,7 +11,9 @@ Feel free to start hacking!
 |                | Build eaf-react-demo that user can use React.JS write application                                                              |
 | Browser        | Use SQLCipher to encrypt password.db files                                                                                     |
 |                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py |
-|                | Add line-begining and line-end in caret mode.                                                                                  |
+|                | Build new text select mode instead current caret.js                                                                            |
+|                | Jump to next page when reach bottom of Google page                                                                             |
+|                | Select current word when move cursor, then translate word in real time.                                                        |
 | Mindmap        | Use https://github.com/hellowuxin/vue3-mindmap rewirte mindmap                                                                 |
 | Music Player   | Convert all ID3 value to UTF8                                                                                                  |
 | Image Editor   | http://fabricjs.com/                                                                                                           |
