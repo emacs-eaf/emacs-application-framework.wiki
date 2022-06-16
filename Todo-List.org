@@ -16,7 +16,8 @@ Feel free to start hacking!
 | Music Player   | Convert all ID3 value to UTF8                                                                                                  |
 | Image Editor   | http://fabricjs.com/                                                                                                           |
 | Image Explorer | Give some directory and show image waterfull by timeline, don't convert image if it's thumbnail has exist.                     |
-| File Manager   | Preview zip file by zipinfo                                                                                                    |
+| File Manager   | Filter file name from display, not delete file                                                                                 |
+|                | Preview zip file by zipinfo                                                                                                    |
 |                | Preview cr2 image                                                                                                              |
 |                | Preview xmind file, can we convert xmind to some image                                                                         |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                         |
