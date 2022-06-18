@@ -4,7 +4,6 @@ Feel free to start hacking!
 | App            | Details                                                                                                                        |
 |----------------+--------------------------------------------------------------------------------------------------------------------------------|
 | Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                |
-|                | Use sexp.dumps instead base64 encode/decode like lsp-bridge                                                                    |
 |                | Move Emacs window on macOS, adjust EAF window location.                                                                        |
 |                | Monitor ```*eaf*``` buffer, print message to minibuffer to notify user                                                         |
 |                | Embed QML into QGraphicsSence to make developer can use QML to extend EAF.                                                     |
