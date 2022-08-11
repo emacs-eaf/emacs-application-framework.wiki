@@ -14,7 +14,7 @@
     (lambda (prompt)
       (if (derived-mode-p 'eaf-mode)
           (pcase eaf--buffer-app-name
-            ("browser" (if (eaf-call-sync "execute_function" eaf--buffer-id "is_focus")
+            ("browser" (if eaf-buffer-input-focus
                            (kbd "SPC")
                          (kbd eaf-evil-leader-key)))
             ("pdf-viewer" (kbd eaf-evil-leader-key))
@@ -38,7 +38,7 @@
     (lambda (prompt)
       (if (derived-mode-p 'eaf-mode)
           (pcase eaf--buffer-app-name
-            ("browser" (if (eaf-call-sync "execute_function" eaf--buffer-id "is_focus")
+            ("browser" (if eaf-buffer-input-focus
                            (kbd "SPC")
                          (kbd eaf-evil-leader-key)))
             ("pdf-viewer" (kbd eaf-evil-leader-key))
