@@ -7,6 +7,7 @@ Feel free to start hacking!
 |                | Move Emacs window on macOS, adjust EAF window location.                                                                        |
 |                | Monitor ```*eaf*``` buffer, print message to minibuffer to notify user                                                         |
 |                | Build eaf-react-demo that user can use React.JS write application                                                              |
+|                | Wayland Reparent: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/tree/main                                     |
 | Browser        | Use SQLCipher to encrypt password.db files                                                                                     |
 |                | Adblock middleware: https://github.com/dean2021/splash/blob/83383a3abf2e2909bdcc5e68a2d58caf2995f605/splash/network_manager.py |
 |                | Build new text select mode instead current caret.js                                                                            |
