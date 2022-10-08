@@ -30,6 +30,7 @@ Feel free to start hacking!
 | Network        | Use Qt DBus access org.freedesktop.NetworkManager to fetch Network list.                                                       |
 | Git            | Use `GIT_EXTERNAL_DIFF=difft git show e96a7241760319 --ext-diff` show commit diff.                                             |
 |                | Use github python library to fetch PR list.                                                                                    |
+|                | Implement change commint title "git commit --amend -m "New commit message." |
 | Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                                                   |
 |                | Use vuew.js rewrite.                                                                                                           |
 | OpenStreetMap  | Develop map app like https://github.com/minad/osm                                                                              |
