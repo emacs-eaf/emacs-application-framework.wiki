@@ -32,6 +32,7 @@ Feel free to start hacking!
 |                | Use github python library to fetch PR list.                                                                                    |
 |                | Implement change commint title "git commit --amend -m "New commit message."                                                    |
 |                | Implement tag manage                                                                                                           |
+|                | Show repo HEAD in submodule page.                                                                                              |
 | Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                                                   |
 |                | Use vuew.js rewrite.                                                                                                           |
 | OpenStreetMap  | Develop map app like https://github.com/minad/osm                                                                              |
