@@ -31,6 +31,9 @@ Feel free to start hacking!
 | Git            | Use `GIT_EXTERNAL_DIFF=difft git show e96a7241760319 --ext-diff` show commit diff.                                             |
 |                | Implement change commint title "git commit --amend -m "New commit message."                                                    |
 |                | Implement tag manage                                                                                                           |
+|                | Implement commint squash                                                                                                       |
+|                | View other branch file in temp buffer, like magit-find-file.                                                                   |
+|                | Jump to submodule and open eaf-git concurrently.                                                                               |
 | Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                                                   |
 |                | Use vuew.js rewrite.                                                                                                           |
 | OpenStreetMap  | Develop map app like https://github.com/minad/osm                                                                              |
