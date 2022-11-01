@@ -1,6 +1,6 @@
 ## Hacks
 
-### Using Python virtualenv to Seggregate Dependencies from System.
+### Using Python virtualenv to Segregate Dependencies from System.
 
 ***
 
