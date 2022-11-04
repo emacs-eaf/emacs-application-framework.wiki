@@ -34,7 +34,7 @@ Feel free to start hacking!
 |                | Implement commint squash                                                                                                       |
 |                | View other branch file in temp buffer, like magit-find-file.                                                                   |
 |                | Jump to submodule and open eaf-git concurrently.                                                                               |
-| Terminal       | Use python instead nodejs to implement backend, improve terminal open speed.                                                   |
+| Terminal       | Use python instead nodejs to implement backend, improve terminal open speed https://stackoverflow.com/questions/62479231/pyqt5-alternative-to-qtermwidget.                                                   |
 |                | Use vuew.js rewrite.                                                                                                           |
 | OpenStreetMap  | Develop map app like https://github.com/minad/osm                                                                              |
 | Diigo          | Write application like Diigo                                                                                                   |
