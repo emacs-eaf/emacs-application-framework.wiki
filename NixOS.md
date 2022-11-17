@@ -17,34 +17,21 @@ You can also use nix-env to install，for example `nix-env -iA nixos.fd`
 ## for python dependencies
 
 ```nix
-let 
-  my-python-packages = python3Packages: with python3Packages; [
-      # for eaf
-      pyqt5 sip
-      pyqtwebengine
-      epc lxml
-      # eaf-file-browser
-      qrcode
-      # eaf-browser
-      pysocks
-      # eaf-pdf-viewer
-      pymupdf
-      # eaf-file-manager
-      pypinyin
-      # eaf-system-monitor
-      psutil
-      # eaf-markdown-previewer
-      retry
-      markdown
-  ]; 
-  python-with-my-packages = python3.withPackages my-python-packages;
-in
-[
-    environment.systemPackages = with pkgs; [
-        # ...
-        python-with-my-packages
-    ];
-]
+with pkgs;
+let
+  my-python-packages = python-packages: with python-packages; [
+    pandas
+    requests
+    pyqt6 sip qtpy qt6.qtwebengine epc lxml pyqt6-webengine # for eaf
+    qrcode # eaf-file-browser
+    pysocks # eaf-browser
+    pymupdf # eaf-pdf-viewer
+    pypinyin # eaf-file-manager
+    psutil # eaf-system-monitor
+    retry # eaf-markdown-previewer
+    markdown
+  ];
+  python-with-my-packages = unstable.python3.withPackages my-python-packages;
 ```
 pyqtwebengine in 20.09 channel seems broken，upgrading the system or [add unstable channel](https://stackoverflow.com/questions/48831392/how-to-add-nixos-unstable-channel-declaratively-in-configuration-nix) can solve the problem if you use NixOS 20.09
 
