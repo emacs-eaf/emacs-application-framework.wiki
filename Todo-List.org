@@ -32,9 +32,7 @@ Feel free to start hacking!
 | OpenStreetMap  | Remove place                                                                                                                                                                  |
 |                | Sort place                                                                                                                                                                    |
 |                | Calculation km of path                                                                                                                                                        |
-|                | Save path to file                                                                                                                                                             |
-|                | Read file to path                                                                                                                                                             |
-|                | Search place support cache                                                                                                                                                    |
+|                | Read file from path                                                                                                                                                             |
 | Diigo          | Write application like Diigo                                                                                                                                                  |
 | Zetero         | Write application like Zetero                                                                                                                                                 |
 | Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web                                                                                       |
