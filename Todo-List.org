@@ -10,6 +10,7 @@ Feel free to start hacking!
 | File Manager   | Add git info for every file, just like github                                                                                    |
 |                | Build New Virtual List improve performance                                                                                       |
 | Image Editor   | http://fabricjs.com/                                                                                                             |
+|                | https://github.com/evanw/glfx.js                                                                                                 |
 | Image Explorer | Give some directory and show image waterfull by timeline, don't convert image if it's thumbnail has exist.                       |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                           |
 | Music Player   | Support lyrics                                                                                                                   |
