@@ -23,6 +23,9 @@ Feel free to edit and create [[https://github.com/emacs-eaf/emacs-application-fr
 - [[Evil]]: integration with Evil mode
 - [[Evil_CN][Evil模式]]: 集成Evil模式
 
+** Browser
+- [[浏览器无法登录Google][浏览器无法登录Google]: 通过设置User Agent来修复
+
 ** OS
 - [[macOS]]: macOS branch status and known issues
 - [[NixOS]]: how to make EAF works with Nix
