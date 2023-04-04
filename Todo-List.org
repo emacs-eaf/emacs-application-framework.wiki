@@ -19,6 +19,7 @@ Feel free to start hacking!
 | Slider         | Use reveal.js to implement a slider with markdown                                                                                |
 | Network        | Use Emacs DBus access org.freedesktop.NetworkManager to fetch Network list, then pass to JavaScript to render Network Manager UI |
 | Git            | Implement tag manage                                                                                                             |
+|                | Implement ```git log -S keyword``` in log page                                                                                   |
 |                | Implement commint squash                                                                                                         |
 |                | View other branch file in temp buffer, like magit-find-file.                                                                     |
 |                | Jump to submodule and open eaf-git concurrently.                                                                                 |
