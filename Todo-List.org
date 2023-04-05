@@ -8,6 +8,7 @@ Feel free to start hacking!
 | Browser        | Use SQLCipher to encrypt password.db files                                                                                       |
 | Music Player   | Convert all ID3 value to UTF8                                                                                                    |
 | File Manager   | Add git info for every file, just like github                                                                                    |
+|                | Support remote file.                                                                                                             |
 |                | Build New Virtual List improve performance                                                                                       |
 | Image Editor   | http://fabricjs.com/                                                                                                             |
 |                | https://github.com/evanw/glfx.js                                                                                                 |
@@ -19,6 +20,7 @@ Feel free to start hacking!
 | Slider         | Use reveal.js to implement a slider with markdown                                                                                |
 | Network        | Use Emacs DBus access org.freedesktop.NetworkManager to fetch Network list, then pass to JavaScript to render Network Manager UI |
 | Git            | Implement tag manage                                                                                                             |
+|                | Support remote file.                                                                                                             |
 |                | Implement ```git log -S keyword``` in log page                                                                                   |
 |                | Implement commint squash                                                                                                         |
 |                | View other branch file in temp buffer, like magit-find-file.                                                                     |
