@@ -6,6 +6,8 @@ Feel free to start hacking!
 | Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                  |
 |                | Wayland Reparent: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/tree/main                                           |
 | Browser        | Use SQLCipher to encrypt password.db files                                                                                       |
+|                | Add bilingual translation plugin                                                                                                 |
+|                | Rewrite text cursor navigate feature base on caret                                                                               |
 | Music Player   | Convert all ID3 value to UTF8                                                                                                    |
 | File Manager   | Add git info for every file, just like github                                                                                    |
 |                | Support remote file.                                                                                                             |
