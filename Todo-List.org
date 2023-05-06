@@ -1,32 +1,32 @@
 
 Feel free to start hacking!
 
-| App            | Details                                                                                                                          |
-|----------------+----------------------------------------------------------------------------------------------------------------------------------|
-| Core           | Support DnD event, make browser can support DnD to upload image, such as github                                                  |
-|                | Wayland Reparent: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/tree/main                                           |
-| Browser        | Use SQLCipher to encrypt password.db files                                                                                       |
-|                | Add bilingual translation plugin                                                                                                 |
-|                | Rewrite text cursor navigate feature base on caret                                                                               |
-| File Manager   | Add git info for every file, just like github                                                                                    |
-|                | Support remote file.                                                                                                             |
-|                | Build New Virtual List improve performance                                                                                       |
-| Image Editor   | http://fabricjs.com/                                                                                                             |
-|                | https://github.com/evanw/glfx.js                                                                                                 |
-| Image Explorer | Give some directory and show image waterfull by timeline, don't convert image if it's thumbnail has exist.                       |
-| PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                                           |
-| Music Player   | Support lyrics                                                                                                                   |
-| Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                       |
-| Painter        | Create this new app with Knova Canvas library                                                                                    |
-| Git            | Implement tag manage                                                                                                             |
-|                | Support remote file.                                                                                                             |
-|                | Implement commint squash                                                                                                         |
-|                | View other branch file in temp buffer, like magit-find-file.                                                                     |
-|                | Jump to submodule and open eaf-git concurrently.                                                                                 |
-|                | Add github --fixup feature                                                                                                       |
-|                | Show conflict status when merge branch                                                                                           |
-|                | Support conflict block select tool                                                                                               |
-|                | Show merged status for branch list                                                                                               |
-|                | Stash to new brach                                                                                                               |
-| Terminal       | https://github.com/korimas/PyQTerminal pyte and QPainter, will got faster speed                                                  |
+| App            | Details                                                                                                    |
+|----------------+------------------------------------------------------------------------------------------------------------|
+| Core           | Support DnD event, make browser can support DnD to upload image, such as github                            |
+|                | Wayland Reparent: https://gitlab.freedesktop.org/wayland/wayland-protocols/-/tree/main                     |
+| Browser        | Use SQLCipher to encrypt password.db files                                                                 |
+|                | Add bilingual translation plugin, like https://github.com/immersive-translate/immersive-translate          |
+|                | Rewrite text cursor navigate feature base on caret                                                         |
+| File Manager   | Add git info for every file, just like github                                                              |
+|                | Support remote file.                                                                                       |
+|                | Build New Virtual List improve performance                                                                 |
+| Image Editor   | http://fabricjs.com/                                                                                       |
+|                | https://github.com/evanw/glfx.js                                                                           |
+| Image Explorer | Give some directory and show image waterfull by timeline, don't convert image if it's thumbnail has exist. |
+| PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                     |
+| Music Player   | Support lyrics                                                                                             |
+| Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                 |
+| Painter        | Create this new app with Knova Canvas library                                                              |
+| Git            | Implement tag manage                                                                                       |
+|                | Support remote file.                                                                                       |
+|                | Implement commint squash                                                                                   |
+|                | View other branch file in temp buffer, like magit-find-file.                                               |
+|                | Jump to submodule and open eaf-git concurrently.                                                           |
+|                | Add github --fixup feature                                                                                 |
+|                | Show conflict status when merge branch                                                                     |
+|                | Support conflict block select tool                                                                         |
+|                | Show merged status for branch list                                                                         |
+|                | Stash to new brach                                                                                         |
+| Terminal       | https://github.com/korimas/PyQTerminal pyte and QPainter, will got faster speed                            |
 
