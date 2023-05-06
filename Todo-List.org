@@ -18,8 +18,6 @@ Feel free to start hacking!
 | Music Player   | Support lyrics                                                                                                                   |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                                       |
 | Painter        | Create this new app with Knova Canvas library                                                                                    |
-| Slider         | Use reveal.js to implement a slider with markdown                                                                                |
-| Network        | Use Emacs DBus access org.freedesktop.NetworkManager to fetch Network list, then pass to JavaScript to render Network Manager UI |
 | Git            | Implement tag manage                                                                                                             |
 |                | Support remote file.                                                                                                             |
 |                | Implement commint squash                                                                                                         |
@@ -32,4 +30,3 @@ Feel free to start hacking!
 |                | Stash to new brach                                                                                                               |
 | Terminal       | https://github.com/korimas/PyQTerminal pyte and QPainter, will got faster speed                                                  |
 
-| Qt             | Build QtWebengine with H264/AAC support, make Windows and Mac can play all video on Web                                                                                       |
