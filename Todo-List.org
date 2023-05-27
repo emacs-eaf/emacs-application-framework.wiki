@@ -14,7 +14,6 @@ Feel free to start hacking!
 |                | https://github.com/evanw/glfx.js                                                                           |
 | Image Explorer | Give some directory and show image waterfull by timeline, don't convert image if it's thumbnail has exist. |
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                     |
-| Music Player   | Support lyrics                                                                                             |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                 |
 | Painter        | Create this new app with Knova Canvas library                                                              |
 | Git            | Implement tag manage                                                                                       |
