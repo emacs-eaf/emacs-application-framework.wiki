@@ -27,5 +27,4 @@ Feel free to start hacking!
 |                | Support conflict block select tool                                                                         |
 |                | Show merged status for branch list                                                                         |
 |                | Stash to new brach                                                                                         |
-| Terminal       | https://github.com/korimas/PyQTerminal pyte and QPainter, will got faster speed                            |
 
