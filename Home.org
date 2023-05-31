@@ -7,9 +7,9 @@ Feel free to edit and create [[https://github.com/emacs-eaf/emacs-application-fr
 
 ** FAQ
 - [[FAQ]]: frequently asked questions
+- [[EAF Process Crash]]: How to fix EAF crash?
 - [[常见问题]]: 关于EAF的常见问题
 - [[进程崩溃]]: EAF进程崩溃了怎么办？
-- [[EAF Process Crash]]: How to fix EAF crash?
 
 
 ** Customization
