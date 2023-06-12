@@ -1,5 +1,5 @@
 ## emacs
-Since NixOS 22.05 emacs uses the Lucid toolkit by default instead of GTK. Users who still wish to remain using GTK can do so by using emacs-gtk.
+Since NixOS 22.05 emacs uses the Lucid toolkit by default instead of GTK. Users who still wish to remain using GTK can do so by using `emacs-gtk`.
 
 ## for system dependencies
 
