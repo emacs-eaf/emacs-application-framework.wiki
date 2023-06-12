@@ -44,6 +44,17 @@ For errorï¼š `qt.qpa.plugin: Could not find the Qt platform plugin "xcb" in ""`ï
    };
 ```
 
+## VDPAU driver with OpenGL/VAAPI backend
+
+```nix
+  hardware.opengl = {
+    enable = true;
+    driSupport = true;
+    extraPackages = with pkgs; [
+      libvdpau-va-gl
+    ];
+  };
+```
 ## Install/Update EAF applications
 
 ```bash
