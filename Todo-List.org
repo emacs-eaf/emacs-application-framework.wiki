@@ -20,7 +20,6 @@ Feel free to start hacking!
 |                | Support remote file.                                                                                       |
 |                | Implement commint squash                                                                                   |
 |                | View other branch file in temp buffer, like magit-find-file.                                               |
-|                | Jump to submodule and open eaf-git concurrently.                                                           |
 |                | Add github --fixup feature                                                                                 |
 |                | Show conflict status when merge branch                                                                     |
 |                | Support conflict block select tool                                                                         |
