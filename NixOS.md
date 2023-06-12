@@ -43,7 +43,7 @@ pyqtwebengine in 20.09 channel seems broken，upgrading the system or [add unsta
 For error： `qt.qpa.plugin: Could not find the Qt platform plugin "xcb" in ""`，it's not necessary to install `qt6.full`, just set environment variables in configuration.nix
 ```nix
    environment.variables = {
-     QT_QPA_PLATFORM_PLUGIN_PATH = "${pkgs.qt6.qtbase.bin.outPath}/lib/qt-${pkgs.qt6.qtbase.version}/plugins";
+     QT_QPA_PLATFORM_PLUGIN_PATH = "${pkgs.qt6.qtbase.outPath}/lib/qt-6/plugins";
    };
 ```
 
