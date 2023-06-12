@@ -22,8 +22,9 @@ let
   my-python-packages = python-packages: with python-packages; [
     pandas
     requests
-    sexpdata tld 
-    pyqt6 sip qtpy qt6.qtwebengine epc lxml pyqt6-webengine # for eaf
+    sexpdata tld
+    pyqt6 pyqt6-sip
+    pyqt6-webengine epc lxml # for eaf
     qrcode # eaf-file-browser
     pysocks # eaf-browser
     pymupdf # eaf-pdf-viewer
