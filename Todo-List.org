@@ -26,4 +26,6 @@ Feel free to start hacking!
 |                | Support conflict block select tool                                                                         |
 |                | Show merged status for branch list                                                                         |
 |                | Stash to new brach                                                                                         |
+|                | Add hunk select like command `git add -p`                                                                |
+
 
