@@ -12,7 +12,7 @@ Feel free to edit and create [[https://github.com/emacs-eaf/emacs-application-fr
 - [[进程崩溃]]: EAF进程崩溃了怎么办？
 - [[Ubuntu系统浏览器支持HTML5]]: 源码编译PyQt6支持HTML5视频
 - [[Ubuntu system browser supports HTML5]]: Source code compilation PyQt6 supports HTML5 video
-
+- [[Windows 系统浏览器支持 HTML5]]: 源码编译PyQt6支持HTML5视频,可下载预编译版本
 
 ** Customization
 - [[Customization]]: view and see customization options here
