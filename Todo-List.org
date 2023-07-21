@@ -16,6 +16,8 @@ Feel free to start hacking!
 | PDF Viewer     | Support watermark export, save picture then draw watermask on picture.                                     |
 |                | Reduce the frequency of redrawing when the mouse is scrolling, to improve drawing performance              |
 | Mail client    | Use Python multithread parse mail protocol, use Vue.js render mail content                                 |
+| Map            | Support local search for place                                                                             |
+|                | Export to table                                                                                            |
 | Painter        | Create this new app with Knova Canvas library                                                              |
 | Git            | Implement tag manage                                                                                       |
 |                | Support remote file.                                                                                       |
@@ -26,6 +28,6 @@ Feel free to start hacking!
 |                | Support conflict block select tool                                                                         |
 |                | Show merged status for branch list                                                                         |
 |                | Stash to new brach                                                                                         |
-|                | Add hunk select like command `git add -p`                                                                |
+|                | Add hunk select like command `git add -p`                                                                  |
 
 
