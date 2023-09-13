@@ -50,7 +50,7 @@ let
     retry # eaf-markdown-previewer
     markdown
   ];
-  python-with-my-packages = unstable.python3.withPackages my-python-packages;
+  python-with-my-packages = python3.withPackages my-python-packages;
 ```
 pyqtwebengine in 20.09 channel seems broken，upgrading the system or [add unstable channel](https://stackoverflow.com/questions/48831392/how-to-add-nixos-unstable-channel-declaratively-in-configuration-nix) can solve the problem if you use NixOS 20.09
 
