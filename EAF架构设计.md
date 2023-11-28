@@ -158,20 +158,20 @@ def get_foo(self):
     return "Python Result"
 ```
 
-然后在Elisp端，通过 `eaf-call-sync`和`call_function` 接口来实现对Python方法的调用:
+然后在Elisp端，通过 `eaf-call-sync`和`execute_function` 接口来实现对Python方法的调用:
 
 ```Elisp
-(eaf-call-sync "call_function" eaf--buffer-id "get_foo")
+(eaf-call-sync "execute_function" eaf--buffer-id "get_foo")
 ```
 
 `eaf--buffer-id` 是EAF Buffer的局部变量，你按照上面的格式写代码，EAF框架会自动找到EAF应用对应的 `get_foo` 方法，并返回Python函数执行结果到Emacs进程。
 
 ### 在Elisp端调用Python函数，附带参数
 
-如果需要在调用Python函数时传递参数，可以用 `call_function_with_args` 接口来替代:
+如果需要在调用Python函数时传递参数，可以用 `execute_function_with_args` 接口来替代:
 
 ```Elisp
-(eaf-call-sync "call_function_with_args" eaf--buffer-id "function_name" "function_args")
+(eaf-call-sync "execute_function_with_args" eaf--buffer-id "function_name" "function_args")
 ```
 
 如果Elisp端只是执行Python方法，但是并不想要获取结果，可以用 `eaf-call-async` 替换 `eaf-call-sync`
