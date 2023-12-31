@@ -20,6 +20,12 @@ Learn more from the [Architecture](https://github.com/emacs-eaf/emacs-applicatio
 Both projects are similar in terms of interface, but they are two completely different projects with different goals in mind. Sometimes one may find EAF is more suitable than EXWM, sometimes it's the other way around. Please do not meaninglessly compare them.
 
 ### macOS
+Put below code in your config, make sure some EAF application, such as jupyter, terminal can works with local shell enviroment.
+```elisp
+(require 'exec-path-from-shell)
+(exec-path-from-shell-initialize)
+```
+
 Currently, macOS is only partially supported and needs a lot of testing, not all functions can work normally, please check the [Wiki](https://github.com/emacs-eaf/emacs-application-framework/wiki/macOS) for details.
 
 ### Why doesn't EAF receive input events on Linux Window Manager?
