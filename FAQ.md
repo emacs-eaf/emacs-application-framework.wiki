@@ -62,6 +62,7 @@ Customize rule proxy please check [Wiki](https://github.com/emacs-eaf/emacs-appl
   | `C-c b` | eaf-open-bookmark           |
   | `C-c e` | eaf-open-external           |
   | `C-c i` | eaf-import-chrome-bookmarks |
+  | `M-0`   | eaf-get-buffer-screenshot   |
   | `M-/`   | eaf-get-path-or-url         |
   | `M-'`   | eaf-toggle-fullscreen       |
   | `M-[`   | eaf-share-path-or-url       |
