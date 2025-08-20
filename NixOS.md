@@ -1,3 +1,10 @@
+EAF has support Nix repo, you need use nixpkgs-unstable or nixos-unstable channel, then install EAF by follow command:
+
+
+```
+emacs-gtk.pkgs.withPackages (epkgs: with epkgs; [ (eaf.withApplications [ eaf-browser eaf-pdf-viewer ]) ])
+```
+
 ## emacs
 Since NixOS 22.05 emacs uses the Lucid toolkit by default instead of GTK. Users who still wish to remain using GTK can do so by using `emacs-gtk`.
 
