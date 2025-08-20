@@ -1,3 +1,4 @@
+## Nix Repo
 EAF has support Nix repo, you need use nixpkgs-unstable or nixos-unstable channel, then install EAF by follow command:
 
 
